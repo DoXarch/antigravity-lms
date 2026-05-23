@@ -1,0 +1,386 @@
+[
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "title": "Aggregate Functions (COUNT, SUM, AVG)",
+    "content": "<h2>Summarizing Data</h2>\n<p>Aggregate functions perform a calculation on a set of values and return a single value representing the summary.</p>\n<h3>Essential Aggregates</h3>\n<ul>\n    <li><code>COUNT(column)</code>: Returns the number of rows matching the query.</li>\n    <li><code>SUM(column)</code>: Returns the total sum of a numeric column.</li>\n    <li><code>AVG(column)</code>: Returns the average value of a numeric column.</li>\n    <li><code>MIN(column)</code> / <code>MAX(column)</code>: Returns the lowest or highest value.</li>\n</ul>\n<pre><code>-- Calculate average XP of all users\nSELECT AVG(xp) FROM users;\n</code></pre>",
+    "questions": [
+      {
+        "question": "Which aggregate function calculates the total sum of a numeric column?",
+        "options": [
+          "COUNT()",
+          "SUM()",
+          "ADD()",
+          "TOTAL()"
+        ],
+        "explanation": "SUM() adds up all non-NULL values within the queried records."
+      },
+      {
+        "question": "What does COUNT(*) count?",
+        "options": [
+          "Only columns containing numbers",
+          "All rows matching the query criteria, including those with NULL values",
+          "Only unique values",
+          "The number of active users"
+        ],
+        "explanation": "COUNT(*) counts total matched rows, disregarding whether individual columns contain NULL."
+      },
+      {
+        "question": "How do you find the highest XP score in the users table?",
+        "options": [
+          "SELECT MAX(xp) FROM users;",
+          "SELECT TOP(xp) FROM users;",
+          "SELECT HIGH(xp) FROM users;",
+          "SELECT SUM(xp) FROM users;"
+        ],
+        "explanation": "MAX() scans the column and extracts the highest value."
+      },
+      {
+        "question": "Do aggregate functions like AVG() include NULL values in their calculation?",
+        "options": [
+          "Yes, they treat NULL as 0.",
+          "No, they ignore NULL values entirely, reducing the count divisor.",
+          "Yes, they return NULL if any row is NULL.",
+          "It depends on the table indexes."
+        ],
+        "explanation": "SQL aggregates discard NULL records, so AVG() divides the sum of non-NULLs by the count of non-NULLs."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "title": "Grouping Results with GROUP BY",
+    "content": "<h2>Grouping Data Rows</h2>\n<p>The <code>GROUP BY</code> statement groups rows that have the same values into summary rows, like \"find the number of courses in each category\".</p>\n<p>It is almost always used alongside aggregate functions (<code>COUNT</code>, <code>SUM</code>, <code>AVG</code>, etc.) to summarize subgroups.</p>\n<pre><code>-- Count courses in each category\nSELECT category, COUNT(*) \nFROM courses \nGROUP BY category;\n</code></pre>\n<p>Every column selected that is not wrapped in an aggregate function **must** be listed in the <code>GROUP BY</code> clause.</p>",
+    "questions": [
+      {
+        "question": "What is the primary purpose of the GROUP BY clause?",
+        "options": [
+          "Sorting rows alphabetically",
+          "Grouping rows sharing the same column value to perform aggregates on them",
+          "Filtering rows based on strings",
+          "Joining multiple tables"
+        ],
+        "explanation": "GROUP BY partitions rows into sub-collections, allowing aggregates to calculate values per group."
+      },
+      {
+        "question": "If a column is selected but NOT aggregated, where must it appear?",
+        "options": [
+          "In the WHERE clause",
+          "In the GROUP BY clause",
+          "In the ORDER BY clause",
+          "It cannot be selected."
+        ],
+        "explanation": "Standard SQL requires any unaggregated select column to be declared in the GROUP BY clause."
+      },
+      {
+        "question": "What is the output of grouping by a column that contains NULL values?",
+        "options": [
+          "The query fails.",
+          "NULL values are ignored completely.",
+          "All rows with NULL are grouped together into a single group.",
+          "NULL is treated as 0."
+        ],
+        "explanation": "NULL is treated as a valid grouping key, placing all NULL rows in one summary row."
+      },
+      {
+        "question": "Which query correctly counts users per level?",
+        "options": [
+          "SELECT level, COUNT(*) FROM users GROUP BY level;",
+          "SELECT level, SUM(*) FROM users;",
+          "SELECT COUNT(level) FROM users;",
+          "SELECT level FROM users GROUP BY xp;"
+        ],
+        "explanation": "Querying level and COUNT(*) grouped by level yields the correct breakdown of users per level."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "title": "Filtering Groups with HAVING",
+    "content": "<h2>Filtering Grouped Records</h2>\n<p>A common mistake is trying to filter grouped results using the <code>WHERE</code> clause. However, <code>WHERE</code> cannot be used with aggregate functions because it filters before grouping occurs.</p>\n<h3>The HAVING clause</h3>\n<p>To filter groups based on aggregate conditions (e.g. \"only show categories with more than 3 courses\"), use the <code>HAVING</code> clause. It executes after groups are formed.</p>\n<pre><code>SELECT category, COUNT(*) \nFROM courses \nGROUP BY category\nHAVING COUNT(*) &gt; 3;\n</code></pre>",
+    "questions": [
+      {
+        "question": "What is the key difference between WHERE and HAVING?",
+        "options": [
+          "WHERE is faster than HAVING.",
+          "WHERE filters rows before grouping; HAVING filters groups after GROUP BY is processed.",
+          "HAVING only works on strings.",
+          "WHERE only works in SELECT queries."
+        ],
+        "explanation": "WHERE filters raw inputs; HAVING filters aggregated groups."
+      },
+      {
+        "question": "Can you use aggregate functions like COUNT() in a WHERE clause?",
+        "options": [
+          "Yes, always.",
+          "No, it throws a syntax error because WHERE runs before aggregates are calculated.",
+          "Only in subqueries.",
+          "Only if using GROUP BY."
+        ],
+        "explanation": "WHERE cannot filter on aggregates. You must use HAVING for that."
+      },
+      {
+        "question": "Which clause ordering is correct in a SQL query?",
+        "options": [
+          "SELECT -> GROUP BY -> WHERE -> HAVING",
+          "SELECT -> WHERE -> GROUP BY -> HAVING",
+          "SELECT -> HAVING -> WHERE -> GROUP BY",
+          "SELECT -> GROUP BY -> HAVING -> WHERE"
+        ],
+        "explanation": "The standard clause execution order is SELECT FROM, followed by WHERE filters, then GROUP BY groups, and finally HAVING group filters."
+      },
+      {
+        "question": "What does the query: ... GROUP BY level HAVING AVG(xp) > 500 do?",
+        "options": [
+          "Finds users with level > 500",
+          "Filters out levels where the average XP of users is 500 or less",
+          "Deletes users with low XP",
+          "Updates user XP scores"
+        ],
+        "explanation": "It groups users by level, calculates the average XP per level, and displays only groups exceeding 500 average XP."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "title": "Aggregation with Joins",
+    "content": "<h2>Combining Joins and Summaries</h2>\n<p>Combining joins with aggregate functions lets you compile statistics from multiple related tables. For example, calculating total XP earned by users enrolled in specific courses, or counting completed lessons per course.</p>\n<p>To find the number of lessons inside each course:</p>\n<pre><code>SELECT courses.title, COUNT(lessons.id) AS total_lessons\nFROM courses\nLEFT JOIN modules ON courses.id = modules.course_id\nLEFT JOIN lessons ON modules.id = lessons.module_id\nGROUP BY courses.id;\n</code></pre>\n<p>Using <code>LEFT JOIN</code> ensures that courses with 0 lessons are still listed with a count of 0, rather than being omitted entirely.</p>",
+    "questions": [
+      {
+        "question": "Why use LEFT JOIN instead of INNER JOIN when counting course lessons?",
+        "options": [
+          "It runs faster on databases.",
+          "To ensure courses with 0 lessons are still displayed in the list with a count of 0.",
+          "To hide courses with no lessons.",
+          "It is required for aggregates."
+        ],
+        "explanation": "Inner joining would omit courses with no lessons. Left join preserves the courses, yielding 0 in the count."
+      },
+      {
+        "question": "What does the 'AS' keyword do in: COUNT(lessons.id) AS total_lessons?",
+        "options": [
+          "It performs a type coercion.",
+          "It aliases/renames the result column in the output table.",
+          "It creates a database index.",
+          "It declares a variable."
+        ],
+        "explanation": "AS provides a clean alias name for columns in the returned query result table."
+      },
+      {
+        "question": "How do you calculate the total count of completed lessons per user?",
+        "options": [
+          "SELECT user_id, COUNT(lesson_id) FROM progress GROUP BY user_id;",
+          "SELECT user_id, SUM(lesson_id) FROM progress;",
+          "SELECT COUNT(*) FROM progress;",
+          "SELECT user_id FROM progress GROUP BY completed_at;"
+        ],
+        "explanation": "Grouping progress rows by user_id and counting the entries returns the totals per user."
+      },
+      {
+        "question": "What happens if you run an aggregate join query without a GROUP BY clause?",
+        "options": [
+          "The query returns all rows normally.",
+          "It collapses the entire dataset into a single row, often returning incorrect data for non-aggregated fields.",
+          "The database crashes.",
+          "It is automatically corrected."
+        ],
+        "explanation": "Without GROUP BY, the engine aggregates everything into one single row, throwing off non-aggregated column associations."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "title": "Database Normalization (1NF, 2NF, 3NF)",
+    "content": "<h2>Understanding Database Normalization</h2>\n<p>Database Normalization is the process of structuring a relational database to reduce data redundancy and improve data integrity.</p>\n<h3>Normal Forms</h3>\n<ul>\n    <li><strong>1st Normal Form (1NF):</strong> Data is tabular, and each column contains atomic (indivisible) values. No repeating groups or arrays stored in cells.</li>\n    <li><strong>2nd Normal Form (2NF):</strong> Must be in 1NF, and all non-key columns must depend entirely on the primary key (no partial dependencies).</li>\n    <li><strong>3rd Normal Form (3NF):</strong> Must be in 2NF, and all columns must depend **only** on the primary key, and not on other non-key columns (no transitive dependencies).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is 1st Normal Form (1NF) primarily concerned with?",
+        "options": [
+          "Removing duplicate database tables",
+          "Ensuring cells contain atomic values (no lists/arrays in cells)",
+          "Enabling index performance keys",
+          "Setting up foreign key links"
+        ],
+        "explanation": "1NF requires that table attributes contain only single, indivisible values."
+      },
+      {
+        "question": "What is a transitive dependency in database design?",
+        "options": [
+          "A relationship between two host databases",
+          "A non-key column depending on another non-key column instead of the primary key",
+          "A foreign key pointing to itself",
+          "A temporary table lock"
+        ],
+        "explanation": "Transitive dependency means Column C depends on Column B, which depends on Primary Key A. 3NF resolves this by splitting them into separate tables."
+      },
+      {
+        "question": "What is a main benefit of normalising a database?",
+        "options": [
+          "Faster read queries on unindexed columns",
+          "Reduced data redundancy and prevention of update anomalies",
+          "Fewer tables to write queries for",
+          "Lower storage space requirements for index arrays"
+        ],
+        "explanation": "Normalization removes duplicate entries, ensuring that changes only need updating in one location."
+      },
+      {
+        "question": "If a student's address details are repeated on every enrollment record, which normal form is violated?",
+        "options": [
+          "1NF",
+          "2NF",
+          "3NF",
+          "None, this is correct design."
+        ],
+        "explanation": "Address details depend on the student, not the enrollment record key itself. This is a partial dependency, violating 2NF (and 3NF)."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "title": "Foreign Keys & Integrity Constraints",
+    "content": "<h2>Enforcing Data Integrity</h2>\n<p>To keep database relationships accurate, databases use constraints. Constraints are rules enforced on data columns to prevent garbage data.</p>\n<h3>Foreign Keys</h3>\n<p>A foreign key is a column that points to the primary key of another table. It ensures **referential integrity**, meaning you cannot add a lesson with a <code>module_id</code> that doesn't exist.</p>\n<h3>Integrity Rules</h3>\n<ul>\n    <li><code>ON DELETE CASCADE</code>: If a module is deleted, all its associated lessons are deleted automatically.</li>\n    <li><code>ON DELETE SET NULL</code>: If a user is deleted, keep their notes but set the <code>user_id</code> to NULL.</li>\n    <li><code>NOT NULL</code>: Enforces that a column must have a value.</li>\n    <li><code>UNIQUE</code>: Ensures all values in a column are distinct (e.g. <code>email</code>).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What does referential integrity mean?",
+        "options": [
+          "Queries run faster.",
+          "Every foreign key value must match an existing primary key value in the referenced table.",
+          "Tables are encrypted.",
+          "Users are logged out on token expiration."
+        ],
+        "explanation": "Referential integrity prevents broken links by ensuring foreign keys point to actual records."
+      },
+      {
+        "question": "What happens if a parent record is deleted when ON DELETE CASCADE is configured?",
+        "options": [
+          "The deletion is blocked.",
+          "All child records referencing the parent are deleted automatically.",
+          "The foreign key columns are set to NULL.",
+          "A warning is logged but nothing changes."
+        ],
+        "explanation": "CASCADE propagates deletions down to child records automatically."
+      },
+      {
+        "question": "Which constraint ensures that a column cannot store blank/empty rows?",
+        "options": [
+          "PRIMARY KEY",
+          "NOT NULL",
+          "UNIQUE",
+          "CHECK"
+        ],
+        "explanation": "NOT NULL prevents columns from accepting NULL records."
+      },
+      {
+        "question": "What is the purpose of a UNIQUE constraint?",
+        "options": [
+          "It makes the column the primary key.",
+          "It ensures that no duplicate values are allowed in the column.",
+          "It limits the column data type to strings.",
+          "It creates a temporary index table."
+        ],
+        "explanation": "UNIQUE ensures that all values in the column are distinct (e.g. no two users can register with the same email)."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "title": "Indexes & Query Optimization",
+    "content": "<h2>Query Optimization & Indexing</h2>\n<p>As databases grow to millions of rows, searching through tables sequentially (table scan) becomes extremely slow. To speed up reads, databases use Indexes.</p>\n<h3>Database Indexes</h3>\n<p>An index is a data structure (usually a B-Tree) that the database engine uses to locate rows quickly without scanning the whole table. Think of it like the index of a book.</p>\n<pre><code>CREATE INDEX idx_user_email ON users(email);</code></pre>\n<h3>Trade-offs</h3>\n<p>While indexes speed up **read queries** (<code>SELECT</code>), they slow down **write queries** (<code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>) because the database must update the index structure every time the data changes. Use them selectively.</p>",
+    "questions": [
+      {
+        "question": "What is a primary benefit of creating an index on a column?",
+        "options": [
+          "Faster insert operations",
+          "Significantly faster read queries (SELECT) on that column",
+          "Smaller database file size",
+          "Automatic data normalization"
+        ],
+        "explanation": "Indexes provide lookup pointers, reducing table scan requirements and improving query speeds."
+      },
+      {
+        "question": "What is a trade-off of having too many indexes in a table?",
+        "options": [
+          "Reads become slower.",
+          "Writes (INSERT, UPDATE, DELETE) become slower because index tables must also be updated.",
+          "The schema gets corrupted.",
+          "It blocks database connections."
+        ],
+        "explanation": "Every write requires index rebuilding, which consumes processing time."
+      },
+      {
+        "question": "Which column type is indexed automatically by default in relational databases?",
+        "options": [
+          "NOT NULL columns",
+          "Primary Keys",
+          "Foreign Keys",
+          "Text columns"
+        ],
+        "explanation": "Primary keys are auto-indexed to ensure uniqueness and fast lookup speeds."
+      },
+      {
+        "question": "Which operation performs a sequential check of every row in a table?",
+        "options": [
+          "Index scan",
+          "Table scan (Full Table Scan)",
+          "Join query",
+          "B-Tree traversal"
+        ],
+        "explanation": "A full table scan searches every row, which is inefficient for large databases."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "title": "Database Migrations & Schemas",
+    "content": "<h2>Managing Database Evolution</h2>\n<p>As applications evolve, their database structure changes. Database Migrations are version-controlled files that track changes to the database schema over time.</p>\n<h3>Why Migrations?</h3>\n<p>Instead of manually running SQL scripts, migrations let the team apply schema updates (e.g. adding a new table or column) consistently across development, staging, and production environments.</p>\n<h3>Up and Down migrations</h3>\n<ul>\n    <li><strong>Up:</strong> Describes the changes to apply (e.g. <code>ALTER TABLE ADD COLUMN</code>).</li>\n    <li><strong>Down:</strong> Describes how to undo those changes (e.g. <code>ALTER TABLE DROP COLUMN</code>).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is a database migration?",
+        "options": [
+          "Moving a database from one server to another physically",
+          "Version-controlled files that modify and track database schemas over time",
+          "Backing up table data",
+          "Compressing database logs"
+        ],
+        "explanation": "Migrations track alterations to the DB schema in source control, keeping teams aligned."
+      },
+      {
+        "question": "What is the purpose of a 'down' migration script?",
+        "options": [
+          "To delete the production database",
+          "To revert/rollback the schema changes applied by the corresponding 'up' script",
+          "To optimize indices",
+          "To import test seed data"
+        ],
+        "explanation": "Down scripts undo schema modifications, returning the DB to its previous state."
+      },
+      {
+        "question": "Which SQL command is used to add a new column to an existing table?",
+        "options": [
+          "UPDATE TABLE",
+          "ALTER TABLE",
+          "CHANGE SCHEMA",
+          "ADD COLUMN TO"
+        ],
+        "explanation": "ALTER TABLE modifies the structure of an existing table."
+      },
+      {
+        "question": "Why is seeding different from migrating?",
+        "options": [
+          "Migrating updates structure (schema); seeding imports sample/mock data.",
+          "Seeding is done by developers; migrating by administrators.",
+          "Migrating is only for SQLite; seeding is for SQL Server.",
+          "There is no difference."
+        ],
+        "explanation": "Migrations build the architecture (tables/keys); seeding fills the database with initial records."
+      }
+    ]
+  }
+]

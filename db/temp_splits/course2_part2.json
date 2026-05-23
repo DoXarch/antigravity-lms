@@ -1,0 +1,386 @@
+[
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "title": "Low-Fidelity Sketching",
+    "content": "<h2>Drafting Low-Fidelity Layouts</h2>\n<p>Wireframing is the skeleton of a design. It focuses on structure, layout, and content placement without the distraction of colors, fonts, or images.</p>\n<h3>Why Low-Fidelity?</h3>\n<p>Low-fidelity sketching (often on paper or whiteboards) is cheap, fast, and easy to change. Because they look temporary, stakeholders are more willing to give honest feedback on structural concepts, rather than minor details.</p>\n<h3>Best Practices</h3>\n<ul>\n    <li>Use placeholders like boxes with an 'X' to represent images.</li>\n    <li>Use placeholder lines or 'Lorem Ipsum' text for copy.</li>\n    <li>Focus on layout flow and visual hierarchy.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is the primary focus of wireframing?",
+        "options": [
+          "Choosing brand colors",
+          "Defining page layout, structure, and content hierarchy",
+          "Writing frontend code",
+          "Detailing animation transitions"
+        ],
+        "explanation": "Wireframes map out content blocks and navigation flows before applying visual treatments."
+      },
+      {
+        "question": "Why is sketching on paper useful early in design?",
+        "options": [
+          "It produces final art assets.",
+          "It is cheap, rapid, and encourages structural feedback instead of detail critique.",
+          "It is easier to program from.",
+          "It ensures WCAG compliance automatically."
+        ],
+        "explanation": "Paper sketches prevent getting bogged down in pixels, keeping focus on layout ideas."
+      },
+      {
+        "question": "How are images represented in a standard low-fidelity wireframe?",
+        "options": [
+          "Detailed high-resolution stock photos",
+          "Colored shapes",
+          "Boxes containing an 'X'",
+          "Blank space only"
+        ],
+        "explanation": "A box with a diagonal 'X' is the universal design pattern for an image placeholder."
+      },
+      {
+        "question": "Should you use final typography in low-fidelity wireframes?",
+        "options": [
+          "Yes, to show the brand styling.",
+          "No, use simple generic block text to avoid stylistic distractions.",
+          "Only in dark mode designs.",
+          "Only for the main page header."
+        ],
+        "explanation": "Generic text or lines keeps stakeholder reviews centered on structural architecture."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "title": "Information Architecture & Sitemaps",
+    "content": "<h2>Organizing Content: Information Architecture</h2>\n<p>Information Architecture (IA) is the practice of deciding how to arrange the parts of something to make it understandable.</p>\n<h3>Sitemaps</h3>\n<p>A sitemap is a visual diagram showing the hierarchical structure of a website or application. It outlines the relationship between pages (e.g. parent, child, sibling pages) and maps out the navigation paths users can take.</p>\n<h3>Card Sorting</h3>\n<p>Card sorting is a research technique used to design or evaluate the information architecture of a site. Users group labels into categories that make logical sense to them, helping you design intuitive menus.</p>",
+    "questions": [
+      {
+        "question": "What is Information Architecture (IA)?",
+        "options": [
+          "The hardware structure of servers",
+          "The structural organization and classification of content to support usability",
+          "The code architecture of React apps",
+          "The choice of design fonts and spacing"
+        ],
+        "explanation": "IA focuses on structuring content logically so users can navigate and locate information easily."
+      },
+      {
+        "question": "What does a sitemap diagram visualize?",
+        "options": [
+          "User interface color palettes",
+          "The folder structure of backend code",
+          "The hierarchical relationship and flow between app pages",
+          "The database table keys"
+        ],
+        "explanation": "Sitemaps illustrate the page structure, menu levels, and navigation paths of a platform."
+      },
+      {
+        "question": "What is the card sorting method used for?",
+        "options": [
+          "Testing website load speeds",
+          "Helping design intuitive content categorization based on user input",
+          "Arranging database schemas",
+          "Calculating subscription fees"
+        ],
+        "explanation": "Card sorting lets users organize labels, showing how they group concepts in their minds."
+      },
+      {
+        "question": "Which of the following is a primary benefit of good IA?",
+        "options": [
+          "Faster API response rates",
+          "Users finding what they need with minimal cognitive effort",
+          "Fewer CSS code bugs",
+          "Higher graphic resolution"
+        ],
+        "explanation": "When information is structured logically, users don't have to search or guess where menus lead."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "title": "Visual Hierarchy & Gestalt Principles",
+    "content": "<h2>Directing User Attention</h2>\n<p>Visual hierarchy refers to the arrangement or presentation of elements in a way that implies importance. Good hierarchy guides the user's eye to the most critical actions first.</p>\n<h3>Gestalt Principles</h3>\n<p>Originating from psychology, these principles describe how humans naturally group visual elements to make sense of the world:</p>\n<ul>\n    <li><strong>Proximity:</strong> Elements close to each other are perceived as a group.</li>\n    <li><strong>Similarity:</strong> Elements sharing visual traits (color, shape) are grouped together.</li>\n    <li><strong>Common Region:</strong> Elements enclosed within a border or background are seen as related.</li>\n    <li><strong>Continuity:</strong> The eye is drawn to follow paths and lines.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which Gestalt principle states that objects close to each other are perceived as sharing a relation?",
+        "options": [
+          "Similarity",
+          "Proximity",
+          "Closure",
+          "Common Fate"
+        ],
+        "explanation": "Proximity means spatial closeness signals functional relationship to the brain."
+      },
+      {
+        "question": "How can a designer create visual hierarchy on a page?",
+        "options": [
+          "Making all elements the exact same size",
+          "Varying scale, weight, color, and spacing to emphasize key elements",
+          "Using as many different fonts as possible",
+          "Placing all content in the center"
+        ],
+        "explanation": "Contrasting size, weight, and color lets you establish a clear reading order for the eye."
+      },
+      {
+        "question": "Which principle is utilized when placing card items within borders?",
+        "options": [
+          "Proximity",
+          "Similarity",
+          "Common Region",
+          "Symmetry"
+        ],
+        "explanation": "Enclosing elements within a card container sets a clear boundary, grouping them visually."
+      },
+      {
+        "question": "What is the primary action on a landing page called in UX?",
+        "options": [
+          "The Header Option",
+          "The Call to Action (CTA)",
+          "The Anchor Link",
+          "The Secondary Action"
+        ],
+        "explanation": "The CTA is the main action you want users to take (e.g. 'Sign Up', 'Buy Now')."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "title": "Consistency & Design Patterns",
+    "content": "<h2>Designing with Consistency</h2>\n<p>Consistency reduces cognitive load. If similar actions behave differently in different parts of your application, users will feel confused and frustrated.</p>\n<h3>Design Systems</h3>\n<p>A design system is a collection of reusable components, guided by clear standards, that can be assembled to build any number of applications.</p>\n<h3>Design Patterns</h3>\n<p>Design patterns are standardized solutions to common problems. Examples include search bars in headers, profile icons in top-right corners, and shopping carts. Breaking these patterns requires strong reasons, as users rely on them to navigate familiar interfaces.</p>",
+    "questions": [
+      {
+        "question": "Why are design patterns like placing the search bar in the header useful?",
+        "options": [
+          "They are legally mandated.",
+          "They leverage existing user habits from other websites, reducing learning time.",
+          "They require less code.",
+          "They are recommended by search engines."
+        ],
+        "explanation": "Familiar layouts allow users to navigate immediately without having to figure out a new interface."
+      },
+      {
+        "question": "What is a major advantage of using a Design System?",
+        "options": [
+          "It removes the need for web hosting.",
+          "It ensures visual consistency and speeds up development via reusable blocks.",
+          "It guarantees zero server bugs.",
+          "It replaces the need for javascript coding."
+        ],
+        "explanation": "Design systems align design and engineering teams on standard components and tokens."
+      },
+      {
+        "question": "What is cognitive load?",
+        "options": [
+          "The processing power of a backend database",
+          "The amount of mental effort required by a user to complete a task",
+          "The weight of asset images on page speed",
+          "The number of users active on a server"
+        ],
+        "explanation": "High cognitive load causes user fatigue and errors; clean layouts minimize this friction."
+      },
+      {
+        "question": "Which type of consistency refers to styling similarities within the same app?",
+        "options": [
+          "External consistency",
+          "Internal consistency",
+          "Relational consistency",
+          "Layout consistency"
+        ],
+        "explanation": "Internal consistency ensures buttons, input fields, and alerts look and behave identical across all pages of a single product."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "title": "High-Fidelity & Interactive Prototypes",
+    "content": "<h2>Interactive Prototypes</h2>\n<p>Interactive prototyping bridges the gap between static design specs and functional software. It simulates the real app experience for testing.</p>\n<h3>High-Fidelity</h3>\n<p>High-fidelity prototypes feature actual colors, real typography, branding, and imagery. They look and feel like a finished product, allowing for highly accurate user feedback during testing.</p>\n<h3>Transitions & Micro-interactions</h3>\n<p>Adding motion (like slide-out menus or hover state changes) helps users understand state transitions and provides satisfying feedback, making the app feel premium.</p>",
+    "questions": [
+      {
+        "question": "What characterizes a high-fidelity prototype?",
+        "options": [
+          "Black and white layouts with placeholder boxes",
+          "Interactive components featuring real branding, colors, and final copy",
+          "The production database schema",
+          "The raw javascript source code files"
+        ],
+        "explanation": "High-fidelity mockups closely match the visual appearance of the final built product."
+      },
+      {
+        "question": "What is a micro-interaction?",
+        "options": [
+          "A database transaction query",
+          "A small visual feedback event, like a button changing color on hover",
+          "A short team meeting",
+          "A user interview script"
+        ],
+        "explanation": "Micro-interactions provide feedback on minor actions, acknowledging user inputs gracefully."
+      },
+      {
+        "question": "Why are interactive prototypes valuable for user testing?",
+        "options": [
+          "They validate backend API speeds.",
+          "They allow users to interact with mock flows as if the app was fully functional, revealing logic issues.",
+          "They are cheaper to build than paper wireframes.",
+          "They replace the production environment."
+        ],
+        "explanation": "Testing clickable mockups exposes navigation issues before developers write a line of code."
+      },
+      {
+        "question": "Which tool is commonly used to create interactive UX prototypes?",
+        "options": [
+          "VS Code",
+          "Figma",
+          "Docker",
+          "MySQL WorkBench"
+        ],
+        "explanation": "Figma is a industry-standard application for UI design and interactive prototyping."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "title": "Usability Iteration & Feedback",
+    "content": "<h2>Iterative Design Loops</h2>\n<p>Designing is a cycle of drafting, testing, learning, and refining. Iteration is where real usability improvements happen.</p>\n<h3>Analyzing Test Feedback</h3>\n<p>After testing, group the issues users faced and prioritize them based on severity:</p>\n<ul>\n    <li><strong>Critical:</strong> Blocks task completion (e.g. broken checkout flow).</li>\n    <li><strong>Major:</strong> Causes high frustration but has a workaround.</li>\n    <li><strong>Minor:</strong> Aesthetic feedback or small inconveniences.</li>\n</ul>\n<p>Address critical blocks first before refining smaller details.</p>",
+    "questions": [
+      {
+        "question": "What is iterative design?",
+        "options": [
+          "Designing once and handing off to developers",
+          "A repetitive cycle of designing, testing, and refining based on user feedback",
+          "Creating multiple identical layouts",
+          "Formatting code structures"
+        ],
+        "explanation": "Iterative design continually refines the product based on feedback loops."
+      },
+      {
+        "question": "How should usability feedback issues be prioritized?",
+        "options": [
+          "By how easy they are to fix",
+          "By the severity of their impact on user task completion",
+          "By which team member reported them",
+          "Randomly"
+        ],
+        "explanation": "Fixing critical blockers that stop users from completing goals takes precedence over cosmetics."
+      },
+      {
+        "question": "What defines a 'critical' usability issue?",
+        "options": [
+          "A spelling error in a label",
+          "An issue that completely blocks a user from completing their target task",
+          "A button that is slightly off-center",
+          "A font style that is hard to read"
+        ],
+        "explanation": "Critical issues are blocking defects (e.g., cannot find or submit the submit button)."
+      },
+      {
+        "question": "What is the best source of insights for your next design iteration?",
+        "options": [
+          "Competitor site designs only",
+          "Direct user behavior and feedback gathered during testing",
+          "The developer team's preferences",
+          "The CEO's suggestions"
+        ],
+        "explanation": "Observing real struggles during usability testing provides the most reliable directions for updates."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "title": "Designing for Accessibility (WCAG)",
+    "content": "<h2>Accessibility in UX Design</h2>\n<p>Accessibility (a11y) ensures that digital products are usable by everyone, including people with visual, motor, auditory, or cognitive disabilities.</p>\n<h3>WCAG Guidelines</h3>\n<p>The Web Content Accessibility Guidelines (WCAG) outline standards for digital accessibility, based on four principles (POUR):</p>\n<ul>\n    <li><strong>Perceivable:</strong> Users must be able to perceive information (e.g. text contrast, alt text).</li>\n    <li><strong>Operable:</strong> Interfaces must be operable (e.g. keyboard navigation, sufficient time).</li>\n    <li><strong>Understandable:</strong> Content and operations must be easy to understand.</li>\n    <li><strong>Robust:</strong> Content must be compatible with assistive technologies (like screen readers).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What does 'POUR' stand for in accessibility guidelines?",
+        "options": [
+          "Practical, Organized, Usable, Read",
+          "Perceivable, Operable, Understandable, Robust",
+          "Page, Object, User, Resource",
+          "Primary, Outline, Utility, Reset"
+        ],
+        "explanation": "POUR outlines the four pillars of accessibility guidelines under the WCAG standard."
+      },
+      {
+        "question": "What is a key practice for visual accessibility?",
+        "options": [
+          "Using light gray text on white backgrounds",
+          "Ensuring sufficient color contrast between text and background",
+          "Avoiding images altogether",
+          "Using tiny font sizes"
+        ],
+        "explanation": "A minimum contrast ratio of 4.5:1 is required for normal text under WCAG AA standards."
+      },
+      {
+        "question": "Why are alternative text (alt text) tags important on images?",
+        "options": [
+          "They make images load faster.",
+          "They allow screen readers to describe images to visually impaired users.",
+          "They are required by database indexes.",
+          "They style the image borders."
+        ],
+        "explanation": "Alt text describes image content to users who rely on assistive screen reader programs."
+      },
+      {
+        "question": "Which user group is helped by design accessibility improvements?",
+        "options": [
+          "Only users with permanent medical disabilities",
+          "Everyone, including users in bright sunlight or with temporary injuries",
+          "Only software engineers",
+          "Only database administrators"
+        ],
+        "explanation": "Accessible design benefits all users, providing curb-cut effects in digital spaces."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "title": "Developer Handoff & Specs",
+    "content": "<h2>Aligning Design and Engineering</h2>\n<p>Developer handoff is the phase where designs are shared with development teams to start coding.</p>\n<h3>Handoff Assets</h3>\n<p>A successful handoff includes:\n<ul>\n    <li>High-fidelity mockups with access to design inspection properties (inspect mode).</li>\n    <li>User flow diagrams outlining edge cases (e.g. error states, loading animations).</li>\n    <li>Interactive prototypes illustrating dynamic animations.</li>\n    <li>Design system tokens (colors, margins, font sizes) documented clearly.</li>\n</ul></p>",
+    "questions": [
+      {
+        "question": "What is the primary goal of the Developer Handoff phase?",
+        "options": [
+          "To sell products to users",
+          "To deliver all specs, layouts, and assets clearly to engineers",
+          "To draft new sitemaps",
+          "To host a database migration"
+        ],
+        "explanation": "Handoff ensures that the engineering team understands the visual layout and interaction requirements."
+      },
+      {
+        "question": "What are design tokens?",
+        "options": [
+          "Virtual currencies used in design apps",
+          "Core styling variables (colors, spacing, fonts) stored in a reusable format",
+          "HTML elements",
+          "Security tokens for database logs"
+        ],
+        "explanation": "Design tokens are atomic variables (e.g. HSL values, margin pixels) that keep design and code in sync."
+      },
+      {
+        "question": "Why should designers document error and loading states?",
+        "options": [
+          "To make files look larger",
+          "Because developers need to build them, and leaving them out forces developer assumptions",
+          "They don't need documenting.",
+          "They are part of user personas."
+        ],
+        "explanation": "Documenting edge cases ensures developers don't have to guess or improvise state behaviors."
+      },
+      {
+        "question": "Which feature of Figma allows developers to inspect styles and dimensions?",
+        "options": [
+          "Dev Mode / Inspect Tab",
+          "Pen Tool",
+          "Components Panel",
+          "Auto Layout"
+        ],
+        "explanation": "Dev Mode provides developers with measurement guides and CSS/SVG codes for elements."
+      }
+    ]
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "title": "Declaring Variables (let, const, var)",
+    "content": "<h2>Understanding Variable Declarations</h2>\n<p>JavaScript offers three keywords to declare variables: <code>var</code>, <code>let</code>, and <code>const</code>. Understanding their scope and hoisting behaviors is essential for writing clean, bug-free code.</p>\n<h3>var</h3>\n<p>Historically, <code>var</code> was the only way to declare variables. It is function-scoped (or globally scoped if declared outside a function) and is hoisted to the top of its scope. Hoisting means the declaration is processed before code execution, initialized with <code>undefined</code>.</p>\n<h3>let and const</h3>\n<p>Introduced in ES6, <code>let</code> and <code>const</code> are block-scoped, meaning they only exist within the curly braces <code>{}</code> in which they are defined. They are also hoisted, but they are placed in a \"Temporal Dead Zone\" (TDZ) and cannot be accessed before their declaration line is executed.</p>\n<ul>\n    <li><strong>let:</strong> Allows re-assignment of values. Use this when the value of the variable will change over time.</li>\n    <li><strong>const:</strong> Prevents re-assignment. It represents a constant reference. Note that object properties or array elements of a <code>const</code> variable can still be modified.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which keyword introduces block scope and allows reassignment?",
+        "options": [
+          "var",
+          "let",
+          "const",
+          "def"
+        ],
+        "explanation": "let is block-scoped and allows its value to be re-assigned later."
+      },
+      {
+        "question": "What happens if you try to reassign a variable declared with const?",
+        "options": [
+          "It silently fails.",
+          "It creates a global variable.",
+          "It throws a TypeError.",
+          "It re-declares the variable as let."
+        ],
+        "explanation": "Assigning to a const variable throws a TypeError: Assignment to constant variable."
+      },
+      {
+        "question": "What is the scope of a variable declared with var?",
+        "options": [
+          "Block scope",
+          "Global scope only",
+          "Function scope (or global if declared outside)",
+          "Lexical scope only"
+        ],
+        "explanation": "var variables are function-scoped, ignoring block boundaries like if statements or loops."
+      },
+      {
+        "question": "What is the Temporal Dead Zone (TDZ) in JavaScript?",
+        "options": [
+          "The period between entering scope and the variable declaration being evaluated",
+          "The time a server takes to process requests",
+          "A state where variables are garbage-collected",
+          "The zone inside asynchronous functions where variables expire"
+        ],
+        "explanation": "The TDZ is the period of execution where let or const variables are in scope but cannot be accessed before their declaration line is reached."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "title": "Primitive & Object Types",
+    "content": "<h2>JavaScript Data Types</h2>\n<p>JavaScript data types are divided into two main categories: Primitives and Objects.</p>\n<h3>Primitives</h3>\n<p>Primitives are immutable (their values cannot be changed) and are passed by value. There are 7 primitive types in JavaScript:</p>\n<ol>\n    <li><strong>Number:</strong> Double-precision float values.</li>\n    <li><strong>String:</strong> Textual data.</li>\n    <li><strong>Boolean:</strong> <code>true</code> or <code>false</code>.</li>\n    <li><strong>Undefined:</strong> A variable that has been declared but not assigned a value.</li>\n    <li><strong>Null:</strong> Represents the intentional absence of any object value.</li>\n    <li><strong>Symbol:</strong> Unique and immutable identifiers.</li>\n    <li><strong>BigInt:</strong> Integers of arbitrary precision.</li>\n</ol>\n<h3>Objects</h3>\n<p>Objects are mutable collections of properties and are passed by reference. Arrays, functions, and standard key-value maps are all structural object types in JavaScript.</p>",
+    "questions": [
+      {
+        "question": "Which of the following is NOT a primitive data type in JavaScript?",
+        "options": [
+          "String",
+          "Array",
+          "Boolean",
+          "Symbol"
+        ],
+        "explanation": "Arrays are structural object types, whereas String, Boolean, and Symbol are primitives."
+      },
+      {
+        "question": "What does typeof null return in JavaScript?",
+        "options": [
+          "'null'",
+          "'undefined'",
+          "'object'",
+          "'string'"
+        ],
+        "explanation": "typeof null returns 'object'. This is a historical bug in JavaScript that was never fixed to maintain backward compatibility."
+      },
+      {
+        "question": "Which type is used to represent integers of arbitrary precision?",
+        "options": [
+          "Number",
+          "Float",
+          "Decimal",
+          "BigInt"
+        ],
+        "explanation": "BigInt was introduced to represent whole numbers larger than 2^53 - 1 safely."
+      },
+      {
+        "question": "How are primitive values compared in JavaScript?",
+        "options": [
+          "By reference",
+          "By value",
+          "By type only",
+          "By identity in memory"
+        ],
+        "explanation": "Primitives are compared by value. Two strings are equal if they contain the exact same characters."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "title": "Type Coercion & Comparison (== vs ===)",
+    "content": "<h2>Understanding Comparison Operators</h2>\n<p>JavaScript supports both loose comparison (<code>==</code>) and strict comparison (<code>===</code>). The difference lies in how they handle operands of different types.</p>\n<h3>Type Coercion</h3>\n<p>Type coercion is the automatic or implicit conversion of values from one data type to another. For example, when adding a number and a string (<code>5 + '5'</code>), JavaScript coerces the number to a string and returns <code>'55'</code>.</p>\n<h3>Loose Equality (==)</h3>\n<p>The loose equality operator compares two values for equality after performing type conversion if the types are different. This can lead to unexpected behaviors:</p>\n<pre><code>0 == false // true\n'' == 0    // true\nnull == undefined // true\n</code></pre>\n<h3>Strict Equality (===)</h3>\n<p>The strict equality operator compares both the values and the types. No type coercion occurs. If the types are different, it returns <code>false</code>. It is highly recommended to use <code>===</code> to avoid bugs.</p>",
+    "questions": [
+      {
+        "question": "What is the main difference between == and ===?",
+        "options": [
+          "== performs type coercion before comparing; === does not.",
+          "=== performs type coercion; == does not.",
+          "== is faster than ===.",
+          "=== compares references; == compares values."
+        ],
+        "explanation": "== attempts to convert different types to a common type before comparison, while === checks both type and value equality without coercion."
+      },
+      {
+        "question": "What is the result of '5' == 5 and '5' === 5?",
+        "options": [
+          "false and false",
+          "true and true",
+          "true and false",
+          "false and true"
+        ],
+        "explanation": "'5' == 5 evaluates to true because the string '5' is coerced to the number 5. '5' === 5 evaluates to false because they are of different types (string vs number)."
+      },
+      {
+        "question": "What does null == undefined evaluate to?",
+        "options": [
+          "true",
+          "false",
+          "TypeError",
+          "undefined"
+        ],
+        "explanation": "Using loose equality (==), null and undefined are equal to each other."
+      },
+      {
+        "question": "What is the result of [] == false?",
+        "options": [
+          "true",
+          "false",
+          "TypeError",
+          "undefined"
+        ],
+        "explanation": "An empty array is coerced to an empty string, which is then coerced to 0, matching the coercion of false to 0. Hence, it evaluates to true."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "title": "Template Literals & Methods",
+    "content": "<h2>String Manipulation & Templates</h2>\n<p>Strings are a core primitive type. ES6 introduced template literals to make string formatting, concatenation, and multi-line strings much cleaner.</p>\n<h3>Template Literals</h3>\n<p>Template literals are enclosed in backticks (<code>`</code>) instead of single or double quotes. They allow you to embed expressions directly using the syntax <code>${expression}</code>.</p>\n<pre><code>const name = \"Alice\";\nconsole.log(`Hello, ${name}!`); // \"Hello, Alice!\"\n</code></pre>\n<h3>Essential String Methods</h3>\n<p>JavaScript provides many built-in methods to manipulate strings:</p>\n<ul>\n    <li><code>indexOf(substring)</code>: Returns the index of the first occurrence of the substring.</li>\n    <li><code>slice(start, end)</code>: Extracts a section of a string and returns it as a new string.</li>\n    <li><code>replace(target, replacement)</code>: Replaces occurrences of a substring.</li>\n    <li><code>trim()</code>: Removes whitespace from both ends of the string.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which characters are used to define a template literal?",
+        "options": [
+          "Single quotes ('')",
+          "Double quotes (\"\")",
+          "Backticks (``)",
+          "Parentheses (())"
+        ],
+        "explanation": "Backticks (``) are used to define template literals in JavaScript."
+      },
+      {
+        "question": "How do you embed an expression inside a template literal?",
+        "options": [
+          "#(expression)",
+          "${expression}",
+          "{{expression}}",
+          "[expression]"
+        ],
+        "explanation": "The syntax ${expression} is used to inject dynamic variables and expressions into a template literal."
+      },
+      {
+        "question": "What does the String method slice(1, 4) do?",
+        "options": [
+          "Extracts characters from index 1 up to (but not including) index 4",
+          "Extracts characters from index 1 to 4 inclusive",
+          "Removes characters from index 1 to 4",
+          "Splits the string into 4 parts starting from index 1"
+        ],
+        "explanation": "slice(start, end) extracts text starting at 'start' up to, but not including, the 'end' index."
+      },
+      {
+        "question": "Which method removes whitespace from both ends of a string?",
+        "options": [
+          "strip()",
+          "clean()",
+          "trim()",
+          "truncate()"
+        ],
+        "explanation": "The trim() method removes whitespace characters from the beginning and the end of a string."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "title": "Function Declarations vs Expressions",
+    "content": "<h2>Defining Functions</h2>\n<p>In JavaScript, functions can be defined in multiple ways, primarily as Function Declarations or Function Expressions. The key difference lies in hoisting behavior.</p>\n<h3>Function Declarations</h3>\n<p>A function declaration defines a named function using the <code>function</code> keyword. Because of hoisting, you can invoke a function declaration before it is defined in the source code.</p>\n<pre><code>greet(); // \"Hello!\"\nfunction greet() {\n  console.log(\"Hello!\");\n}\n</code></pre>\n<h3>Function Expressions</h3>\n<p>A function expression defines a function inside an expression (often assigned to a variable). Function expressions are not hoisted in the same way; if assigned to a <code>let</code> or <code>const</code> variable, they cannot be called before they are declared.</p>\n<pre><code>// This will throw a ReferenceError:\nsayHi(); \nconst sayHi = function() {\n  console.log(\"Hi!\");\n};\n</code></pre>",
+    "questions": [
+      {
+        "question": "Which function type can be called before its definition in the code?",
+        "options": [
+          "Function Expression",
+          "Function Declaration",
+          "Arrow Function",
+          "Anonymous Function"
+        ],
+        "explanation": "Function Declarations are fully hoisted, allowing them to be invoked anywhere in their containing scope."
+      },
+      {
+        "question": "What type of error is thrown when calling a const-assigned function expression before its declaration?",
+        "options": [
+          "TypeError",
+          "ReferenceError",
+          "SyntaxError",
+          "RangeError"
+        ],
+        "explanation": "It throws a ReferenceError because the variable is in the Temporal Dead Zone (TDZ) and hasn't been initialized."
+      },
+      {
+        "question": "What is an anonymous function?",
+        "options": [
+          "A function with no name",
+          "A function that cannot be called",
+          "A function declared without the function keyword",
+          "A function that has no parameters"
+        ],
+        "explanation": "An anonymous function is a function defined without an explicit identifier/name."
+      },
+      {
+        "question": "Which keyword can be used inside a function to return a value to the caller?",
+        "options": [
+          "give",
+          "send",
+          "return",
+          "output"
+        ],
+        "explanation": "The return statement ends function execution and specifies a value to be returned to the function caller."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "title": "Arrow Functions & Lexical this",
+    "content": "<h2>Modern JavaScript Arrow Functions</h2>\n<p>ES6 introduced arrow functions (<code>() => {}</code>), which provide a shorter syntax and change how the <code>this</code> keyword behaves.</p>\n<h3>Syntax Shortcuts</h3>\n<p>If an arrow function has only one parameter, parenthese are optional. If it contains only a single expression, the curly braces and the <code>return</code> keyword can be omitted:</p>\n<pre><code>const double = x => x * 2;\n</code></pre>\n<h3>Lexical this</h3>\n<p>Standard functions define their own <code>this</code> context based on how they are called (e.g. as a method, globally, or with call/apply). Arrow functions do not have their own <code>this</code> binding. Instead, they inherit <code>this</code> from their surrounding lexical scope. This is extremely useful for callbacks, especially inside classes or event handlers.</p>",
+    "questions": [
+      {
+        "question": "How do arrow functions determine the value of 'this'?",
+        "options": [
+          "Based on the object that calls them",
+          "They inherit it from their enclosing lexical context.",
+          "It is always undefined.",
+          "It is always the global window object."
+        ],
+        "explanation": "Arrow functions do not have their own 'this'. They capture the 'this' value of the enclosing execution context."
+      },
+      {
+        "question": "Which of the following is a valid arrow function shorthand for: (x) => { return x + 1; }?",
+        "options": [
+          "x => x + 1",
+          "x => { x + 1 }",
+          "() => x + 1",
+          "x -> x + 1"
+        ],
+        "explanation": "If there is only one argument, parentheses can be omitted, and with a single expression, the braces and return keyword are implied."
+      },
+      {
+        "question": "Can arrow functions be used as constructors with the 'new' keyword?",
+        "options": [
+          "Yes, always.",
+          "Yes, if they have a name.",
+          "No, they throw a TypeError.",
+          "No, they return null instead of an object."
+        ],
+        "explanation": "Arrow functions lack a prototype property and a constructor construct, meaning they cannot be invoked with 'new'."
+      },
+      {
+        "question": "Do arrow functions have their own 'arguments' object?",
+        "options": [
+          "Yes, just like normal functions.",
+          "No, they inherit it from the parent scope.",
+          "Yes, but only in strict mode.",
+          "No, they use parameters instead."
+        ],
+        "explanation": "Arrow functions do not have their own 'arguments' object. They inherit 'arguments' lexically from their enclosing scope."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "title": "Understanding Scope & Scope Chain",
+    "content": "<h2>Understanding Scope</h2>\n<p>Scope determines the visibility and accessibility of variables and functions in different parts of your code.</p>\n<h3>Types of Scope</h3>\n<ul>\n    <li><strong>Global Scope:</strong> Variables declared outside of any function or block are globally accessible.</li>\n    <li><strong>Function Scope:</strong> Variables declared within a function using <code>var</code>, <code>let</code>, or <code>const</code> are local to that function.</li>\n    <li><strong>Block Scope:</strong> Variables declared with <code>let</code> or <code>const</code> inside curly braces <code>{}</code> are only accessible inside that block.</li>\n</ul>\n<h3>The Scope Chain</h3>\n<p>When resolving a variable, JavaScript starts at the current inner-most scope and searches outwards through nested scopes until it finds the variable or reaches the global scope. If the variable is not found anywhere, a <code>ReferenceError</code> is thrown.</p>",
+    "questions": [
+      {
+        "question": "What is block scope in JavaScript?",
+        "options": [
+          "Variables only accessible inside functions",
+          "Variables only accessible inside curly braces ({})",
+          "Variables accessible anywhere in the script",
+          "Variables stored in the browser storage"
+        ],
+        "explanation": "Block scope restricts variable accessibility to the specific block (e.g. inside an if, for, or raw curly braces) where it was defined using let or const."
+      },
+      {
+        "question": "What happens if a variable is not found in the local scope?",
+        "options": [
+          "The engine looks in the parent/outer scopes.",
+          "It immediately throws an error.",
+          "It creates a variable with a value of null.",
+          "It restarts the function execution."
+        ],
+        "explanation": "JavaScript traverses the scope chain outwards, looking at parent scopes until it finds the variable or reaches the global scope."
+      },
+      {
+        "question": "Which declaration keyword does NOT respect block scope?",
+        "options": [
+          "let",
+          "const",
+          "var",
+          "class"
+        ],
+        "explanation": "var is function-scoped and does not recognize block bounds."
+      },
+      {
+        "question": "What is lexical scope?",
+        "options": [
+          "Scope determined at runtime during execution",
+          "Scope determined at compile time by the placement of variables in source code",
+          "Scope that changes dynamically based on function callers",
+          "Scope limited to class definitions only"
+        ],
+        "explanation": "Lexical scope means that nested functions have access to variables declared in their outer scope based on where they are written in the code."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "title": "Closures & Lexical Environments",
+    "content": "<h2>Mastering Closures</h2>\n<p>A closure is a fundamental concept in JavaScript. It is the combination of a function bundled together with references to its surrounding state (the lexical environment).</p>\n<h3>How Closures Work</h3>\n<p>In JavaScript, functions retain access to their lexical scope even when they are executed outside that scope. This happens because the inner function keeps a reference to its outer lexical environment.</p>\n<pre><code>function makeCounter() {\n  let count = 0;\n  return function() {\n    return ++count;\n  };\n}\nconst counter = makeCounter();\nconsole.log(counter()); // 1\nconsole.log(counter()); // 2\n</code></pre>\n<h3>Practical Applications</h3>\n<p>Closures are commonly used for:\n<ul>\n    <li>Data encapsulation/private variables.</li>\n    <li>State preservation in callbacks and event handlers.</li>\n    <li>Function currying and partial application.</li>\n</ul></p>",
+    "questions": [
+      {
+        "question": "What is a closure in JavaScript?",
+        "options": [
+          "A function that returns another function",
+          "The combination of a function and its lexical environment",
+          "A method to close database connections",
+          "A strict mode restriction"
+        ],
+        "explanation": "A closure allows an inner function to remember and access variables from its outer scope even after the outer function has completed execution."
+      },
+      {
+        "question": "In the counter example, why does 'count' persist after 'makeCounter' finishes?",
+        "options": [
+          "Because 'count' is a global variable",
+          "Because the returned function maintains a closure over the lexical environment of 'makeCounter'",
+          "Because JavaScript does not delete unused variables",
+          "Because it is stored in the session cookie"
+        ],
+        "explanation": "The returned function holds a reference to the environment where 'count' was created, preventing garbage collection of 'count'."
+      },
+      {
+        "question": "What is a primary benefit of using closures?",
+        "options": [
+          "Faster loop executions",
+          "Reducing memory footprint of scripts",
+          "Data encapsulation and private variables",
+          "Auto-formatting code styles"
+        ],
+        "explanation": "Closures allow developers to simulate private variables, exposing only authorized methods to modify internal state."
+      },
+      {
+        "question": "Can a closure access variables from an outer function that has already returned?",
+        "options": [
+          "Yes, this is the core characteristic of closures.",
+          "No, it throws a ReferenceError.",
+          "Only if they were declared with var.",
+          "Only in asynchronous functions."
+        ],
+        "explanation": "Yes, closures capture and preserve variable references from their containing scope after the outer function executes."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 3: Arrays & Objects",
+    "title": "Array Methods (map, filter, reduce)",
+    "content": "<h2>Functional Array Operations</h2>\n<p>JavaScript provides powerful array methods for mapping, filtering, and reducing arrays in a clean, declarative style.</p>\n<h3>map</h3>\n<p>The <code>map()</code> method creates a new array populated with the results of calling a provided function on every element in the calling array. It is non-mutating.</p>\n<pre><code>const doubles = [1, 2, 3].map(x => x * 2); // [2, 4, 6]\n</code></pre>\n<h3>filter</h3>\n<p>The <code>filter()</code> method creates a shallow copy of a portion of a given array, filtered down to just the elements that pass the test implemented by the provided function.</p>\n<pre><code>const evens = [1, 2, 3, 4].filter(x => x % 2 === 0); // [2, 4]\n</code></pre>\n<h3>reduce</h3>\n<p>The <code>reduce()</code> method executes a user-supplied \"reducer\" callback function on each element of the array, passing in the return value from the calculation on the preceding element. The final result of running the reducer across all elements is a single value.</p>",
+    "questions": [
+      {
+        "question": "Which array method returns a new array of the same length containing modified values?",
+        "options": [
+          "filter",
+          "forEach",
+          "map",
+          "reduce"
+        ],
+        "explanation": "map() transforms each element in an array and returns a new array of identical length."
+      },
+      {
+        "question": "What does the filter() method do?",
+        "options": [
+          "Modifies every element in place",
+          "Returns a new array containing elements that pass a test condition",
+          "Combines all elements into a single value",
+          "Finds the index of the first matching element"
+        ],
+        "explanation": "filter() returns a subset of elements that return true for the callback predicate."
+      },
+      {
+        "question": "What is the purpose of the second argument of reduce()?",
+        "options": [
+          "The callback function",
+          "The index to start at",
+          "The initial value of the accumulator",
+          "The length constraint"
+        ],
+        "explanation": "The second parameter of reduce specifies the initial value of the accumulator on the first call."
+      },
+      {
+        "question": "Does map() mutate the original array?",
+        "options": [
+          "No, it returns a new array.",
+          "Yes, it modifies the elements in place.",
+          "Only if declared with let.",
+          "Yes, if the array contains objects."
+        ],
+        "explanation": "map() is pure and does not mutate the array it is called on; it returns a fresh array."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 3: Arrays & Objects",
+    "title": "Working with Objects",
+    "content": "<h2>Understanding JavaScript Objects</h2>\n<p>Objects are key-value collections that form the backbone of JavaScript. They can be created using the literal syntax <code>{}</code>.</p>\n<h3>Accessing Properties</h3>\n<p>Properties can be accessed using either dot notation (<code>obj.property</code>) or bracket notation (<code>obj['property']</code>).</p>\n<ul>\n    <li><strong>Dot Notation:</strong> Cleaner and easier to read. However, keys must be valid JavaScript identifiers.</li>\n    <li><strong>Bracket Notation:</strong> Necessary when property keys contain spaces, special characters, or are determined dynamically via variables.</li>\n</ul>\n<pre><code>const user = { name: \"Bob\", \"user-role\": \"admin\" };\nconsole.log(user.name); // Bob\nconsole.log(user[\"user-role\"]); // admin\n</code></pre>\n<h3>Object Methods</h3>\n<p>The global <code>Object</code> constructor provides useful utilities:</p>\n<ul>\n    <li><code>Object.keys(obj)</code>: Returns an array of keys.</li>\n    <li><code>Object.values(obj)</code>: Returns an array of values.</li>\n    <li><code>Object.entries(obj)</code>: Returns an array of key-value pairs.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which notation MUST be used if the property name is stored in a variable?",
+        "options": [
+          "Dot notation",
+          "Bracket notation",
+          "Arrow notation",
+          "String notation"
+        ],
+        "explanation": "Bracket notation resolves the expression inside the brackets to determine the property key dynamically."
+      },
+      {
+        "question": "What is returned by Object.keys(obj)?",
+        "options": [
+          "An array of keys",
+          "An array of values",
+          "An array of arrays of keys and values",
+          "A JSON string"
+        ],
+        "explanation": "Object.keys() returns an array containing the enumerable string-keyed property names of the object."
+      },
+      {
+        "question": "What is the output of Object.values({ a: 1, b: 2 })?",
+        "options": [
+          "['a', 'b']",
+          "[1, 2]",
+          "[['a', 1], ['b', 2]]",
+          "{ a: 1, b: 2 }"
+        ],
+        "explanation": "Object.values() returns the values of the object's properties, which are [1, 2]."
+      },
+      {
+        "question": "How do you check if a property exists directly on an object?",
+        "options": [
+          "obj.hasProperty('key')",
+          "'key' in obj",
+          "obj.exists('key')",
+          "obj.find('key')"
+        ],
+        "explanation": "The 'in' operator checks if the specified property is in the object or its prototype chain."
+      }
+    ]
+  }
+]

@@ -1,0 +1,386 @@
+[
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "title": "Introduction to Design Thinking",
+    "content": "<h2>Understanding Design Thinking</h2>\n<p>Design Thinking is a human-centered approach to innovation that integrates the needs of people, the possibilities of technology, and the requirements for business success.</p>\n<h3>Five Stages of Design Thinking</h3>\n<p>The process is iterative and non-linear, consisting of five core stages:</p>\n<ol>\n    <li><strong>Empathize:</strong> Research your users' needs to gain a deep understanding of their behaviors and challenges.</li>\n    <li><strong>Define:</strong> State your users' needs and problems as a clear problem statement.</li>\n    <li><strong>Ideate:</strong> Challenge assumptions and create ideas for innovative solutions.</li>\n    <li><strong>Prototype:</strong> Start creating representations of your solutions.</li>\n    <li><strong>Test:</strong> Try your solutions out with real users to get feedback.</li>\n</ol>",
+    "questions": [
+      {
+        "question": "Which stage of design thinking focuses on understanding the users' frustrations and goals?",
+        "options": [
+          "Define",
+          "Empathize",
+          "Ideate",
+          "Prototype"
+        ],
+        "explanation": "Empathize is all about user research, interviews, and observations to build empathy for who you are designing for."
+      },
+      {
+        "question": "Is Design Thinking a linear process?",
+        "options": [
+          "Yes, you must finish each step before moving to the next.",
+          "No, it is iterative and you frequently loop back to earlier steps based on new insights.",
+          "Only in small companies.",
+          "No, it is done entirely in a single workshop."
+        ],
+        "explanation": "Design thinking is fluid. Test results often lead you back to redefining the problem or generating new ideas."
+      },
+      {
+        "question": "What is the primary goal of the 'Define' stage?",
+        "options": [
+          "To sketch user interfaces",
+          "To create a clear problem statement based on user needs",
+          "To write frontend code",
+          "To interview target customers"
+        ],
+        "explanation": "The Define stage aggregates research insights into a concise user-centric problem statement."
+      },
+      {
+        "question": "Who is at the center of the Design Thinking methodology?",
+        "options": [
+          "The developers",
+          "The corporate executives",
+          "The users",
+          "The designers"
+        ],
+        "explanation": "It is a human-centered design approach, placing the end-users' goals and experiences at the heart of the design loop."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "title": "Empathizing with Users",
+    "content": "<h2>Building User Empathy</h2>\n<p>Empathy is the foundational element of user-centered design. To create solutions that work, you must set aside your own assumptions and see the world through the users' eyes.</p>\n<h3>Empathy Maps</h3>\n<p>An empathy map is a collaborative tool used to articulate what a user says, thinks, does, and feels. It helps teams align on user perspectives and spot hidden gaps in research.</p>\n<h3>User Personas</h3>\n<p>Personas are semi-fictional representations of your ideal users based on real data and research. They include demographics, motivations, frustrations, and goals, keeping the team focused on real human needs throughout development.</p>",
+    "questions": [
+      {
+        "question": "What are the four quadrants of a standard Empathy Map?",
+        "options": [
+          "Says, Thinks, Does, Feels",
+          "Likes, Dislikes, Buys, Sells",
+          "Looks, Acts, Speaks, Writes",
+          "Wants, Needs, Fears, Hopes"
+        ],
+        "explanation": "Empathy maps capture what users Say, Think, Do, and Feel to organize qualitative research."
+      },
+      {
+        "question": "What is a user persona in UX Design?",
+        "options": [
+          "A direct profile of one real client",
+          "A semi-fictional archetype representing a key user segment based on research",
+          "A list of target companies",
+          "A system user account role"
+        ],
+        "explanation": "Personas represent aggregate characteristics of user groups synthesized from field research."
+      },
+      {
+        "question": "Why should designers avoid design assumptions?",
+        "options": [
+          "Because they make projects take longer.",
+          "Because designers are not the actual end-users.",
+          "Because assumptions are illegal in design systems.",
+          "Assumptions are fine; they speed up development."
+        ],
+        "explanation": "Designing based on assumptions rather than real user behavior often results in products that are frustrating or useless to the target market."
+      },
+      {
+        "question": "Which research method is best for building empathy directly?",
+        "options": [
+          "Analyzing website log metrics",
+          "Direct user interviews and observations",
+          "Distributing generic survey links",
+          "Reading competitor product descriptions"
+        ],
+        "explanation": "One-on-one sessions and contextual inquiries yield deeper emotional insights than cold statistics."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "title": "Defining Problem Statements",
+    "content": "<h2>Crafting actionable problem statements</h2>\n<p>The defining phase is where you synthesize user insights to form a meaningful, human-centered statement of the problem to solve.</p>\n<h3>POV (Point of View) Statements</h3>\n<p>A good problem statement should be framed using the POV formula:\n<code>[User] needs [Need] because [Insight]</code>.</p>\n<p>Example: \"A busy working parent (User) needs to access healthy dinner recipes quickly (Need) because they want to spend more quality time with their kids instead of cooking all evening (Insight).\"</p>\n<h3>'How Might We' (HMW) Questions</h3>\n<p>Once you define the problem, reframe it into open-ended questions beginning with \"How Might We\". These act as launching pads for ideation brainstorms.</p>",
+    "questions": [
+      {
+        "question": "What is the primary formula for a Point of View (POV) statement?",
+        "options": [
+          "User needs [Need] because [Insight]",
+          "System allows [Action] with [Result]",
+          "Company sells [Product] to [Segment]",
+          "Designer creates [Mockup] using [Tool]"
+        ],
+        "explanation": "POV statements connect a user group, their specific need, and a deep emotional insight."
+      },
+      {
+        "question": "What does 'HMW' stand for in Design Thinking?",
+        "options": [
+          "How Many Ways",
+          "How Might We",
+          "How Much Work",
+          "Help Me Write"
+        ],
+        "explanation": "How Might We is a creative query technique used to brainstorm solutions to defined problems."
+      },
+      {
+        "question": "A good problem statement should be focused on:",
+        "options": [
+          "The business profit targets",
+          "The technical stack details",
+          "The human users and their needs",
+          "The specific UI layout shapes"
+        ],
+        "explanation": "Problem statements must remain user-centric, framing the issue through human experience rather than business metrics."
+      },
+      {
+        "question": "Why should problem statements avoid mentioning specific solutions?",
+        "options": [
+          "To prevent narrowing the scope of brainstorming too early",
+          "To avoid developer confusion",
+          "Because solutions are defined in the code",
+          "To make the statement look shorter"
+        ],
+        "explanation": "Focusing on solutions prematurely restricts ideation. Keep the statement focused on the core challenge."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "title": "Ideation & Crazy Eights",
+    "content": "<h2>Generating Ideas</h2>\n<p>Ideation is the stage where you generate as many ideas as possible. The rule of thumb here is: <strong>quantity over quality</strong>. Refinement happens later.</p>\n<h3>Crazy Eights</h3>\n<p>Crazy Eights is a fast-paced sketching exercise designed to challenge assumptions and push past the first, most obvious ideas.</p>\n<p>Each designer folds a piece of paper into eight panels. A timer is set for 8 minutes, and everyone must sketch one distinct layout/solution idea per panel (1 minute per sketch). This constraints forces quick thinking and unlocks creative patterns.</p>",
+    "questions": [
+      {
+        "question": "What is the core rule of the initial ideation phase?",
+        "options": [
+          "Focus strictly on feasible ideas",
+          "Write detailed code logic",
+          "Prioritize quantity of ideas over quality",
+          "Keep layouts pixel-perfect"
+        ],
+        "explanation": "Ideation is about casting a wide net. Sifting and critique are deferred to later reviews."
+      },
+      {
+        "question": "What is the time constraint for the Crazy Eights exercise?",
+        "options": [
+          "8 hours",
+          "8 minutes (1 minute per sketch)",
+          "8 days",
+          "8 seconds"
+        ],
+        "explanation": "Crazy Eights is a rapid-fire technique requiring 8 sketches in 8 minutes."
+      },
+      {
+        "question": "How is a Crazy Eights sheet physically prepared?",
+        "options": [
+          "Cut into 8 individual cards",
+          "Folded into 8 panels",
+          "Colored with 8 pencils",
+          "Stapled to 8 boards"
+        ],
+        "explanation": "Folding a single sheet of paper into eight sections organizes the workspace for the fast sketches."
+      },
+      {
+        "question": "What is a major benefit of the Crazy Eights exercise?",
+        "options": [
+          "It produces final high-fidelity assets.",
+          "It forces designers to move past their first, obvious ideas.",
+          "It generates clean CSS stylesheets.",
+          "It serves as a developer contract."
+        ],
+        "explanation": "The fast pace blocks self-censorship, forcing designers to think of novel variations of their ideas."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "title": "Qualitative vs Quantitative Methods",
+    "content": "<h2>Understanding UX Research</h2>\n<p>User research helps designers make data-driven decisions instead of relying on opinions. Research methods are split into Qualitative and Quantitative.</p>\n<h3>Qualitative Research (The 'Why')</h3>\n<p>Deals with observing user behaviors, thoughts, and frustrations. It relies on direct feedback and observations. Examples: User interviews, focus groups, and usability studies. It explains <strong>why</strong> users behave the way they do.</p>\n<h3>Quantitative Research (The 'What')</h3>\n<p>Deals with numbers, metrics, and structured datasets. Examples: Analytics data, heatmaps, A/B tests, and surveys with rating scales. It answers <strong>what</strong> users are doing, at what volume, and where they drop off.</p>",
+    "questions": [
+      {
+        "question": "Which research type answers the 'why' behind user behavior?",
+        "options": [
+          "Quantitative",
+          "Qualitative",
+          "A/B Testing",
+          "Analytics"
+        ],
+        "explanation": "Qualitative research studies subjective experiences, motivations, and pain points."
+      },
+      {
+        "question": "Which of the following is a quantitative research method?",
+        "options": [
+          "One-on-one user interview",
+          "Analyzing click heatmaps and page metrics",
+          "Affinity mapping session",
+          "Cognitive walkthrough"
+        ],
+        "explanation": "Click heatmaps and page metrics provide numerical statistics, which is quantitative."
+      },
+      {
+        "question": "Why should a UX designer use BOTH research types?",
+        "options": [
+          "To look more professional",
+          "Quantitative shows what is happening; qualitative explains why it is happening.",
+          "It is required by WCAG guidelines.",
+          "One is done by designers, the other by programmers."
+        ],
+        "explanation": "Combining stats with human stories gives a complete view of the product's UX health."
+      },
+      {
+        "question": "What does A/B testing compare?",
+        "options": [
+          "Two designs to see which performs better based on metrics",
+          "A designer's work vs a programmer's code",
+          "The cost of building two different features",
+          "Two target user personas"
+        ],
+        "explanation": "A/B testing serves version A to half the users and version B to the other half, measuring conversions."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "title": "Designing Effective Surveys & Interviews",
+    "content": "<h2>Designing Surveys & Conducting Interviews</h2>\n<p>Gathering high-quality user feedback requires careful preparation to prevent introducing bias.</p>\n<h3>Effective User Interviews</h3>\n<ul>\n    <li><strong>Ask open-ended questions:</strong> Avoid questions that can be answered with a simple 'yes' or 'no'. Use \"Tell me about...\" or \"How do you...\"</li>\n    <li><strong>Avoid leading questions:</strong> Instead of \"Why do you love this feature?\", ask \"What is your experience using this feature?\"</li>\n    <li><strong>Embrace silence:</strong> Give the interviewee space to speak and elaborate.</li>\n</ul>\n<h3>Survey Design</h3>\n<p>Keep surveys short, target specific user groups, and mix multiple-choice rating scales (quantitative) with a few text input fields (qualitative).</p>",
+    "questions": [
+      {
+        "question": "Which of the following is an open-ended question?",
+        "options": [
+          "Do you like our app?",
+          "Is the menu easy to find?",
+          "Tell me about a time you struggled to complete a purchase online.",
+          "Would you recommend this to a friend?"
+        ],
+        "explanation": "Asking a user to describe a specific memory prompts detailed storytelling rather than a binary yes/no reply."
+      },
+      {
+        "question": "What is a leading question in research?",
+        "options": [
+          "A question that guides the interviewee toward a specific answer",
+          "The first question in a survey",
+          "A question asked by the lead designer",
+          "An open-ended prompt"
+        ],
+        "explanation": "Leading questions contaminate research by suggesting a preferred or expected answer."
+      },
+      {
+        "question": "Why is it important to test survey questions before sending them out?",
+        "options": [
+          "To ensure the layout looks attractive",
+          "To check for confusing language or biased questions",
+          "To start gathering response data",
+          "Surveys don't need testing."
+        ],
+        "explanation": "Pre-testing prevents publishing confusing or double-barreled questions that could spoil your data."
+      },
+      {
+        "question": "What is a best practice when an interviewee falls silent?",
+        "options": [
+          "Immediately ask the next question",
+          "Answer the question for them",
+          "Wait patiently and allow them to gather their thoughts",
+          "End the interview session"
+        ],
+        "explanation": "Silences often precede the most insightful reflections; interrupting them can cost valuable feedback."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "title": "Conducting Usability Testing",
+    "content": "<h2>Testing Layout Usability</h2>\n<p>Usability testing is the process of evaluating a product by testing it with representative users.</p>\n<h3>Key Principles</h3>\n<ul>\n    <li><strong>Test tasks, not features:</strong> Give users a realistic goal (e.g. \"Find a laptop under $800 and add it to your cart\") rather than telling them what buttons to click.</li>\n    <li><strong>Think-aloud protocol:</strong> Ask users to speak their thoughts, actions, and feelings out loud as they complete the tasks.</li>\n    <li><strong>Observe friction:</strong> Watch where users hesitate, click the wrong link, or express frustration. What they do is often more telling than what they say.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is the 'think-aloud' protocol in usability testing?",
+        "options": [
+          "The designer explaining how the app works out loud",
+          "The user vocalizing their thought process as they perform tasks",
+          "The team reading test scripts together",
+          "A method for checking browser accessibility"
+        ],
+        "explanation": "Vocalizing thoughts helps the tester understand the user's mental model and frustrations."
+      },
+      {
+        "question": "How should tasks be presented to usability test participants?",
+        "options": [
+          "Step-by-step instructions of what buttons to click",
+          "Goal-oriented scenarios (e.g. 'Purchase a flight to Boston')",
+          "By showing them code examples",
+          "Letting them browse without any goal"
+        ],
+        "explanation": "Scenario-based tasks mimic real-world usage, revealing whether the navigation is intuitive."
+      },
+      {
+        "question": "What is the role of the moderator in a usability test?",
+        "options": [
+          "To defend the design decisions",
+          "To guide, observe, and avoid helping the user overcome friction",
+          "To write frontend code",
+          "To grade the user's performance"
+        ],
+        "explanation": "Helping the user bypass obstacles defeats the test; the moderator must observe raw difficulties."
+      },
+      {
+        "question": "According to research, how many users are usually enough to find 85% of usability issues?",
+        "options": [
+          "50-100",
+          "5",
+          "500",
+          "1"
+        ],
+        "explanation": "Jakob Nielsen's research shows that testing with just 5 users exposes the vast majority of usability flaws."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "title": "Affinity Mapping & Synthesis",
+    "content": "<h2>Synthesizing Research Findings</h2>\n<p>After research, you are left with transcripts, survey results, and notes. The next step is synthesizing this data to uncover actionable insights.</p>\n<h3>Affinity Mapping</h3>\n<p>Affinity mapping is a collaborative process where the team writes down research observations on sticky notes and groups them based on natural relationships.\nThis categorizes feedback and helps identify major pain points and design opportunities.</p>\n<h3>From Findings to Insights</h3>\n<p>Grouping cards reveals trends. The team can translate these categories into core insights and feature recommendations.</p>",
+    "questions": [
+      {
+        "question": "What is an Affinity Map used for?",
+        "options": [
+          "Designing color palettes",
+          "Grouping and categorizing qualitative research notes to identify patterns",
+          "Calculating project budgets",
+          "Creating database relational links"
+        ],
+        "explanation": "Affinity mapping organizes raw research observations into clustered groups of shared topics."
+      },
+      {
+        "question": "What physical or digital medium is most associated with affinity mapping?",
+        "options": [
+          "Spreadsheet cells",
+          "Sticky notes",
+          "Markdown documents",
+          "Video clips"
+        ],
+        "explanation": "Sticky notes (digital or physical) are easily rearranged, making them perfect for clustering."
+      },
+      {
+        "question": "Why is synthesis important in the design loop?",
+        "options": [
+          "It generates raw data.",
+          "It translates raw observations into patterns and actionable design directions.",
+          "It formats code stylesheets.",
+          "It serves as user-facing documentation."
+        ],
+        "explanation": "Without synthesis, you have raw data but no cohesive story about what needs changing."
+      },
+      {
+        "question": "Who should participate in synthesis sessions?",
+        "options": [
+          "Only the user research lead",
+          "The cross-functional product team (designers, developers, PMs)",
+          "Only the database architect",
+          "The end-users themselves"
+        ],
+        "explanation": "Involving developers and PMs early helps build a shared understanding of user issues."
+      }
+    ]
+  }
+]

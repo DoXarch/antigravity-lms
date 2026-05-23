@@ -1,0 +1,666 @@
+[
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "moduleTitle_ru": "Модуль 3: Создание каркасов (вайрфрейминг)",
+    "title": "Low-Fidelity Sketching",
+    "title_ru": "Низкодетализированные наброски (Low-Fidelity Sketching)",
+    "content": "<h2>Drafting Low-Fidelity Layouts</h2>\n<p>Wireframing is the skeleton of a design. It focuses on structure, layout, and content placement without the distraction of colors, fonts, or images.</p>\n<h3>Why Low-Fidelity?</h3>\n<p>Low-fidelity sketching (often on paper or whiteboards) is cheap, fast, and easy to change. Because they look temporary, stakeholders are more willing to give honest feedback on structural concepts, rather than minor details.</p>\n<h3>Best Practices</h3>\n<ul>\n    <li>Use placeholders like boxes with an 'X' to represent images.</li>\n    <li>Use placeholder lines or 'Lorem Ipsum' text for copy.</li>\n    <li>Focus on layout flow and visual hierarchy.</li>\n</ul>",
+    "content_ru": "<h2>Разработка низкодетализированных макетов</h2>\n<p>Вайрфрейминг (создание каркасов) — это скелет дизайна. Он фокусируется на структуре, компоновке и размещении контента, не отвлекаясь на цвета, шрифты или изображения.</p>\n<h3>Почему именно низкая детализация (Low-Fidelity)?</h3>\n<p>Низкодетализированные наброски (часто на бумаге или маркерных досках) — это дешевый, быстрый и простой способ внесения изменений. Поскольку они выглядят временными, заинтересованные стороны охотнее дают честную обратную связь по структурным концепциям, а не по мелким деталям.</p>\n<h3>Лучшие практики</h3>\n<ul>\n    <li>Используйте плейсхолдеры, такие как прямоугольники с буквой «X», для обозначения изображений.</li>\n    <li>Используйте линии-заполнители или текст «Lorem Ipsum» для копирайтинга.</li>\n    <li>Фокусируйтесь на логике макета и визуальной иерархии.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is the primary focus of wireframing?",
+        "question_ru": "Что является основным фокусом вайрфрейминга?",
+        "options": [
+          "Choosing brand colors",
+          "Defining page layout, structure, and content hierarchy",
+          "Writing frontend code",
+          "Detailing animation transitions"
+        ],
+        "options_ru": [
+          "Выбор фирменных цветов",
+          "Определение макета страницы, структуры и иерархии контента",
+          "Написание фронтенд-кода",
+          "Детализация анимационных переходов"
+        ],
+        "explanation": "Wireframes map out content blocks and navigation flows before applying visual treatments.",
+        "explanation_ru": "Вайрфреймы намечают блоки контента и навигационные потоки до применения визуального оформления."
+      },
+      {
+        "question": "Why is sketching on paper useful early in design?",
+        "question_ru": "Почему наброски на бумаге полезны на ранних стадиях проектирования?",
+        "options": [
+          "It produces final art assets.",
+          "It is cheap, rapid, and encourages structural feedback instead of detail critique.",
+          "It is easier to program from.",
+          "It ensures WCAG compliance automatically."
+        ],
+        "options_ru": [
+          "Они позволяют создавать готовые графические ресурсы.",
+          "Это дешево, быстро и стимулирует отзывы по структуре, а не критику деталей.",
+          "С них проще программировать.",
+          "Они автоматически гарантируют соответствие стандартам WCAG."
+        ],
+        "explanation": "Paper sketches prevent getting bogged down in pixels, keeping focus on layout ideas.",
+        "explanation_ru": "Бумажные наброски предотвращают застревание в пикселях, удерживая внимание на идеях компоновки."
+      },
+      {
+        "question": "How are images represented in a standard low-fidelity wireframe?",
+        "question_ru": "Как изображаются картинки в стандартном низкодетализированном каркасе?",
+        "options": [
+          "Detailed high-resolution stock photos",
+          "Colored shapes",
+          "Boxes containing an 'X'",
+          "Blank space only"
+        ],
+        "options_ru": [
+          "Детальные стоковые фотографии высокого разрешения",
+          "Цветные фигуры",
+          "Прямоугольники с буквой «X» внутри",
+          "Только пустое пространство"
+        ],
+        "explanation": "A box with a diagonal 'X' is the universal design pattern for an image placeholder.",
+        "explanation_ru": "Прямоугольник с диагональной буквой «X» — это универсальный паттерн проектирования для плейсхолдера изображения."
+      },
+      {
+        "question": "Should you use final typography in low-fidelity wireframes?",
+        "question_ru": "Следует ли использовать финальную типографику в низкодетализированных каркасах?",
+        "options": [
+          "Yes, to show the brand styling.",
+          "No, use simple generic block text to avoid stylistic distractions.",
+          "Only in dark mode designs.",
+          "Only for the main page header."
+        ],
+        "options_ru": [
+          "Да, чтобы продемонстрировать фирменный стиль.",
+          "Нет, используйте простой шаблонный текст, чтобы избежать стилистических отвлечений.",
+          "Только в дизайнах с темной темой.",
+          "Только для главного заголовка страницы."
+        ],
+        "explanation": "Generic text or lines keeps stakeholder reviews centered on structural architecture.",
+        "explanation_ru": "Шаблонный текст или линии позволяют удерживать обсуждения с заинтересованными сторонами вокруг структуры архитектуры."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "moduleTitle_ru": "Модуль 3: Создание каркасов (вайрфрейминг)",
+    "title": "Information Architecture & Sitemaps",
+    "title_ru": "Информационная архитектура и карты сайтов",
+    "content": "<h2>Organizing Content: Information Architecture</h2>\n<p>Information Architecture (IA) is the practice of deciding how to arrange the parts of something to make it understandable.</p>\n<h3>Sitemaps</h3>\n<p>A sitemap is a visual diagram showing the hierarchical structure of a website or application. It outlines the relationship between pages (e.g. parent, child, sibling pages) and maps out the navigation paths users can take.</p>\n<h3>Card Sorting</h3>\n<p>Card sorting is a research technique used to design or evaluate the information architecture of a site. Users group labels into categories that make logical sense to them, helping you design intuitive menus.</p>",
+    "content_ru": "<h2>Организация контента: информационная архитектура</h2>\n<p>Информационная архитектура (IA) — это практика структурирования и организации контента, направленная на то, чтобы сделать его понятным для пользователей.</p>\n<h3>Карты сайтов (Sitemaps)</h3>\n<p>Карта сайта — это визуальная схема, показывающая иерархическую структуру веб-сайта или приложения. Она описывает связи между страницами (например, родительские, дочерние, соседние страницы) и намечает навигационные пути пользователей.</p>\n<h3>Сортировка карточек (Card Sorting)</h3>\n<p>Сортировка карточек — это метод исследования, используемый для проектирования или оценки информационной архитектуры сайта. Пользователи группируют карточки с названиями разделов в категории, которые кажутся им логичными, что помогает проектировать интуитивно понятные меню.</p>",
+    "questions": [
+      {
+        "question": "What is Information Architecture (IA)?",
+        "question_ru": "Что такое информационная архитектура (IA)?",
+        "options": [
+          "The hardware structure of servers",
+          "The structural organization and classification of content to support usability",
+          "The code architecture of React apps",
+          "The choice of design fonts and spacing"
+        ],
+        "options_ru": [
+          "Аппаратная структура серверов",
+          "Структурная организация и классификация контента для обеспечения удобства использования (юзабилити)",
+          "Архитектура кода приложений React",
+          "Выбор шрифтов дизайна и расстояний"
+        ],
+        "explanation": "IA focuses on structuring content logically so users can navigate and locate information easily.",
+        "explanation_ru": "IA фокусируется на логическом структурировании контента, чтобы пользователи могли легко ориентироваться и находить информацию."
+      },
+      {
+        "question": "What does a sitemap diagram visualize?",
+        "question_ru": "Что визуализирует схема карты сайта?",
+        "options": [
+          "User interface color palettes",
+          "The folder structure of backend code",
+          "The hierarchical relationship and flow between app pages",
+          "The database table keys"
+        ],
+        "options_ru": [
+          "Цветовые палитры пользовательского интерфейса",
+          "Структуру папок бэкенд-кода",
+          "Иерархические взаимосвязи и переходы между страницами приложения",
+          "Ключи таблиц базы данных"
+        ],
+        "explanation": "Sitemaps illustrate the page structure, menu levels, and navigation paths of a platform.",
+        "explanation_ru": "Карты сайтов иллюстрируют структуру страниц, уровни меню и пути навигации на платформе."
+      },
+      {
+        "question": "What is the card sorting method used for?",
+        "question_ru": "Для чего используется метод сортировки карточек?",
+        "options": [
+          "Testing website load speeds",
+          "Helping design intuitive content categorization based on user input",
+          "Arranging database schemas",
+          "Calculating subscription fees"
+        ],
+        "options_ru": [
+          "Тестирования скорости загрузки веб-сайта",
+          "Помощи в проектировании интуитивно понятной категоризации контента на основе мнений пользователей",
+          "Организации схем баз данных",
+          "Расчета стоимости подписки"
+        ],
+        "explanation": "Card sorting lets users organize labels, showing how they group concepts in their minds.",
+        "explanation_ru": "Сортировка карточек позволяет пользователям упорядочивать ярлыки, показывая, как они группируют понятия в своем сознании."
+      },
+      {
+        "question": "Which of the following is a primary benefit of good IA?",
+        "question_ru": "Что из перечисленного является основным преимуществом хорошей IA?",
+        "options": [
+          "Faster API response rates",
+          "Users finding what they need with minimal cognitive effort",
+          "Fewer CSS code bugs",
+          "Higher graphic resolution"
+        ],
+        "options_ru": [
+          "Более высокая скорость ответа API",
+          "Поиск пользователями нужной информации с минимальными когнитивными усилиями",
+          "Меньшее количество багов в коде CSS",
+          "Более высокое графическое разрешение"
+        ],
+        "explanation": "When information is structured logically, users don't have to search or guess where menus lead.",
+        "explanation_ru": "Когда информация структурирована логически, пользователям не приходится блуждать по сайту или угадывать, куда ведут меню."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "moduleTitle_ru": "Модуль 3: Создание каркасов (вайрфрейминг)",
+    "title": "Visual Hierarchy & Gestalt Principles",
+    "title_ru": "Визуальная иерархия и гештальт-принципы",
+    "content": "<h2>Directing User Attention</h2>\n<p>Visual hierarchy refers to the arrangement or presentation of elements in a way that implies importance. Good hierarchy guides the user's eye to the most critical actions first.</p>\n<h3>Gestalt Principles</h3>\n<p>Originating from psychology, these principles describe how humans naturally group visual elements to make sense of the world:</p>\n<ul>\n    <li><strong>Proximity:</strong> Elements close to each other are perceived as a group.</li>\n    <li><strong>Similarity:</strong> Elements sharing visual traits (color, shape) are grouped together.</li>\n    <li><strong>Common Region:</strong> Elements enclosed within a border or background are seen as related.</li>\n    <li><strong>Continuity:</strong> The eye is drawn to follow paths and lines.</li>\n</ul>",
+    "content_ru": "<h2>Управление вниманием пользователя</h2>\n<p>Визуальная иерархия — это такое расположение или представление элементов, которое указывает на их важность. Хорошая иерархия направляет взгляд пользователя к наиболее важным действиям в первую очередь.</p>\n<h3>Гештальт-принципы</h3>\n<p>Происходящие из психологии, эти принципы описывают, как люди естественным образом группируют визуальные элементы для восприятия окружающего мира:</p>\n<ul>\n    <li><strong>Близость (Proximity):</strong> Элементы, расположенные близко друг к другу, воспринимаются как группа.</li>\n    <li><strong>Сходство (Similarity):</strong> Элементы, имеющие общие визуальные черты (цвет, форму), группируются вместе.</li>\n    <li><strong>Общая область (Common Region):</strong> Элементы, заключенные в рамку или находящиеся на общем фоне, воспринимаются как связанные.</li>\n    <li><strong>Непрерывность (Continuity):</strong> Глаз стремится следовать по путям и линиям.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which Gestalt principle states that objects close to each other are perceived as sharing a relation?",
+        "question_ru": "Какой гештальт-принцип утверждает, что объекты, расположенные близко друг к другу, воспринимаются как имеющие связь?",
+        "options": [
+          "Similarity",
+          "Proximity",
+          "Closure",
+          "Common Fate"
+        ],
+        "options_ru": [
+          "Сходство (Similarity)",
+          "Близость (Proximity)",
+          "Замкнутость (Closure)",
+          "Общая судьба (Common Fate)"
+        ],
+        "explanation": "Proximity means spatial closeness signals functional relationship to the brain.",
+        "explanation_ru": "Близость означает, что пространственная близость сигнализирует мозгу о функциональной связи элементов."
+      },
+      {
+        "question": "How can a designer create visual hierarchy on a page?",
+        "question_ru": "Как дизайнер может создать визуальную иерархию на странице?",
+        "options": [
+          "Making all elements the exact same size",
+          "Varying scale, weight, color, and spacing to emphasize key elements",
+          "Using as many different fonts as possible",
+          "Placing all content in the center"
+        ],
+        "options_ru": [
+          "Делая все элементы абсолютно одинакового размера",
+          "Варьируя масштаб, насыщенность, цвет и отступы для выделения ключевых элементов",
+          "Используя как можно больше различных шрифтов",
+          "Размещая весь контент по центру"
+        ],
+        "explanation": "Contrasting size, weight, and color lets you establish a clear reading order for the eye.",
+        "explanation_ru": "Контраст размера, насыщенности и цвета позволяет установить четкий порядок чтения для глаз."
+      },
+      {
+        "question": "Which principle is utilized when placing card items within borders?",
+        "question_ru": "Какой принцип используется при помещении элементов карточек в рамки?",
+        "options": [
+          "Proximity",
+          "Similarity",
+          "Common Region",
+          "Symmetry"
+        ],
+        "options_ru": [
+          "Близость (Proximity)",
+          "Сходство (Similarity)",
+          "Общая область (Common Region)",
+          "Симметрия (Symmetry)"
+        ],
+        "explanation": "Enclosing elements within a card container sets a clear boundary, grouping them visually.",
+        "explanation_ru": "Заключение элементов внутрь контейнера карточки устанавливает четкую границу, группируя их визуально."
+      },
+      {
+        "question": "What is the primary action on a landing page called in UX?",
+        "question_ru": "Как называется основное действие на целевой странице в UX?",
+        "options": [
+          "The Header Option",
+          "The Call to Action (CTA)",
+          "The Anchor Link",
+          "The Secondary Action"
+        ],
+        "options_ru": [
+          "Опция заголовка (Header Option)",
+          "Призыв к действию (CTA — Call to Action)",
+          "Якорная ссылка (Anchor Link)",
+          "Второстепенное действие (Secondary Action)"
+        ],
+        "explanation": "The CTA is the main action you want users to take (e.g. 'Sign Up', 'Buy Now').",
+        "explanation_ru": "CTA — это главное действие, которое вы хотите получить от пользователя (например, «Зарегистрироваться», «Купить сейчас»)."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 3: Wireframing",
+    "moduleTitle_ru": "Модуль 3: Создание каркасов (вайрфрейминг)",
+    "title": "Consistency & Design Patterns",
+    "title_ru": "Согласованность и паттерны проектирования",
+    "content": "<h2>Designing with Consistency</h2>\n<p>Consistency reduces cognitive load. If similar actions behave differently in different parts of your application, users will feel confused and frustrated.</p>\n<h3>Design Systems</h3>\n<p>A design system is a collection of reusable components, guided by clear standards, that can be assembled to build any number of applications.</p>\n<h3>Design Patterns</h3>\n<p>Design patterns are standardized solutions to common problems. Examples include search bars in headers, profile icons in top-right corners, and shopping carts. Breaking these patterns requires strong reasons, as users rely on them to navigate familiar interfaces.</p>",
+    "content_ru": "<h2>Проектирование с соблюдением согласованности</h2>\n<p>Согласованность (consistency) снижает когнитивную нагрузку. Если схожие действия ведут себя по-разному в разных частях вашего приложения, пользователи будут чувствовать себя растерянными и разочарованными.</p>\n<h3>Дизайн-системы</h3>\n<p>Дизайн-система — это коллекция переиспользуемых компонентов, руководствующаяся четкими стандартами, которая может быть собрана для создания любого количества приложений.</p>\n<h3>Паттерны проектирования (дизайн-паттерны)</h3>\n<p>Паттерны проектирования — это стандартизированные решения распространенных проблем. Примерами являются строки поиска в заголовках сайтов, иконки профилей в правом верхнем углу и корзины покупок. Нарушение этих паттернов требует веских причин, так как пользователи полагаются на них для навигации в привычных интерфейсах.</p>",
+    "questions": [
+      {
+        "question": "Why are design patterns like placing the search bar in the header useful?",
+        "question_ru": "Почему полезны такие паттерны проектирования, как размещение строки поиска в заголовке?",
+        "options": [
+          "They are legally mandated.",
+          "They leverage existing user habits from other websites, reducing learning time.",
+          "They require less code.",
+          "They are recommended by search engines."
+        ],
+        "options_ru": [
+          "Они закреплены на законодательном уровне.",
+          "Они используют существующие привычки пользователей по работе с другими сайтами, сокращая время на обучение.",
+          "Они требуют меньше кода.",
+          "Они рекомендуются поисковыми системами."
+        ],
+        "explanation": "Familiar layouts allow users to navigate immediately without having to figure out a new interface.",
+        "explanation_ru": "Знакомые компоновки позволяют пользователям мгновенно ориентироваться без необходимости разбираться в новом интерфейсе."
+      },
+      {
+        "question": "What is a major advantage of using a Design System?",
+        "question_ru": "В чем основное преимущество использования дизайн-системы?",
+        "options": [
+          "It removes the need for web hosting.",
+          "It ensures visual consistency and speeds up development via reusable blocks.",
+          "It guarantees zero server bugs.",
+          "It replaces the need for javascript coding."
+        ],
+        "options_ru": [
+          "Она избавляет от необходимости в веб-хостинге.",
+          "Она обеспечивает визуальную согласованность и ускоряет разработку за счет переиспользуемых блоков.",
+          "Она гарантирует отсутствие серверных багов.",
+          "Она заменяет необходимость программирования на JavaScript."
+        ],
+        "explanation": "Design systems align design and engineering teams on standard components and tokens.",
+        "explanation_ru": "Дизайн-системы координируют команды дизайнеров и разработчиков вокруг общих компонентов и токенов."
+      },
+      {
+        "question": "What is cognitive load?",
+        "question_ru": "Что такое когнитивная нагрузка?",
+        "options": [
+          "The processing power of a backend database",
+          "The amount of mental effort required by a user to complete a task",
+          "The weight of asset images on page speed",
+          "The number of users active on a server"
+        ],
+        "options_ru": [
+          "Вычислительная мощность бэкенд-базы данных",
+          "Объем умственных усилий, требуемый от пользователя для выполнения задачи",
+          "Влияние веса медиафайлов изображений на скорость страницы",
+          "Количество активных пользователей на сервере"
+        ],
+        "explanation": "High cognitive load causes user fatigue and errors; clean layouts minimize this friction.",
+        "explanation_ru": "Высокая когнитивная нагрузка вызывает утомление пользователей и приводит к ошибкам; чистые макеты сводят это трение к минимуму."
+      },
+      {
+        "question": "Which type of consistency refers to styling similarities within the same app?",
+        "question_ru": "Какой тип согласованности относится к стилистическому сходству внутри одного приложения?",
+        "options": [
+          "External consistency",
+          "Internal consistency",
+          "Relational consistency",
+          "Layout consistency"
+        ],
+        "options_ru": [
+          "Внешняя согласованность (External consistency)",
+          "Внутренняя согласованность (Internal consistency)",
+          "Реляционная согласованность (Relational consistency)",
+          "Согласованность макета (Layout consistency)"
+        ],
+        "explanation": "Internal consistency ensures buttons, input fields, and alerts look and behave identical across all pages of a single product.",
+        "explanation_ru": "Внутренняя согласованность гарантирует, что кнопки, поля ввода и предупреждения выглядят и ведут себя одинаково на всех страницах одного продукта."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "moduleTitle_ru": "Модуль 4: Прототипирование",
+    "title": "High-Fidelity & Interactive Prototypes",
+    "title_ru": "Высокодетализированные и интерактивные прототипы",
+    "content": "<h2>Interactive Prototypes</h2>\n<p>Interactive prototyping bridges the gap between static design specs and functional software. It simulates the real app experience for testing.</p>\n<h3>High-Fidelity</h3>\n<p>High-fidelity prototypes feature actual colors, real typography, branding, and imagery. They look and feel like a finished product, allowing for highly accurate user feedback during testing.</p>\n<h3>Transitions & Micro-interactions</h3>\n<p>Adding motion (like slide-out menus or hover state changes) helps users understand state transitions and provides satisfying feedback, making the app feel premium.</p>",
+    "content_ru": "<h2>Интерактивные прототипы</h2>\n<p>Интерактивное прототипирование устраняет разрыв между статичными спецификациями дизайна и функциональным программным обеспечением. Оно имитирует реальный пользовательский опыт работы с приложением для тестирования.</p>\n<h3>Высокая детализация (High-Fidelity)</h3>\n<p>Высокодетализированные прототипы содержат настоящие цвета, реальную типографику, брендинг и изображения. Они выглядят и ощущаются как готовый продукт, что позволяет получать очень точную обратную связь от пользователей во время тестирования.</p>\n<h3>Переходы и микроанимации (Micro-interactions)</h3>\n<p>Добавление анимации движения (например, выезжающих меню или изменения состояния при наведении) помогает пользователям понять переходы состояний интерфейса и обеспечивает приятный отклик, делая приложение более качественным.</p>",
+    "questions": [
+      {
+        "question": "What characterizes a high-fidelity prototype?",
+        "question_ru": "Что характеризует высокодетализированный (high-fidelity) прототип?",
+        "options": [
+          "Black and white layouts with placeholder boxes",
+          "Interactive components featuring real branding, colors, and final copy",
+          "The production database schema",
+          "The raw javascript source code files"
+        ],
+        "options_ru": [
+          "Черно-белые макеты с блоками-заполнителями",
+          "Интерактивные компоненты с реальным брендингом, цветами и финальными текстами",
+          "Схема рабочей базы данных",
+          "Исходные файлы JavaScript-кода"
+        ],
+        "explanation": "High-fidelity mockups closely match the visual appearance of the final built product.",
+        "explanation_ru": "Высокодетализированные макеты в точности соответствуют внешнему виду готового разрабатываемого продукта."
+      },
+      {
+        "question": "What is a micro-interaction?",
+        "question_ru": "Что такое микроанимация (микроактивность / micro-interaction)?",
+        "options": [
+          "A database transaction query",
+          "A small visual feedback event, like a button changing color on hover",
+          "A short team meeting",
+          "A user interview script"
+        ],
+        "options_ru": [
+          "Транзакционный запрос к базе данных",
+          "Небольшое событие визуального отклика, например, изменение цвета кнопки при наведении",
+          "Короткая встреча команды",
+          "Сценарий интервью с пользователем"
+        ],
+        "explanation": "Micro-interactions provide feedback on minor actions, acknowledging user inputs gracefully.",
+        "explanation_ru": "Микроанимации обеспечивают обратную связь для незначительных действий, плавно подтверждая ввод пользователя."
+      },
+      {
+        "question": "Why are interactive prototypes valuable for user testing?",
+        "question_ru": "Почему интерактивные прототипы ценны для тестирования пользователей?",
+        "options": [
+          "They validate backend API speeds.",
+          "They allow users to interact with mock flows as if the app was fully functional, revealing logic issues.",
+          "They are cheaper to build than paper wireframes.",
+          "They replace the production environment."
+        ],
+        "options_ru": [
+          "Они проверяют скорость работы бэкенд-API.",
+          "Они позволяют пользователям взаимодействовать с макетами сценариев так, будто приложение полностью функционально, выявляя логические проблемы.",
+          "Их создание обходится дешевле, чем создание бумажных каркасов.",
+          "Они заменяют рабочую среду эксплуатации."
+        ],
+        "explanation": "Testing clickable mockups exposes navigation issues before developers write a line of code.",
+        "explanation_ru": "Тестирование кликабельных макетов выявляет проблемы с навигацией до того, как разработчики напишут хотя бы одну строчку кода."
+      },
+      {
+        "question": "Which tool is commonly used to create interactive UX prototypes?",
+        "question_ru": "Какой инструмент обычно используется для создания интерактивных UX-прототипов?",
+        "options": [
+          "VS Code",
+          "Figma",
+          "Docker",
+          "MySQL WorkBench"
+        ],
+        "options_ru": [
+          "VS Code",
+          "Figma",
+          "Docker",
+          "MySQL WorkBench"
+        ],
+        "explanation": "Figma is a industry-standard application for UI design and interactive prototyping.",
+        "explanation_ru": "Figma — это отраслевой стандарт приложений для проектирования интерфейсов и создания интерактивных прототипов."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "moduleTitle_ru": "Модуль 4: Прототипирование",
+    "title": "Usability Iteration & Feedback",
+    "title_ru": "Итерации юзабилити и обратная связь",
+    "content": "<h2>Iterative Design Loops</h2>\n<p>Designing is a cycle of drafting, testing, learning, and refining. Iteration is where real usability improvements happen.</p>\n<h3>Analyzing Test Feedback</h3>\n<p>After testing, group the issues users faced and prioritize them based on severity:</p>\n<ul>\n    <li><strong>Critical:</strong> Blocks task completion (e.g. broken checkout flow).</li>\n    <li><strong>Major:</strong> Causes high frustration but has a workaround.</li>\n    <li><strong>Minor:</strong> Aesthetic feedback or small inconveniences.</li>\n</ul>\n<p>Address critical blocks first before refining smaller details.</p>",
+    "content_ru": "<h2>Итеративные циклы проектирования</h2>\n<p>Проектирование — это непрерывный цикл создания эскизов, тестирования, извлечения уроков и доработки. Именно в итерации происходят реальные улучшения удобства использования.</p>\n<h3>Анализ отзывов о тестировании</h3>\n<p>После проведения тестирования сгруппируйте проблемы, с которыми столкнулись пользователи, и расставьте приоритеты в зависимости от степени их критичности:</p>\n<ul>\n    <li><strong>Критические (Critical):</strong> Блокируют выполнение задачи (например, сломанный процесс оформления заказа).</li>\n    <li><strong>Серьезные (Major):</strong> Вызывают сильное раздражение, но имеют обходное решение.</li>\n    <li><strong>Незначительные (Minor):</strong> Эстетические замечания или небольшие неудобства.</li>\n</ul>\n<p>Решайте критические проблемы блокировки в первую очередь, прежде чем дорабатывать более мелкие детали.</p>",
+    "questions": [
+      {
+        "question": "What is iterative design?",
+        "question_ru": "Что такое итеративный дизайн?",
+        "options": [
+          "Designing once and handing off to developers",
+          "A repetitive cycle of designing, testing, and refining based on user feedback",
+          "Creating multiple identical layouts",
+          "Formatting code structures"
+        ],
+        "options_ru": [
+          "Проектирование один раз и передача разработчикам",
+          "Повторяющийся цикл проектирования, тестирования и доработки на основе отзывов пользователей",
+          "Создание нескольких идентичных макетов",
+          "Форматирование структур кода"
+        ],
+        "explanation": "Iterative design continually refines the product based on feedback loops.",
+        "explanation_ru": "Итеративный дизайн непрерывно совершенствует продукт на основе петель обратной связи."
+      },
+      {
+        "question": "How should usability feedback issues be prioritized?",
+        "question_ru": "Как следует приоритизировать проблемы юзабилити из отзывов?",
+        "options": [
+          "By how easy they are to fix",
+          "By the severity of their impact on user task completion",
+          "By which team member reported them",
+          "Randomly"
+        ],
+        "options_ru": [
+          "По тому, насколько легко их исправить",
+          "По степени влияния их серьезности на выполнение пользователем задач",
+          "По тому, какой именно член команды сообщил о них",
+          "Случайным образом"
+        ],
+        "explanation": "Fixing critical blockers that stop users from completing goals takes precedence over cosmetics.",
+        "explanation_ru": "Устранение критических препятствий, мешающих пользователям достигать целей, имеет приоритет перед косметическими доработками."
+      },
+      {
+        "question": "What defines a 'critical' usability issue?",
+        "question_ru": "Что определяет «критическую» проблему юзабилити?",
+        "options": [
+          "A spelling error in a label",
+          "An issue that completely blocks a user from completing their target task",
+          "A button that is slightly off-center",
+          "A font style that is hard to read"
+        ],
+        "options_ru": [
+          "Орфографическая ошибка в тексте",
+          "Проблема, которая полностью блокирует выполнение пользователем целевой задачи",
+          "Кнопка, которая слегка смещена относительно центра",
+          "Стиль шрифта, который трудно читать"
+        ],
+        "explanation": "Critical issues are blocking defects (e.g., cannot find or submit the submit button).",
+        "explanation_ru": "Критические проблемы представляют собой блокирующие дефекты (например, невозможность найти или нажать кнопку отправки)."
+      },
+      {
+        "question": "What is the best source of insights for your next design iteration?",
+        "question_ru": "Что является лучшим источником инсайтов для следующей итерации дизайна?",
+        "options": [
+          "Competitor site designs only",
+          "Direct user behavior and feedback gathered during testing",
+          "The developer team's preferences",
+          "The CEO's suggestions"
+        ],
+        "options_ru": [
+          "Исключительно дизайн сайтов конкурентов",
+          "Непосредственное поведение и отзывы пользователей, собранные во время тестирования",
+          "Предпочтения команды разработчиков",
+          "Предложения генерального директора"
+        ],
+        "explanation": "Observing real struggles during usability testing provides the most reliable directions for updates.",
+        "explanation_ru": "Наблюдение за реальными трудностями в ходе юзабилити-тестирования дает наиболее надежные направления для обновлений."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "moduleTitle_ru": "Модуль 4: Прототипирование",
+    "title": "Designing for Accessibility (WCAG)",
+    "title_ru": "Проектирование с учетом доступности (WCAG)",
+    "content": "<h2>Accessibility in UX Design</h2>\n<p>Accessibility (a11y) ensures that digital products are usable by everyone, including people with visual, motor, auditory, or cognitive disabilities.</p>\n<h3>WCAG Guidelines</h3>\n<p>The Web Content Accessibility Guidelines (WCAG) outline standards for digital accessibility, based on four principles (POUR):</p>\n<ul>\n    <li><strong>Perceivable:</strong> Users must be able to perceive information (e.g. text contrast, alt text).</li>\n    <li><strong>Operable:</strong> Interfaces must be operable (e.g. keyboard navigation, sufficient time).</li>\n    <li><strong>Understandable:</strong> Content and operations must be easy to understand.</li>\n    <li><strong>Robust:</strong> Content must be compatible with assistive technologies (like screen readers).</li>\n</ul>",
+    "content_ru": "<h2>Доступность (Accessibility) в UX-дизайне</h2>\n<p>Доступность (a11y) гарантирует, что цифровые продукты будут удобны для всех людей, включая лиц с нарушениями зрения, моторики, слуха или когнитивными особенностями.</p>\n<h3>Стандарты WCAG</h3>\n<p>Руководство по обеспечению доступности веб-контента (WCAG) определяет стандарты цифровой доступности, основанные на четырех принципах (POUR):</p>\n<ul>\n    <li><strong>Воспринимаемость (Perceivable):</strong> Пользователи должны быть в состоянии воспринимать информацию (например, контрастность текста, альтернативный текст для изображений).</li>\n    <li><strong>Управляемость (Operable):</strong> Интерфейсы должны быть управляемыми (например, навигация с клавиатуры, достаточное время для совершения действий).</li>\n    <li><strong>Понятность (Understandable):</strong> Контент и управление должны быть просты и понятны.</li>\n    <li><strong>Надежность (Robust):</strong> Контент должен быть совместим с ассистивными технологиями (например, программами чтения с экрана — скринридерами).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What does 'POUR' stand for in accessibility guidelines?",
+        "question_ru": "Что означает аббревиатура 'POUR' в руководствах по доступности?",
+        "options": [
+          "Practical, Organized, Usable, Read",
+          "Perceivable, Operable, Understandable, Robust",
+          "Page, Object, User, Resource",
+          "Primary, Outline, Utility, Reset"
+        ],
+        "options_ru": [
+          "Practical, Organized, Usable, Read (Практичный, Организованный, Удобный, Читаемый)",
+          "Perceivable, Operable, Understandable, Robust (Воспринимаемый, Управляемый, Понятный, Надежный)",
+          "Page, Object, User, Resource (Страница, Объект, Пользователь, Ресурс)",
+          "Primary, Outline, Utility, Reset (Первичный, Контурный, Вспомогательный, Сброс)"
+        ],
+        "explanation": "POUR outlines the four pillars of accessibility guidelines under the WCAG standard.",
+        "explanation_ru": "POUR описывает четыре столпа стандартов доступности в рамках стандарта WCAG."
+      },
+      {
+        "question": "What is a key practice for visual accessibility?",
+        "question_ru": "Какова ключевая практика для визуальной доступности?",
+        "options": [
+          "Using light gray text on white backgrounds",
+          "Ensuring sufficient color contrast between text and background",
+          "Avoiding images altogether",
+          "Using tiny font sizes"
+        ],
+        "options_ru": [
+          "Использование светло-серого текста на белом фоне",
+          "Обеспечение достаточного цветового контраста между текстом и фоном",
+          "Полный отказ от изображений",
+          "Использование крошечных размеров шрифта"
+        ],
+        "explanation": "A minimum contrast ratio of 4.5:1 is required for normal text under WCAG AA standards.",
+        "explanation_ru": "Минимальное отношение контрастности 4.5:1 требуется для обычного текста в соответствии со стандартами WCAG уровня AA."
+      },
+      {
+        "question": "Why are alternative text (alt text) tags important on images?",
+        "question_ru": "Почему теги альтернативного текста (alt text) важны для изображений?",
+        "options": [
+          "They make images load faster.",
+          "They allow screen readers to describe images to visually impaired users.",
+          "They are required by database indexes.",
+          "They style the image borders."
+        ],
+        "options_ru": [
+          "Они заставляют изображения загружаться быстрее.",
+          "Они позволяют программам чтения с экрана описывать изображения незрячим или слабовидящим пользователям.",
+          "Они требуются для индексов базы данных.",
+          "Они задают стили границ изображения."
+        ],
+        "explanation": "Alt text describes image content to users who rely on assistive screen reader programs.",
+        "explanation_ru": "Альтернативный текст описывает содержимое изображения для пользователей, полагающихся на ассистивные программы чтения с экрана."
+      },
+      {
+        "question": "Which user group is helped by design accessibility improvements?",
+        "question_ru": "Какой группе пользователей помогают улучшения доступности дизайна?",
+        "options": [
+          "Only users with permanent medical disabilities",
+          "Everyone, including users in bright sunlight or with temporary injuries",
+          "Only software engineers",
+          "Only database administrators"
+        ],
+        "options_ru": [
+          "Только пользователям с постоянной медицинской инвалидностью",
+          "Всем, включая пользователей на ярком солнце или с временными травмами",
+          "Только инженерам-программистам",
+          "Только администраторам баз данных"
+        ],
+        "explanation": "Accessible design benefits all users, providing curb-cut effects in digital spaces.",
+        "explanation_ru": "Доступный дизайн приносит пользу всем пользователям, создавая эффект пандуса в цифровом пространстве."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 4: Prototyping",
+    "moduleTitle_ru": "Модуль 4: Прототипирование",
+    "title": "Developer Handoff & Specs",
+    "title_ru": "Передача спецификаций разработчикам (Developer Handoff)",
+    "content": "<h2>Aligning Design and Engineering</h2>\n<p>Developer handoff is the phase where designs are shared with development teams to start coding.</p>\n<h3>Handoff Assets</h3>\n<p>A successful handoff includes:\n<ul>\n    <li>High-fidelity mockups with access to design inspection properties (inspect mode).</li>\n    <li>User flow diagrams outlining edge cases (e.g. error states, loading animations).</li>\n    <li>Interactive prototypes illustrating dynamic animations.</li>\n    <li>Design system tokens (colors, margins, font sizes) documented clearly.</li>\n</ul></p>",
+    "content_ru": "<h2>Координация дизайна и разработки</h2>\n<p>Передача разработки (Developer Handoff) — это этап, на котором дизайн-макеты передаются командам разработчиков для написания кода.</p>\n<h3>Ресурсы для передачи (Handoff Assets)</h3>\n<p>Успешная передача спецификаций включает:\n<ul>\n    <li>Высокодетализированные макеты с доступом к свойствам инспектирования (режим inspect).</li>\n    <li>Схемы пользовательских сценариев (User Flow), описывающие крайние случаи (например, состояния ошибок, загрузочные анимации).</li>\n    <li>Интерактивные прототипы, демонстрирующие динамические анимации.</li>\n    <li>Четко задокументированные токены дизайн-системы (цвета, отступы, размеры шрифтов).</li>\n</ul></p>",
+    "questions": [
+      {
+        "question": "What is the primary goal of the Developer Handoff phase?",
+        "question_ru": "Какова основная цель этапа передачи спецификаций (Developer Handoff)?",
+        "options": [
+          "To sell products to users",
+          "To deliver all specs, layouts, and assets clearly to engineers",
+          "To draft new sitemaps",
+          "To host a database migration"
+        ],
+        "options_ru": [
+          "Продажа продуктов пользователям",
+          "Четкая доставка всех спецификаций, макетов и графики инженерам",
+          "Разработка новых карт сайтов",
+          "Проведение миграции базы данных"
+        ],
+        "explanation": "Handoff ensures that the engineering team understands the visual layout and interaction requirements.",
+        "explanation_ru": "Передача спецификаций гарантирует, что команда инженеров понимает требования к визуальному макету и интерактивному взаимодействию."
+      },
+      {
+        "question": "What are design tokens?",
+        "question_ru": "Что такое дизайн-токены (Design Tokens)?",
+        "options": [
+          "Virtual currencies used in design apps",
+          "Core styling variables (colors, spacing, fonts) stored in a reusable format",
+          "HTML elements",
+          "Security tokens for database logs"
+        ],
+        "options_ru": [
+          "Виртуальная валюта, используемая в дизайнерских приложениях",
+          "Базовые переменные стилей (цвета, отступы, шрифты), хранящиеся в переиспользуемом формате",
+          "HTML-элементы",
+          "Токены безопасности для логов баз данных"
+        ],
+        "explanation": "Design tokens are atomic variables (e.g. HSL values, margin pixels) that keep design and code in sync.",
+        "explanation_ru": "Дизайн-токены — это атомарные переменные (например, значения HSL, размеры отступов в пикселях), обеспечивающие синхронизацию дизайна и кода."
+      },
+      {
+        "question": "Why should designers document error and loading states?",
+        "question_ru": "Почему дизайнерам следует документировать состояния ошибок и загрузки?",
+        "options": [
+          "To make files look larger",
+          "Because developers need to build them, and leaving them out forces developer assumptions",
+          "They don't need documenting.",
+          "They are part of user personas."
+        ],
+        "options_ru": [
+          "Чтобы файлы выглядели больше по размеру",
+          "Потому что разработчикам нужно их создавать, а отсутствие этих состояний заставляет разработчиков строить собственные догадки",
+          "Их документирование не требуется.",
+          "Они являются частью пользовательских персон."
+        ],
+        "explanation": "Documenting edge cases ensures developers don't have to guess or improvise state behaviors.",
+        "explanation_ru": "Документирование крайних случаев гарантирует, что разработчикам не придется угадывать или импровизировать с поведением состояний."
+      },
+      {
+        "question": "Which feature of Figma allows developers to inspect styles and dimensions?",
+        "question_ru": "Какая функция в Figma позволяет разработчикам инспектировать стили и размеры?",
+        "options": [
+          "Dev Mode / Inspect Tab",
+          "Pen Tool",
+          "Components Panel",
+          "Auto Layout"
+        ],
+        "options_ru": [
+          "Режим разработчика / Вкладка инспектирования (Dev Mode / Inspect)",
+          "Инструмент «Перо» (Pen Tool)",
+          "Панель компонентов (Components Panel)",
+          "Автоматическая разметка (Auto Layout)"
+        ],
+        "explanation": "Dev Mode provides developers with measurement guides and CSS/SVG codes for elements.",
+        "explanation_ru": "Режим Dev Mode предоставляет разработчикам направляющие для измерений, а также CSS- и SVG-код для элементов."
+      }
+    ]
+  }
+]

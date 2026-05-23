@@ -1,0 +1,482 @@
+[
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 3: Arrays & Objects",
+    "title": "Destructuring & Spread Operators",
+    "content": "<h2>Destructuring & Spread Syntax</h2>\n<p>ES6 introduced destructuring and the spread/rest operator (<code>...</code>) to simplify working with arrays and objects.</p>\n<h3>Destructuring</h3>\n<p>Destructuring allows you to unpack values from arrays, or properties from objects, into distinct variables in a single step.</p>\n<pre><code>const coordinates = [10, 20];\nconst [x, y] = coordinates;\n\nconst profile = { name: \"John\", age: 30 };\nconst { name, age } = profile;\n</code></pre>\n<h3>Spread Operator</h3>\n<p>The spread operator (<code>...</code>) allows iterable values to be expanded in places where zero or more arguments or elements are expected. It is useful for copying or merging arrays and objects.</p>\n<pre><code>const arr1 = [1, 2];\nconst arr2 = [...arr1, 3, 4]; // [1, 2, 3, 4]\n</code></pre>",
+    "questions": [
+      {
+        "question": "Which operator is represented by three consecutive dots (...) in JavaScript?",
+        "options": [
+          "Rest/Spread operator",
+          "Elision operator",
+          "Concat operator",
+          "Iterative operator"
+        ],
+        "explanation": "The triple dot syntax is the spread or rest operator, depending on where and how it is applied."
+      },
+      {
+        "question": "What is the output of destructuring: const { a, b } = { a: 5 }? What is 'b'?",
+        "options": [
+          "null",
+          "undefined",
+          "ReferenceError",
+          "0"
+        ],
+        "explanation": "Destructuring a property that doesn't exist on the object assigns undefined to the variable."
+      },
+      {
+        "question": "How do you merge two objects, obj1 and obj2, into a new object using the spread operator?",
+        "options": [
+          "const newObj = obj1 + obj2;",
+          "const newObj = {...obj1, ...obj2};",
+          "const newObj = [obj1, obj2];",
+          "const newObj = merge(obj1, obj2);"
+        ],
+        "explanation": "Spreading both objects inside curly braces merges their properties into a new object."
+      },
+      {
+        "question": "What is the 'rest' parameter syntax in functions?",
+        "options": [
+          "It pauses function execution.",
+          "It gathers remaining arguments into an array.",
+          "It acts as a return keyword.",
+          "It resets function variables."
+        ],
+        "explanation": "When used in function parameter definitions, ... gathers all remaining arguments into a standard JS array."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 3: Arrays & Objects",
+    "title": "Value vs Reference Copying",
+    "content": "<h2>References and Memory in JavaScript</h2>\n<p>Understanding how JavaScript copies variables is critical to avoiding unintended side-effects in state management.</p>\n<h3>Copying by Value</h3>\n<p>Primitive values are stored directly in the memory location associated with the variable. When you copy a primitive, the value is duplicated.</p>\n<pre><code>let a = 10;\nlet b = a; // b gets a copy of 10\nb = 20;    // a is still 10\n</code></pre>\n<h3>Copying by Reference</h3>\n<p>Objects are stored in a heap, and variables hold a reference to that location in memory. When you copy an object, you are copying the reference, not the actual object. Modifying the copy changes the original object.</p>\n<pre><code>let obj1 = { name: \"Alice\" };\nlet obj2 = obj1; // both point to the same object\nobj2.name = \"Bob\";\nconsole.log(obj1.name); // \"Bob\"\n</code></pre>\n<h3>Shallow vs Deep Copy</h3>\n<ul>\n    <li><strong>Shallow Copy:</strong> Copies the first level of keys (using spread <code>{...obj}</code> or <code>Object.assign()</code>). Nested objects are still referenced.</li>\n    <li><strong>Deep Copy:</strong> Recursively copies all levels (using <code>structuredClone()</code> or <code>JSON.parse(JSON.stringify())</code>).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What happens when you copy an object variable (let b = a)?",
+        "options": [
+          "A complete deep copy is created.",
+          "A shallow copy is created.",
+          "The variable 'b' receives a reference pointing to the same object in memory.",
+          "It throws a compiler warning."
+        ],
+        "explanation": "Object variables store memory references, so copying the variable copies the address, not the object data."
+      },
+      {
+        "question": "Which function performs a deep copy of an object native to modern JavaScript?",
+        "options": [
+          "Object.assign()",
+          "Spread operator ({...obj})",
+          "structuredClone()",
+          "Object.freeze()"
+        ],
+        "explanation": "structuredClone() is the built-in modern API to safely deep-copy objects and nested structures."
+      },
+      {
+        "question": "Why does altering obj2.key change obj1.key if obj2 was defined as obj2 = obj1?",
+        "options": [
+          "Because they share the same memory reference.",
+          "Because JS automatically updates all variables.",
+          "Because object properties are global.",
+          "Because let variables are mutable by definition."
+        ],
+        "explanation": "Both variables reference the exact same memory address. Any changes made through either variable alter the shared target."
+      },
+      {
+        "question": "Which values are copied by value in JavaScript?",
+        "options": [
+          "Arrays",
+          "Objects",
+          "Primitives",
+          "Functions"
+        ],
+        "explanation": "Primitives are stored directly on the stack and duplicated entirely when copied."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 4: DOM Manipulation",
+    "title": "Selecting Elements in the DOM",
+    "content": "<h2>Interacting with the Document Object Model</h2>\n<p>The DOM is a programming interface for web documents. It represents the page as a structured node tree, allowing JavaScript to modify structure, style, and content.</p>\n<h3>Query Selector APIs</h3>\n<p>Modern JavaScript uses two primary methods to query elements from the DOM:</p>\n<ul>\n    <li><code>document.querySelector(selector)</code>: Returns the <strong>first</strong> element that matches the specified CSS selector.</li>\n    <li><code>document.querySelectorAll(selector)</code>: Returns a static <code>NodeList</code> containing <strong>all</strong> elements matching the CSS selector.</li>\n</ul>\n<pre><code>const mainTitle = document.querySelector(\"#title\");\nconst listItems = document.querySelectorAll(\".item\");\n</code></pre>\n<h3>Legacy Selectors</h3>\n<p>Methods like <code>document.getElementById()</code> or <code>document.getElementsByClassName()</code> return live collections and are specific to single attributes.</p>",
+    "questions": [
+      {
+        "question": "Which method returns the first element matching a specified CSS selector?",
+        "options": [
+          "document.getElementById",
+          "document.querySelectorAll",
+          "document.querySelector",
+          "document.getElementsByTagName"
+        ],
+        "explanation": "document.querySelector() scans the DOM and returns the first element that satisfies the CSS selector query."
+      },
+      {
+        "question": "What does document.querySelectorAll() return?",
+        "options": [
+          "An array",
+          "A live HTMLCollection",
+          "A static NodeList",
+          "A single DOM Node"
+        ],
+        "explanation": "It returns a static NodeList of all matching elements, which supports methods like forEach."
+      },
+      {
+        "question": "How do you select an element with the ID 'header' using querySelector?",
+        "options": [
+          "document.querySelector('.header')",
+          "document.querySelector('header')",
+          "document.querySelector('#header')",
+          "document.querySelector('@header')"
+        ],
+        "explanation": "IDs in CSS selectors are prefixed with a hash mark (#)."
+      },
+      {
+        "question": "Is a NodeList a real JavaScript Array?",
+        "options": [
+          "Yes, it has all Array methods.",
+          "No, it is a separate collection, though it has forEach.",
+          "Yes, but only in Google Chrome.",
+          "No, it is an Object with no helper methods."
+        ],
+        "explanation": "NodeLists are array-like lists, but they lack methods like map or filter, requiring conversion to an array to use them."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 4: DOM Manipulation",
+    "title": "Modifying Elements & Attributes",
+    "content": "<h2>Updating Content and Styling</h2>\n<p>Once you select an element, you can modify its content, classes, styles, and attributes.</p>\n<h3>Content Methods</h3>\n<ul>\n    <li><code>textContent</code>: Sets or returns the plain text content of a node. Safer to use as it prevents HTML injection.</li>\n    <li><code>innerHTML</code>: Sets or returns the HTML content. Care must be taken to avoid Cross-Site Scripting (XSS) attacks.</li>\n</ul>\n<h3>Class Management</h3>\n<p>The <code>classList</code> object makes managing CSS classes clean:</p>\n<pre><code>const el = document.querySelector(\".btn\");\nel.classList.add(\"active\");\nel.classList.remove(\"hidden\");\nel.classList.toggle(\"selected\");\n</code></pre>\n<h3>Attributes</h3>\n<p>Use <code>getAttribute()</code>, <code>setAttribute()</code>, and <code>removeAttribute()</code> to update properties on the tag.</p>",
+    "questions": [
+      {
+        "question": "Which property is the safest way to update plain text content without risking XSS injections?",
+        "options": [
+          "innerHTML",
+          "textContent",
+          "innerText",
+          "value"
+        ],
+        "explanation": "textContent treats text as plain data, auto-escaping any HTML entities to prevent malicious scripts from running."
+      },
+      {
+        "question": "How do you add a class named 'active' to a selected element 'btn'?",
+        "options": [
+          "btn.class = 'active'",
+          "btn.classList.add('active')",
+          "btn.addClass('active')",
+          "btn.className += 'active'"
+        ],
+        "explanation": "btn.classList.add() is the standard and cleanest API to append a class to an element's class list."
+      },
+      {
+        "question": "Which method is used to dynamically update an attribute like 'src' or 'href'?",
+        "options": [
+          "btn.setAttribute()",
+          "btn.changeAttribute()",
+          "btn.style.src = ...",
+          "btn.update()"
+        ],
+        "explanation": "setAttribute(name, value) assigns the value to the specified attribute, creating it if it doesn't exist."
+      },
+      {
+        "question": "What is classList.toggle() used for?",
+        "options": [
+          "Adding a class to an element",
+          "Removing a class from an element",
+          "Adding a class if it is missing, or removing it if it is present",
+          "Checking if a class exists on the element"
+        ],
+        "explanation": "toggle() switches the presence of a class: if it exists, it is removed; if it doesn't, it is added."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 4: DOM Manipulation",
+    "title": "Handling Events & Event Bubbling",
+    "content": "<h2>Interactive Web Events</h2>\n<p>Events represent actions that occur in the browser, such as a user clicking a button, pressing a key, or submitting a form.</p>\n<h3>Event Listeners</h3>\n<p>The standard method to register an event handler is <code>addEventListener()</code>:</p>\n<pre><code>const button = document.querySelector(\"button\");\nbutton.addEventListener(\"click\", (event) => {\n  console.log(\"Button clicked!\");\n});\n</code></pre>\n<h3>Event Flow: Bubbling vs Capturing</h3>\n<p>When an event happens on an element, it first runs the handlers on it, then on its parent, then all the way up on other ancestors. This process is called <strong>bubbling</strong>.\nYou can stop this propagation using <code>event.stopPropagation()</code>.</p>\n<h3>Preventing Defaults</h3>\n<p>Use <code>event.preventDefault()</code> to cancel the default browser behavior, such as preventing a form from submitting and reloading the page.</p>",
+    "questions": [
+      {
+        "question": "What does event.preventDefault() do inside a submit event handler?",
+        "options": [
+          "Cancels the event propagation",
+          "Prevents the default browser form submission and page reload",
+          "Deletes the form inputs",
+          "Submits the data asynchronously automatically"
+        ],
+        "explanation": "preventDefault() blocks the default action associated with the event (e.g. form reload, link click navigation)."
+      },
+      {
+        "question": "What is event bubbling?",
+        "options": [
+          "Events propagating from the target element upwards through its parents",
+          "Events executing in alphabetical order",
+          "Events triggering from document down to target",
+          "A rendering bug in CSS transitions"
+        ],
+        "explanation": "Event bubbling refers to the sequence where an event bubble-upwards from the inner target to outer ancestors."
+      },
+      {
+        "question": "Which method stops an event from bubbling up the DOM tree?",
+        "options": [
+          "event.preventDefault()",
+          "event.stopPropagation()",
+          "event.stop()",
+          "event.cancel()"
+        ],
+        "explanation": "stopPropagation() stops the event from propagating further up the scope hierarchy."
+      },
+      {
+        "question": "How do you listen to a click event on an element?",
+        "options": [
+          "el.onclickListener()",
+          "el.addEventListener('click', handler)",
+          "el.attachEvent('click')",
+          "el.on('click', handler)"
+        ],
+        "explanation": "addEventListener('click', callback) is the standard method to handle browser events."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 4: DOM Manipulation",
+    "title": "Dynamic DOM Manipulation (Create/Delete Nodes)",
+    "content": "<h2>Dynamic Web Interfaces</h2>\n<p>To build dynamic single-page applications, you must be able to create, append, and remove elements from the page dynamically.</p>\n<h3>Creating Elements</h3>\n<p>Use <code>document.createElement(tagName)</code> to instantiate a new DOM element in memory. Once created, you can configure its classes, content, and attributes.</p>\n<pre><code>const newDiv = document.createElement(\"div\");\nnewDiv.textContent = \"Hello world\";\n</code></pre>\n<h3>Appending Elements</h3>\n<p>Use <code>appendChild()</code> or <code>append()</code> to insert the created node into the DOM tree.</p>\n<pre><code>const container = document.querySelector(\"#container\");\ncontainer.appendChild(newDiv);\n</code></pre>\n<h3>Removing Elements</h3>\n<p>Modern JavaScript uses <code>element.remove()</code> to remove an element directly, or <code>parentElement.removeChild(childElement)</code> in legacy scripts.</p>",
+    "questions": [
+      {
+        "question": "Which method creates a new HTML element node in memory?",
+        "options": [
+          "document.newElement()",
+          "document.createElement()",
+          "document.makeElement()",
+          "document.initNode()"
+        ],
+        "explanation": "document.createElement(tagName) instantiates a new element node matching the specified tag."
+      },
+      {
+        "question": "How do you insert an element as the last child of a parent node?",
+        "options": [
+          "parent.insert(child)",
+          "parent.appendChild(child)",
+          "parent.prepend(child)",
+          "parent.push(child)"
+        ],
+        "explanation": "appendChild() adds the node to the end of the children list of the parent."
+      },
+      {
+        "question": "How do you remove a selected element 'el' from the document in modern browsers?",
+        "options": [
+          "el.delete()",
+          "el.remove()",
+          "document.remove(el)",
+          "el.parentNode.delete(el)"
+        ],
+        "explanation": "The modern .remove() method directly deletes the element from the DOM tree."
+      },
+      {
+        "question": "What is the difference between append() and appendChild()?",
+        "options": [
+          "append() allows you to append multiple items and string text directly, whereas appendChild() only accepts a single Node object.",
+          "append() is recursive; appendChild() is not.",
+          "appendChild() returns a promise; append() is synchronous.",
+          "There is no difference."
+        ],
+        "explanation": "append() is a modern utility that accepts both strings and multiple nodes, while appendChild() only accepts one Node."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 5: Async JavaScript",
+    "title": "Callbacks & Async Code Flows",
+    "content": "<h2>Understanding Asynchronous JavaScript</h2>\n<p>JavaScript is a single-threaded language, meaning it executes one command at a time. To perform time-consuming tasks (like network requests, timers, or file reading) without freezing the UI, it relies on asynchronous code execution.</p>\n<h3>Callbacks</h3>\n<p>A callback is a function passed as an argument to another function, which is then invoked inside the outer function to complete an action. Callbacks were the original mechanism for handling asynchronous operations.</p>\n<pre><code>function fetchData(callback) {\n  setTimeout(() => {\n    callback(\"Data loaded!\");\n  }, 1000);\n}\nfetchData((data) => {\n  console.log(data);\n});\n</code></pre>\n<h3>Callback Hell</h3>\n<p>When multiple asynchronous actions depend on one another, callbacks can nest deeply inside other callbacks, making code hard to read and debug. This is colloquially known as \"Callback Hell\" or the \"Pyramid of Doom.\"</p>",
+    "questions": [
+      {
+        "question": "What is a callback function?",
+        "options": [
+          "A function that calls itself recursively",
+          "A function passed as an argument to another function to be executed later",
+          "A system function that handles background threads",
+          "A method to cancel a promise"
+        ],
+        "explanation": "Callbacks are functions passed to other operations, designed to execute once that operation has completed."
+      },
+      {
+        "question": "Why is 'Callback Hell' problematic?",
+        "options": [
+          "It slows down script compilation.",
+          "It makes the call stack overflow.",
+          "It makes code deeply nested, unreadable, and hard to maintain.",
+          "It blocks the main UI thread."
+        ],
+        "explanation": "Deeply nested callbacks are complex to follow, debug, and error-handle correctly."
+      },
+      {
+        "question": "Is JavaScript inherently multi-threaded?",
+        "options": [
+          "Yes, it runs on multiple CPU cores by default.",
+          "No, it is single-threaded and executes one statement at a time.",
+          "Only when running inside Node.js.",
+          "Only when using asynchronous timers."
+        ],
+        "explanation": "JavaScript is single-threaded, executing script instructions sequentially on a single main thread/call-stack."
+      },
+      {
+        "question": "Which Web API function is commonly used to simulate asynchronous delay in JS?",
+        "options": [
+          "setInterval",
+          "sleep",
+          "setTimeout",
+          "delay"
+        ],
+        "explanation": "setTimeout executes a callback after a specified duration in milliseconds has elapsed."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 5: Async JavaScript",
+    "title": "Working with Promises",
+    "content": "<h2>Understanding Promises</h2>\n<p>Promises were introduced in ES6 to provide a cleaner alternative to callbacks for handling asynchronous actions.</p>\n<h3>States of a Promise</h3>\n<p>A Promise represents the eventual completion (or failure) of an asynchronous operation and its resulting value. It exists in one of three states:</p>\n<ol>\n    <li><strong>Pending:</strong> Initial state, neither fulfilled nor rejected.</li>\n    <li><strong>Fulfilled:</strong> The operation completed successfully.</li>\n    <li><strong>Rejected:</strong> The operation failed with an error.</li>\n</ol>\n<h3>Chaining Promises</h3>\n<p>Promises use the <code>.then()</code> method to handle success, <code>.catch()</code> to handle errors, and <code>.finally()</code> to execute code regardless of the outcome. You can chain multiple <code>.then()</code> calls to serialize async actions cleanly.</p>\n<pre><code>fetchData()\n  .then(result => processResult(result))\n  .then(finalResult => console.log(finalResult))\n  .catch(error => console.error(error));\n</code></pre>",
+    "questions": [
+      {
+        "question": "What are the three possible states of a Promise?",
+        "options": [
+          "Starting, Running, Finished",
+          "Active, Idle, Complete",
+          "Pending, Fulfilled, Rejected",
+          "Init, Resolve, Reject"
+        ],
+        "explanation": "A Promise is pending initially, and eventually settles to either fulfilled (success) or rejected (failure)."
+      },
+      {
+        "question": "Which method is used to handle error rejection in a Promise chain?",
+        "options": [
+          "then()",
+          "catch()",
+          "finally()",
+          "reject()"
+        ],
+        "explanation": "catch() catches any rejection errors that propagate down the Promise chain."
+      },
+      {
+        "question": "What does Promise.all() do?",
+        "options": [
+          "Runs all promises sequentially",
+          "Returns a promise that resolves only after all input promises have resolved",
+          "Rejects if any promise takes too long",
+          "Converts all callbacks to promises"
+        ],
+        "explanation": "Promise.all() accepts an iterable of promises and resolves when all resolve, or rejects immediately if any reject."
+      },
+      {
+        "question": "Can a settled (fulfilled or rejected) promise change its state?",
+        "options": [
+          "Yes, if you call resolve again.",
+          "Yes, if an error is thrown.",
+          "No, once settled it becomes immutable.",
+          "Only in asynchronous intervals."
+        ],
+        "explanation": "Once a Promise is resolved or rejected, its state and value are fixed and cannot be changed."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 5: Async JavaScript",
+    "title": "Async/Await & Error Handling",
+    "content": "<h2>Syntax Sugar: Async & Await</h2>\n<p>Introduced in ES2017, the <code>async</code> and <code>await</code> keywords make asynchronous code look and behave more like synchronous code, greatly improving readability.</p>\n<h3>async</h3>\n<p>Adding the <code>async</code> keyword before a function name ensures that the function always returns a Promise. If the function returns a non-promise value, JS automatically wraps it in a resolved Promise.</p>\n<h3>await</h3>\n<p>The <code>await</code> keyword can only be used inside <code>async</code> functions. It pauses execution of the async function until the awaited Promise resolves or rejects.</p>\n<pre><code>async function getUserData() {\n  try {\n    const response = await fetch('/api/user');\n    const data = await response.json();\n    console.log(data);\n  } catch (error) {\n    console.error(\"An error occurred:\", error);\n  }\n}\n</code></pre>\n<h3>Error Handling</h3>\n<p>Instead of <code>.catch()</code>, you wrap your <code>await</code> code in standard <code>try...catch</code> blocks, just like in synchronous programming.</p>",
+    "questions": [
+      {
+        "question": "Where can the 'await' keyword be used in JavaScript?",
+        "options": [
+          "In any function or global scope",
+          "Only inside functions marked with 'async'",
+          "Only in class constructors",
+          "Inside any loop"
+        ],
+        "explanation": "await is syntax-restricted and can only be used inside functions declared with the async keyword (or as top-level await in modern modules)."
+      },
+      {
+        "question": "What does an 'async' function always return?",
+        "options": [
+          "An object",
+          "A promise",
+          "undefined",
+          "A generator"
+        ],
+        "explanation": "Async functions return a Promise by design. If you return a value, it is wrapped in a Promise."
+      },
+      {
+        "question": "How should you handle errors in code using async/await?",
+        "options": [
+          "Using .catch() attached to the variable",
+          "Using try...catch blocks around the code",
+          "By checking if the result is null",
+          "Errors are auto-ignored"
+        ],
+        "explanation": "Wrapping await operations in try...catch blocks allows you to catch and handle promise rejections naturally."
+      },
+      {
+        "question": "What happens to the execution of an async function when it hits an 'await' line?",
+        "options": [
+          "It blocks the entire browser tab.",
+          "It yields/pauses execution of that function until the promise settles.",
+          "It runs the rest of the code in the function anyway.",
+          "It throws an error."
+        ],
+        "explanation": "The function execution is paused at that line, allowing other scripts/events to run on the main thread until the promise settles."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 5: Async JavaScript",
+    "title": "Fetching Data via APIs",
+    "content": "<h2>Communicating with Servers</h2>\n<p>Modern applications frequently request data from external APIs. The standard native API for doing this is the <code>Fetch API</code>.</p>\n<h3>Basic Fetch Request</h3>\n<p><code>fetch()</code> starts a network request and returns a Promise that resolves to a <code>Response</code> object.</p>\n<pre><code>fetch('https://api.github.com/users/octocat')\n  .then(response =&gt; {\n    if (!response.ok) {\n      throw new Error('Network response was not ok');\n    }\n    return response.json(); // returns a promise resolving to parsed body\n  })\n  .then(data =&gt; console.log(data))\n  .catch(error =&gt; console.error(error));\n</code></pre>\n<h3>POST Request configuration</h3>\n<p>To submit data, configure fetch with a method, headers, and body payload:</p>\n<pre><code>fetch('/api/users', {\n  method: 'POST',\n  headers: { 'Content-Type': 'application/json' },\n  body: JSON.stringify({ name: 'Bob' })\n});\n</code></pre>",
+    "questions": [
+      {
+        "question": "What does the fetch() method return?",
+        "options": [
+          "A JSON object directly",
+          "An XML string",
+          "A Promise that resolves to a Response object",
+          "A boolean status"
+        ],
+        "explanation": "fetch() returns a Promise. You need to call response.json() or response.text() to extract the payload."
+      },
+      {
+        "question": "How do you parse a JSON response payload in a fetch chain?",
+        "options": [
+          "JSON.parse(response)",
+          "response.json()",
+          "response.body",
+          "response.parse()"
+        ],
+        "explanation": "The response.json() method parses the stream body as JSON, returning a Promise that resolves to the result."
+      },
+      {
+        "question": "Does fetch() reject its promise if the server returns a 404 or 500 error code?",
+        "options": [
+          "Yes, always.",
+          "No, it resolves the promise normally, but the response.ok flag will be false.",
+          "Only if the method is POST.",
+          "Only in Firefox."
+        ],
+        "explanation": "fetch only rejects on actual network failures or blocked requests, not on HTTP status errors (like 404 or 500)."
+      },
+      {
+        "question": "Which header is used to declare that the request body is JSON?",
+        "options": [
+          "Accept: text/html",
+          "Content-Type: application/json",
+          "Authorization: Bearer token",
+          "Connection: keep-alive"
+        ],
+        "explanation": "Content-Type: application/json tells the backend API to parse the incoming body payload as JSON."
+      }
+    ]
+  }
+]

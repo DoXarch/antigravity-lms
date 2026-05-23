@@ -1,0 +1,998 @@
+[
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "moduleTitle_ru": "Модуль 1: Анализ аудитории",
+    "title": "Identifying Target Audiences",
+    "title_ru": "Определение целевой аудитории",
+    "content": "<h2>Analyzing the Reader</h2>\n<p>Technical writing is writing with a purpose, targeted at a specific reader. The first step in any writing project is understanding your audience.</p>\n<h3>Audience Categories</h3>\n<ul>\n    <li><strong>End-Users:</strong> Require simple, task-oriented guides with minimal jargon (e.g. product manuals).</li>\n    <li><strong>Developers/Engineers:</strong> Require precise specs, code blocks, API references, and conceptual architectures.</li>\n    <li><strong>Managers/Executives:</strong> Require high-level summaries, value propositions, and operational impacts.</li>\n</ul>\n<p>Failing to identify the target audience results in documents that are either too simple to be useful or too complex to understand.</p>",
+    "content_ru": "<h2>Анализ читателя</h2>\n<p>Техническое описание (техническое письмо) — это создание текстов с конкретной целью, ориентированных на определенного читателя. Первым шагом в любом проекте по написанию текстов является понимание вашей аудитории.</p>\n<h3>Категории аудитории</h3>\n<ul>\n    <li><strong>Конечные пользователи:</strong> Требуют простых, ориентированных на задачи руководств с минимальным использованием профессионального сленга (например, руководства по эксплуатации).</li>\n    <li><strong>Разработчики/инженеры:</strong> Требуют точных спецификаций, блоков кода, справочников API и концептуальных схем архитектуры.</li>\n    <li><strong>Менеджеры/руководители:</strong> Требуют резюме высокого уровня (executive summaries), ценностных предложений и оценки операционного воздействия.</li>\n</ul>\n<p>Неспособность правильно определить целевую аудиторию приводит к созданию документов, которые либо слишком просты, чтобы быть полезными, либо слишком сложны для понимания.</p>",
+    "questions": [
+      {
+        "question": "What is the first step in any technical writing project?",
+        "question_ru": "Каков первый шаг в любом проекте технического описания?",
+        "options": [
+          "Writing the code examples",
+          "Identifying and analyzing the target audience",
+          "Designing the layout theme",
+          "Choosing a publishing tool"
+        ],
+        "options_ru": [
+          "Написание примеров кода",
+          "Определение и анализ целевой аудитории",
+          "Разработка темы макета",
+          "Выбор инструмента публикации"
+        ],
+        "explanation": "You must know who you are writing for to select the appropriate tone, structure, and complexity.",
+        "explanation_ru": "Вы должны знать, для кого пишете, чтобы выбрать соответствующий тон, структуру и уровень сложности."
+      },
+      {
+        "question": "Which group requires highly detailed API specs and code examples?",
+        "question_ru": "Какая группа требует высокодетализированных спецификаций API и примеров кода?",
+        "options": [
+          "Executive managers",
+          "End-users",
+          "Software Developers / Engineers",
+          "General public"
+        ],
+        "options_ru": [
+          "Руководители высшего звена",
+          "Конечные пользователи",
+          "Разработчики ПО / инженеры",
+          "Широкая публика"
+        ],
+        "explanation": "Developers need code blocks, parameters, and precise types to implement integrations.",
+        "explanation_ru": "Разработчикам требуются блоки кода, параметры и точные типы данных для реализации интеграций."
+      },
+      {
+        "question": "What happens if you write documentation for end-users using heavy technical jargon?",
+        "question_ru": "Что произойдет, если вы напишете документацию для конечных пользователей с использованием сложного технического жаргона?",
+        "options": [
+          "They appreciate the professionalism.",
+          "They will struggle to understand and fail to complete tasks.",
+          "It improves SEO ranking.",
+          "It saves printing costs."
+        ],
+        "options_ru": [
+          "Они оценят профессионализм.",
+          "Им будет трудно ее понять, и они не смогут выполнить задачи.",
+          "Это улучшит поисковое ранжирование (SEO).",
+          "Это сэкономит затраты на печать."
+        ],
+        "explanation": "Excessive jargon creates cognitive barriers for non-technical users trying to accomplish basic goals.",
+        "explanation_ru": "Чрезмерный технический жаргон создает когнитивные барьеры для нетехнических пользователей, пытающихся достичь базовых целей."
+      },
+      {
+        "question": "Which documentation is usually targeted at managers?",
+        "question_ru": "Какая документация обычно ориентирована на менеджеров?",
+        "options": [
+          "API reference guides",
+          "High-level executive summaries and implementation case studies",
+          "Command-line cheat sheets",
+          "Troubleshooting source codes"
+        ],
+        "options_ru": [
+          "Справочные руководства по API",
+          "Краткие резюме высокого уровня (executive summaries) и примеры внедрения (case studies)",
+          "Шпаргалки по командной строке",
+          "Исходный код для устранения неполадок"
+        ],
+        "explanation": "Managers need to understand business value, integration effort, and outcomes, not code syntax.",
+        "explanation_ru": "Менеджерам необходимо понимать бизнес-ценность, трудозатраты на интеграцию и результаты, а не синтаксис кода."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "moduleTitle_ru": "Модуль 1: Анализ аудитории",
+    "title": "Adjusting Tone & Vocabulary",
+    "title_ru": "Настройка тона и словарного запаса",
+    "content": "<h2>Choosing the Right Words</h2>\n<p>Once you know your audience, you must adjust your vocabulary, tone, and sentence complexity accordingly.</p>\n<h3>Tone Guidelines</h3>\n<p>Technical documentation should be:</p>\n<ul>\n    <li><strong>Objective:</strong> Focus on facts, avoid marketing hype or emotional language.</li>\n    <li><strong>Helpful:</strong> Maintain a constructive, guide-oriented tone.</li>\n    <li><strong>Direct:</strong> Use straightforward grammar structures.</li>\n</ul>\n<h3>Managing Jargon</h3>\n<p>Jargon represents specialized terminology. If you must use a technical term with a non-expert audience, define it on first use or link to a glossary.</p>",
+    "content_ru": "<h2>Выбор правильных слов</h2>\n<p>Как только вы узнали свою аудиторию, вы должны скорректировать свой словарный запас, тон и сложность предложений соответствующим образом.</p>\n<h3>Рекомендации по тону</h3>\n<p>Техническая документация должна быть:</p>\n<ul>\n    <li><strong>Объективной:</strong> Сосредоточьтесь на фактах, избегайте маркетинговой шумихи или эмоционального языка.</li>\n    <li><strong>Полезной:</strong> Поддерживайте конструктивный, ориентированный на помощь тон.</li>\n    <li><strong>Прямой:</strong> Используйте простые и понятные грамматические структуры.</li>\n</ul>\n<h3>Работа с терминологией (жаргоном)</h3>\n<p>Профессиональный сленг или термины представляют собой специализированную лексику. Если вы вынуждены использовать технический термин перед неэкспертной аудиторией, дайте ему определение при первом упоминании или дайте ссылку на глоссарий.</p>",
+    "questions": [
+      {
+        "question": "Which tone is most appropriate for technical documentation?",
+        "question_ru": "Какой тон наиболее уместен для технической документации?",
+        "options": [
+          "Enthusiastic and promotional",
+          "Objective, direct, and helpful",
+          "Casual and humorous",
+          "Formal and dense"
+        ],
+        "options_ru": [
+          "Восторженный и рекламный",
+          "Объективный, прямой и полезный",
+          "Неформальный и юмористический",
+          "Официальный и перегруженный"
+        ],
+        "explanation": "Documentation should be clear and unbiased, helping the reader solve problems without distraction.",
+        "explanation_ru": "Документация должна быть четкой и непредвзятой, помогая читателю решать проблемы, не отвлекаясь на лишнее."
+      },
+      {
+        "question": "What is 'jargon'?",
+        "question_ru": "Что такое «жаргон» (профессиональный сленг)?",
+        "options": [
+          "Grammar errors",
+          "Specialized terms used by a specific group that others may not understand",
+          "File extensions",
+          "A type of code formatting"
+        ],
+        "options_ru": [
+          "Грамматические ошибки",
+          "Специализированные термины, используемые конкретной группой, которые другие могут не понять",
+          "Расширения файлов",
+          "Тип форматирования кода"
+        ],
+        "explanation": "Jargon is domain-specific vocabulary. While helpful to experts, it confuses laypeople.",
+        "explanation_ru": "Профессиональный сленг — это лексика, специфичная для конкретной предметной области. Будучи полезной для экспертов, она запутывает непосвященных людей."
+      },
+      {
+        "question": "What should you do if you must introduce a complex term to beginners?",
+        "question_ru": "Что делать, если вы вынуждены представить сложный термин новичкам?",
+        "options": [
+          "Ignore it and use simpler words.",
+          "Define the term on first use, or link to a glossary.",
+          "Assume they will look it up themselves.",
+          "Put it in bold without explanations."
+        ],
+        "options_ru": [
+          "Игнорировать его и использовать более простые слова.",
+          "Определить термин при первом использовании или дать ссылку на глоссарий.",
+          "Предположить, что они найдут его значение сами.",
+          "Выделить его жирным шрифтом без объяснений."
+        ],
+        "explanation": "Defining the term immediately keeps the reader engaged and builds their knowledge.",
+        "explanation_ru": "Немедленное определение термина удерживает внимание читателя и расширяет его знания."
+      },
+      {
+        "question": "Why should documentation avoid emotional or marketing language?",
+        "question_ru": "Почему в документации следует избегать эмоционального или маркетингового языка?",
+        "options": [
+          "It takes up too much memory.",
+          "It degrades objectivity and wastes the reader's time.",
+          "It is blocked by compilers.",
+          "It slows down translation."
+        ],
+        "options_ru": [
+          "Это занимает слишком много памяти.",
+          "Это снижает объективность и тратит время читателя.",
+          "Это блокируется компиляторами.",
+          "Это замедляет перевод."
+        ],
+        "explanation": "Readers consult docs to find solutions quickly, not to read marketing copy.",
+        "explanation_ru": "Читатели обращаются к документации, чтобы быстро найти решения задач, а не читать рекламные тексты."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "moduleTitle_ru": "Модуль 1: Анализ аудитории",
+    "title": "User Documentation Personas",
+    "title_ru": "Персонажи пользовательской документации",
+    "content": "<h2>Applying Personas in Technical Writing</h2>\n<p>Just like UX designers, technical writers use reader personas to guide content decisions.</p>\n<h3>Drafting a Writer's Persona</h3>\n<p>A documentation persona focuses on:\n<ul>\n    <li><strong>Technical literacy:</strong> How comfortable are they with technologies related to the topic?</li>\n    <li><strong>Context of use:</strong> Are they reading this in a rush during a server crash, or studying it slowly for onboarding?</li>\n    <li><strong>Goal:</strong> What specific task are they trying to complete?</li>\n</ul>\n<p>Designing documentation with these factors in mind ensures layout formats (e.g. quick-start references vs detailed manuals) fit the reader's situation.</p>",
+    "content_ru": "<h2>Применение персонажей в техническом описании</h2>\n<p>Как и UX-дизайнеры, технические писатели используют персонажей (образы читателей) для принятия решений по содержанию.</p>\n<h3>Составление персонажа читателя</h3>\n<p>Персонаж документации фокусируется на:\n<ul>\n    <li><strong>Технической грамотности:</strong> Насколько уверенно они чувствуют себя с технологиями, связанными с темой?</li>\n    <li><strong>Контексте использования:</strong> Читают ли они это в спешке во время сбоя сервера или вдумчиво изучают в процессе адаптации (onboarding)?</li>\n    <li><strong>Цели:</strong> Какую конкретно задачу они пытаются решить?</li>\n</ul>\n<p>Проектирование документации с учетом этих факторов гарантирует, что форматы макета (например, краткие справочники по быстрому запуску или подробные руководства) соответствуют ситуации читателя.</p>",
+    "questions": [
+      {
+        "question": "What does a documentation reader persona focus on?",
+        "question_ru": "На чем фокусируется персонаж читателя документации?",
+        "options": [
+          "The user's shopping habits",
+          "The reader's technical background, context, and immediate goals",
+          "The user's social media activity",
+          "The reader's company revenue"
+        ],
+        "options_ru": [
+          "Покупательские привычки пользователя",
+          "Техническая подготовка читателя, его контекст и непосредственные цели",
+          "Активность пользователя в социальных сетях",
+          "Доход компании читателя"
+        ],
+        "explanation": "Personas help writers visualize the reader's environment, knowledge level, and needs.",
+        "explanation_ru": "Персонажи помогают авторам визуализировать окружение читателя, уровень его знаний и потребностей."
+      },
+      {
+        "question": "If a developer reads docs during a server outage (context of use), what format do they need?",
+        "question_ru": "Если разработчик читает документацию во время сбоя сервера (контекст использования), какой формат ему нужен?",
+        "options": [
+          "A long historical introduction",
+          "A clear, scannable troubleshooting guide or quick-reference commands",
+          "A promotional video",
+          "An academic thesis paper"
+        ],
+        "options_ru": [
+          "Длинное историческое введение",
+          "Четкое, легко читаемое руководство по устранению неполадок или команды быстрого вызова",
+          "Промо-видео",
+          "Академическая диссертация"
+        ],
+        "explanation": "Urgent situations demand immediate answers, bullet lists, and copy-pasteable recovery codes.",
+        "explanation_ru": "Критические ситуации требуют немедленных ответов, маркированных списков и готовых к копированию кодов восстановления."
+      },
+      {
+        "question": "How does 'technical literacy' affect writing?",
+        "question_ru": "Как «техническая грамотность» влияет на написание текстов?",
+        "options": [
+          "It determines the spelling rules.",
+          "It dictates the appropriate complexity of concepts and level of explanation needed.",
+          "It affects the page load times.",
+          "It changes the font styling."
+        ],
+        "options_ru": [
+          "Она определяет правила орфографии.",
+          "Она диктует соответствующую сложность понятий и необходимый уровень объяснений.",
+          "Она влияет на время загрузки страницы.",
+          "Она меняет стили шрифтов."
+        ],
+        "explanation": "Low literacy requires step-by-step guidance, while high literacy users prefer concise parameters.",
+        "explanation_ru": "Низкая грамотность требует пошаговых инструкций, в то время как пользователи с высокой грамотностью предпочитают краткие параметры."
+      },
+      {
+        "question": "Should a reader persona represent a real individual?",
+        "question_ru": "Должен ли персонаж читателя представлять реального человека?",
+        "options": [
+          "Yes, a specific client.",
+          "No, it is a synthesized archetype representing a broader audience profile.",
+          "Yes, the lead programmer.",
+          "No, it represents the brand mascot."
+        ],
+        "options_ru": [
+          "Да, конкретного клиента.",
+          "Нет, это собирательный архетип, представляющий более широкий профиль аудитории.",
+          "Да, ведущего программиста.",
+          "Нет, он представляет талисман бренда."
+        ],
+        "explanation": "Like design personas, writing personas aggregate characteristics of common audience types.",
+        "explanation_ru": "Как и персонажи в дизайне, персонажи в техническом описании объединяют характеристики типичных представителей аудитории."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "moduleTitle_ru": "Модуль 1: Анализ аудитории",
+    "title": "Assessing Pre-requisite Knowledge",
+    "title_ru": "Оценка предварительных знаний",
+    "content": "<h2>Mapping Pre-requisites</h2>\n<p>To avoid confusing or boring readers, you must define what knowledge is assumed. This is called assessing pre-requisite knowledge.</p>\n<h3>Prerequisites section</h3>\n<p>It is best practice to list assumptions at the very top of complex guides. For example:\n<pre><code><strong>Prerequisites:</strong> Before starting this guide, you should have basic familiarity with HTML and CSS.</code></pre>\nThis sets expectations, saving time for readers who are not ready, and directing them to introductory resources first.</p>",
+    "content_ru": "<h2>Определение предварительных требований</h2>\n<p>Чтобы избежать путаницы или скуки у читателей, вы должны определить, какие базовые знания предполагаются. Это называется оценкой предварительных требований.</p>\n<h3>Раздел предварительных требований</h3>\n<p>Рекомендуется перечислять предположения в самом верху сложных руководств. Например:\n<pre><code><strong>Prerequisites:</strong> Before starting this guide, you should have basic familiarity with HTML and CSS.</code></pre>\nЭто формирует правильные ожидания, экономя время неподготовленных читателей и направляя их сначала к вводным ресурсам.</p>",
+    "questions": [
+      {
+        "question": "Where should pre-requisite knowledge assumptions be documented?",
+        "question_ru": "Где следует документировать предположения о предварительных знаниях?",
+        "options": [
+          "At the very end of the guide",
+          "At the top of the document or guide",
+          "In the database schema",
+          "Only in the project contract"
+        ],
+        "options_ru": [
+          "В самом конце руководства",
+          "В верхней части документа или руководства",
+          "В схеме базы данных",
+          "Только в контракте проекта"
+        ],
+        "explanation": "Listing prerequisites first prevents readers from wasting time on concepts they aren't prepared to implement.",
+        "explanation_ru": "Указание предварительных требований в самом начале предотвращает трату времени читателей на концепции, к реализации которых они еще не готовы."
+      },
+      {
+        "question": "What is the purpose of listing pre-requisites?",
+        "question_ru": "Какова цель перечисления предварительных требований?",
+        "options": [
+          "To discourage new readers from learning",
+          "To set clear expectations and link to introductory material if needed",
+          "To rank higher on search indexes",
+          "To increase the word count"
+        ],
+        "options_ru": [
+          "Чтобы отбить охоту учиться у новых читателей",
+          "Чтобы установить четкие ожидания и при необходимости дать ссылки на вводный материал",
+          "Чтобы занять более высокие позиции в поисковых индексах",
+          "Чтобы увеличить количество слов"
+        ],
+        "explanation": "Prerequisites prepare the reader, ensuring they possess the core concepts required to succeed.",
+        "explanation_ru": "Предварительные требования подготавливают читателя, гарантируя, что он владеет базовыми понятиями, необходимыми для успеха."
+      },
+      {
+        "question": "If your guide covers 'React components', which of the following is a logical pre-requisite?",
+        "question_ru": "Если ваше руководство посвящено компонентам React (React components), что из следующего является логичным предварительным требованием?",
+        "options": [
+          "Advanced database sharding",
+          "Basic JavaScript and DOM concepts",
+          "Server security certificates",
+          "Technical writing grammar rules"
+        ],
+        "options_ru": [
+          "Продвинутое шардирование баз данных",
+          "Базовые концепции JavaScript и DOM",
+          "Сертификаты безопасности сервера",
+          "Правила грамматики технического письма"
+        ],
+        "explanation": "React is built on JavaScript, making a foundation in JS necessary before understanding React structures.",
+        "explanation_ru": "React построен на базе JavaScript, поэтому знание основ JS необходимо перед изучением структур React."
+      },
+      {
+        "question": "How should you handle readers who lack the prerequisites?",
+        "question_ru": "Как следует поступать с читателями, которым не хватает предварительных знаний?",
+        "options": [
+          "Tell them they cannot read further.",
+          "Provide links to foundational guides or tutorials.",
+          "Ignore them entirely.",
+          "Write the guide in multiple levels of complexity at once."
+        ],
+        "options_ru": [
+          "Сказать им, что они не могут читать дальше.",
+          "Предоставить ссылки на базовые руководства или учебные пособия.",
+          "Полностью игнорировать их.",
+          "Писать руководство сразу на нескольких уровнях сложности."
+        ],
+        "explanation": "Linking to intro courses keeps documentation accessible, offering learning paths to beginners.",
+        "explanation_ru": "Ссылки на вводные курсы делают документацию доступной, предлагая пути обучения для новичков."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "moduleTitle_ru": "Модуль 2: Структурирование документов",
+    "title": "Creating Document Outlines",
+    "title_ru": "Создание планов документов",
+    "content": "<h2>Drafting Document Outlines</h2>\n<p>Outlining is the roadmap of your writing. It structures your thoughts and ensures logical flow before you write full paragraphs.</p>\n<h3>Outline Structure</h3>\n<p>A good outline organizes content hierarchically. Use a logical order:\n<ol>\n    <li>Introduction / Goal of the document.</li>\n    <li>Prerequisites / Setup steps.</li>\n    <li>Core instructions (step-by-step).</li>\n    <li>Troubleshooting common issues.</li>\n    <li>Summary / Next steps.</li>\n</ol></p>",
+    "content_ru": "<h2>Составление планов документов</h2>\n<p>Составление плана — это дорожная карта вашего текста. Оно структурирует ваши мысли и обеспечивает логическую последовательность до того, как вы начнете писать полные абзацы.</p>\n<h3>Структура плана</h3>\n<p>Хороший план организует контент иерархически. Используйте логический порядок:\n<ol>\n    <li>Введение / Цель документа.</li>\n    <li>Предварительные требования / Шаги по настройке.</li>\n    <li>Основные инструкции (пошаговые).</li>\n    <li>Устранение распространенных неполадок.</li>\n    <li>Резюме / Следующие шаги.</li>\n</ol></p>",
+    "questions": [
+      {
+        "question": "Why is creating an outline valuable before writing?",
+        "question_ru": "Почему создание плана ценно перед написанием текста?",
+        "options": [
+          "It formats CSS styles.",
+          "It helps organize thoughts, ensures logical flow, and saves time during drafting.",
+          "It generates automated code tests.",
+          "It is required for PDF publication."
+        ],
+        "options_ru": [
+          "Это форматирует стили CSS.",
+          "Это помогает упорядочить мысли, обеспечивает логическое изложение и экономит время при написании черновика.",
+          "Это генерирует автоматические тесты кода.",
+          "Это требуется для публикации в формате PDF."
+        ],
+        "explanation": "Outlining builds the document skeleton, ensuring a logical flow before details are fleshed out.",
+        "explanation_ru": "Составление плана создает «скелет» документа, обеспечивая логическую последовательность изложения до того, как будут прописаны детали."
+      },
+      {
+        "question": "Which section typically follows the introduction in technical guides?",
+        "question_ru": "Какой раздел обычно следует за введением в технических руководствах?",
+        "options": [
+          "The index glossary",
+          "Setup / Prerequisites",
+          "Troubleshooting tips",
+          "The writer credits"
+        ],
+        "options_ru": [
+          "Алфавитный указатель / глоссарий",
+          "Настройка / Предварительные требования",
+          "Советы по устранению неполадок",
+          "Благодарности авторам"
+        ],
+        "explanation": "Before executing tasks, readers must set up their environment or verify pre-requisites.",
+        "explanation_ru": "Перед выполнением задач читатели должны настроить свою среду или проверить предварительные требования."
+      },
+      {
+        "question": "What does outline hierarchy represent?",
+        "question_ru": "Что представляет собой иерархия плана?",
+        "options": [
+          "The cost of creating sections",
+          "The logical nesting of ideas from general topics to specific details",
+          "The file path layout",
+          "The font sizes in CSS"
+        ],
+        "options_ru": [
+          "Стоимость создания разделов",
+          "Логическую вложенность идей от общих тем к конкретным деталям",
+          "Структуру путей к файлам",
+          "Размеры шрифтов в CSS"
+        ],
+        "explanation": "Hierarchy groups related subtopics under main headers, guiding the reading path.",
+        "explanation_ru": "Иерархия группирует связанные подтемы под основными заголовками, направляя путь чтения."
+      },
+      {
+        "question": "If a guide contains 3 distinct tasks, how should the outline handle them?",
+        "question_ru": "Если руководство содержит 3 отдельные задачи, как план должен описывать их?",
+        "options": [
+          "Combine all steps into one giant list",
+          "Create separate nested headers for each task",
+          "Put them in the introduction",
+          "Mention only the first task"
+        ],
+        "options_ru": [
+          "Объединить все шаги в один гигантский список",
+          "Создать отдельные вложенные заголовки для каждой задачи",
+          "Поместить их во введение",
+          "Упомянуть только первую задачу"
+        ],
+        "explanation": "Nesting tasks under distinct headings makes the document modular and searchable.",
+        "explanation_ru": "Размещение задач под отдельными заголовками делает документ модульным и удобным для поиска."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "moduleTitle_ru": "Модуль 2: Структурирование документов",
+    "title": "Design Layout & Scannability",
+    "title_ru": "Макет дизайна и удобочитаемость (сканируемость)",
+    "content": "<h2>Writing for Scannability</h2>\n<p>Online readers rarely read every word. Instead, they scan pages to find the specific info they need. Your layout must support this scanning behavior.</p>\n<h3>Techniques for Scannability</h3>\n<ul>\n    <li><strong>Use clear headings:</strong> Headings act as visual landmarks.</li>\n    <li><strong>Keep paragraphs short:</strong> Limit paragraphs to 3-4 sentences. Huge blocks of text repel readers.</li>\n    <li><strong>Utilize lists:</strong> Bullet or numbered lists break down dense ideas.</li>\n    <li><strong>Use visual cues:</strong> Bold key terms, put code in inline blocks, and place critical warnings in callouts.</li>\n</ul>",
+    "content_ru": "<h2>Пишем для быстрого сканирования глазами</h2>\n<p>Онлайн-читатели редко вчитываются в каждое слово. Вместо этого они бегло просматривают («сканируют») страницы, чтобы найти нужную информацию. Ваш макет должен поддерживать такое поведение при чтении.</p>\n<h3>Методы повышения удобочитаемости</h3>\n<ul>\n    <li><strong>Используйте четкие заголовки:</strong> Заголовки служат визуальными ориентирами.</li>\n    <li><strong>Делайте абзацы короткими:</strong> Ограничивайте абзацы 3-4 предложениями. Огромные блоки текста отпугивают читателей.</li>\n    <li><strong>Используйте списки:</strong> Маркированные или нумерованные списки разбивают сложные идеи на части.</li>\n    <li><strong>Используйте визуальные подсказки:</strong> Выделяйте ключевые термины жирным шрифтом, помещайте код во встроенные блоки и размещайте важные предупреждения во врезках (callouts).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "How do online readers interact with documentation?",
+        "question_ru": "Как онлайн-читатели взаимодействуют с документацией?",
+        "options": [
+          "They read word-for-word from start to finish.",
+          "They scan the page looking for headings, lists, and bold text.",
+          "They only read the summaries.",
+          "They copy-paste the entire page into translation tools."
+        ],
+        "options_ru": [
+          "Они читают слово в слово от начала до конца.",
+          "Они сканируют страницу в поисках заголовков, списков и жирного текста.",
+          "Они читают только краткие резюме.",
+          "Они копируют и вставляют всю страницу в инструменты перевода."
+        ],
+        "explanation": "Scanning is the dominant reading pattern on screens; layouts must assist fast searching.",
+        "explanation_ru": "Беглый просмотр — это доминирующий паттерн чтения на экранах; макеты должны помогать быстрому поиску."
+      },
+      {
+        "question": "Which formatting choice makes a list of steps easiest to follow?",
+        "question_ru": "Какой вариант форматирования делает список шагов наиболее простым для выполнения?",
+        "options": [
+          "A long single paragraph",
+          "A bulleted list",
+          "A numbered list",
+          "A table matrix"
+        ],
+        "options_ru": [
+          "Длинный одиночный абзац",
+          "Маркированный список",
+          "Нумерованный список",
+          "Табличная матрица"
+        ],
+        "explanation": "Numbered lists imply sequence and order, which is ideal for step-by-step procedures.",
+        "explanation_ru": "Нумерованные списки предполагают последовательность и порядок, что идеально подходит для пошаговых процедур."
+      },
+      {
+        "question": "What is a major risk of using massive, multi-sentence paragraphs in documentation?",
+        "question_ru": "Каков основной риск использования массивных абзацев из множества предложений в документации?",
+        "options": [
+          "They load slower.",
+          "They create a 'wall of text' that readers ignore or struggle to digest.",
+          "They break code block styles.",
+          "They violate search terms."
+        ],
+        "options_ru": [
+          "Они загружаются медленнее.",
+          "Они создают «стену текста», которую читатели игнорируют или с трудом усваивают.",
+          "Они ломают стили блоков кода.",
+          "Они нарушают поисковые условия."
+        ],
+        "explanation": "Large chunks of text increase cognitive load and obscure key details.",
+        "explanation_ru": "Большие блоки текста увеличивают когнитивную нагрузку и скрывают ключевые детали."
+      },
+      {
+        "question": "Why are headings useful for scannability?",
+        "question_ru": "Почему заголовки полезны для быстрого сканирования текста?",
+        "options": [
+          "They are required by compilers.",
+          "They act as visual signposts outlining the content hierarchy.",
+          "They reduce spelling mistakes.",
+          "They replace sitemaps."
+        ],
+        "options_ru": [
+          "Они требуются компиляторам.",
+          "Они служат визуальными ориентирами, очерчивающими иерархию контента.",
+          "Они уменьшают орфографические ошибки.",
+          "Они заменяют карты сайтов."
+        ],
+        "explanation": "Headings allow readers to jump directly to sections relevant to their immediate problem.",
+        "explanation_ru": "Заголовки позволяют читателям переходить непосредственно к разделам, имеющим отношение к их текущей проблеме."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "moduleTitle_ru": "Модуль 2: Структурирование документов",
+    "title": "Headings, Paragraphs, & Lists",
+    "title_ru": "Заголовки, абзацы и списки",
+    "content": "<h2>Writing Structural Elements</h2>\n<p>Choosing the correct structural element organizes your writing and assists screen readers in navigating your content.</p>\n<h3>Headings (H1 to H6)</h3>\n<p>Use headings in sequence (H1 for page title, H2 for main sections, H3 for subsections). Never skip levels (e.g. going from H2 straight to H4) as it confuses document trees.</p>\n<h3>Lists</h3>\n<ul>\n    <li><strong>Numbered (Ordered) Lists:</strong> Use when sequence is important (e.g. installation steps).</li>\n    <li><strong>Bulleted (Unordered) Lists:</strong> Use when listing items without chronological order (e.g. feature lists).</li>\n</ul>",
+    "content_ru": "<h2>Написание структурных элементов</h2>\n<p>Выбор правильного структурного элемента организует ваш текст и помогает экранным дикторам перемещаться по вашему контенту.</p>\n<h3>Заголовки (от H1 до H6)</h3>\n<p>Используйте заголовки последовательно (H1 для названия страницы, H2 для основных разделов, H3 для подразделов). Никогда не пропускайте уровни (например, переход от H2 сразу к H4), так как это нарушает структуру дерева документа.</p>\n<h3>Списки</h3>\n<ul>\n    <li><strong>Нумерованные (упорядоченные) списки:</strong> Используйте, когда важна последовательность (например, шаги по установке).</li>\n    <li><strong>Маркированные (неупорядоченные) списки:</strong> Используйте при перечислении элементов без хронологического порядка (например, списки функций).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "When should you use a numbered list instead of a bulleted list?",
+        "question_ru": "Когда следует использовать нумерованный список вместо маркированного?",
+        "options": [
+          "When the items are longer than one sentence",
+          "When the order/sequence of steps is critical",
+          "When listing features of a product",
+          "Numbered lists are always preferred."
+        ],
+        "options_ru": [
+          "Когда элементы длиннее одного предложения",
+          "Когда критически важен порядок/последовательность шагов",
+          "При перечислении характеристик продукта",
+          "Нумерованные списки всегда предпочтительнее."
+        ],
+        "explanation": "Numbered lists represent sequential progression, guiding users step-by-step.",
+        "explanation_ru": "Нумерованные списки представляют собой последовательное развитие, направляя пользователей шаг за шагом."
+      },
+      {
+        "question": "What is a best practice for heading levels (H1, H2, H3)?",
+        "question_ru": "Какова наилучшая практика для уровней заголовков (H1, H2, H3)?",
+        "options": [
+          "Select them based on text size preferences only",
+          "Use them sequentially to define document hierarchy without skipping levels",
+          "Use only H1 elements throughout",
+          "Capitalize every word in H3 headings only"
+        ],
+        "options_ru": [
+          "Выбирать их только на основе предпочтений размера текста",
+          "Использовать их последовательно для определения иерархии документа без пропуска уровней",
+          "Использовать только элементы H1 повсеместно",
+          "Писать каждое слово с заглавной буквы только в заголовках H3"
+        ],
+        "explanation": "Sequential heading tags build a coherent tree structure for both SEO and accessibility tools.",
+        "explanation_ru": "Последовательные теги заголовков создают понятную древовидную структуру как для SEO, так и для средств доступности (экранных дикторов)."
+      },
+      {
+        "question": "Can an H3 element exist directly under an H1 without an intervening H2?",
+        "question_ru": "Может ли элемент H3 существовать непосредственно под H1 без промежуточного H2?",
+        "options": [
+          "Yes, it is common.",
+          "No, it skips a hierarchical level, which breaks document outlines.",
+          "Only in footnotes.",
+          "Only in code documentation."
+        ],
+        "options_ru": [
+          "Да, это обычное дело.",
+          "Нет, это пропускает иерархический уровень, что нарушает структуру документа.",
+          "Только в сносках.",
+          "Только в документации к коду."
+        ],
+        "explanation": "Skipping structural levels compromises document hierarchy and accessibility layouts.",
+        "explanation_ru": "Пропуск структурных уровней нарушает иерархию документа и структуру доступности."
+      },
+      {
+        "question": "What is a good guideline for list item lengths?",
+        "question_ru": "Какова хорошая рекомендация по длине элементов списка?",
+        "options": [
+          "Write full paragraphs inside bullets.",
+          "Keep them concise and focused on a single point.",
+          "Avoid formatting bullets.",
+          "Always make them exactly 10 words."
+        ],
+        "options_ru": [
+          "Писать полные абзацы внутри маркеров.",
+          "Делать их краткими и сфокусированными на одном пункте.",
+          "Избегать форматирования маркеров.",
+          "Всегда делать их ровно из 10 слов."
+        ],
+        "explanation": "Concise bullet points are easier to digest than paragraphs stuffed with details.",
+        "explanation_ru": "Краткие маркированные пункты усваиваются легче, чем целые абзацы, перегруженные деталями."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "moduleTitle_ru": "Модуль 2: Структурирование документов",
+    "title": "Code Examples & Callout Boxes",
+    "title_ru": "Примеры кода и блоки примечаний (Callouts)",
+    "content": "<h2>Formatting Code & Callouts</h2>\n<p>Technical writing often requires presenting code or calling out critical warnings.</p>\n<h3>Code Formatting</h3>\n<p>Code should be marked clearly using monospace fonts. Use inline code blocks for variables or small commands (e.g. <code>npm install</code>). Use fenced code blocks with language indicators for multi-line snippets.</p>\n<h3>Callouts (Alerts)</h3>\n<p>Use callout panels to highlight warnings, tips, or notes. Avoid overusing them, as too many callouts create visual noise and lose their impact.</p>",
+    "content_ru": "<h2>Форматирование кода и врезок примечаний</h2>\n<p>Техническое описание часто требует демонстрации кода или выделения важных предупреждений.</p>\n<h3>Форматирование кода</h3>\n<p>Код должен быть четко выделен с использованием моноширинных шрифтов. Используйте встроенные (inline) блоки кода для переменных или небольших команд (например, <code>npm install</code>). Используйте огороженные (fenced) блоки кода с указанием языка для многострочных фрагментов.</p>\n<h3>Блоки примечаний (Alerts / Callouts)</h3>\n<p>Используйте панели примечаний для выделения предупреждений, советов или заметок. Избегайте их чрезмерного использования, так как слишком много примечаний создают визуальный шум и теряют свою значимость.</p>",
+    "questions": [
+      {
+        "question": "What font style is standard for code blocks?",
+        "question_ru": "Какой стиль шрифта является стандартным для блоков кода?",
+        "options": [
+          "Serif (e.g. Times New Roman)",
+          "Sans-serif (e.g. Arial)",
+          "Monospace (e.g. Courier, Consolas)",
+          "Cursive"
+        ],
+        "options_ru": [
+          "Serif (например, Times New Roman)",
+          "Sans-serif (например, Arial)",
+          "Monospace (например, Courier, Consolas)",
+          "Курсив"
+        ],
+        "explanation": "Monospace fonts ensure character widths align, preserving code indentation and readability.",
+        "explanation_ru": "Моноширинные шрифты гарантируют выравнивание ширины символов, сохраняя отступы кода и удобочитаемость."
+      },
+      {
+        "question": "What is an inline code block used for?",
+        "question_ru": "Для чего используется встроенный (inline) блок кода?",
+        "options": [
+          "A multi-line code script",
+          "Highlighting variables, commands, or parameters inside normal sentences",
+          "Writing CSS code layouts",
+          "Referencing external links"
+        ],
+        "options_ru": [
+          "Многострочный скрипт кода",
+          "Выделение переменных, команд или параметров внутри обычных предложений",
+          "Написание макетов кода CSS",
+          "Ссылка на внешние ресурсы"
+        ],
+        "explanation": "Inline formatting (like `code`) visually isolates parameters from standard grammar text.",
+        "explanation_ru": "Встроенное форматирование (например, `code`) визуально изолирует параметры от обычного текста."
+      },
+      {
+        "question": "Why should you avoid placing 5 callout boxes on a single page?",
+        "question_ru": "Почему следует избегать размещения 5 блоков примечаний (callouts) на одной странице?",
+        "options": [
+          "It slows down rendering.",
+          "They create visual clutter and dilute the importance of critical warnings.",
+          "It violates CSS frameworks.",
+          "Callouts can only be used once per site."
+        ],
+        "options_ru": [
+          "Это замедляет рендеринг.",
+          "Они создают визуальный хаос и снижают важность критических предупреждений.",
+          "Это нарушает правила CSS-фреймворков.",
+          "Врезки примечаний могут использоваться только один раз на сайте."
+        ],
+        "explanation": "Overuse of alerts causes banner blindness, leading readers to ignore crucial notices.",
+        "explanation_ru": "Злоупотребление предупреждениями вызывает баннерную слепоту, заставляя читателей игнорировать критически важные сообщения."
+      },
+      {
+        "question": "Which character is typically used in Markdown to create a fenced code block?",
+        "question_ru": "Какой символ обычно используется в Markdown для создания многострочного (fenced) блока кода?",
+        "options": [
+          "Asterisk (*)",
+          "Hashmark (#)",
+          "Backtick (`)",
+          "Hyphen (-)"
+        ],
+        "options_ru": [
+          "Звездочка (*)",
+          "Решетка (#)",
+          "Обратный апостроф (`)",
+          "Дефис (-)"
+        ],
+        "explanation": "Three consecutive backticks (```) define multi-line code blocks in markdown dialects.",
+        "explanation_ru": "Три последовательных обратных апострофа (```) определяют многострочные блоки кода в разметке Markdown."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "moduleTitle_ru": "Модуль 3: Ясность изложения",
+    "title": "Active Voice vs Passive Voice",
+    "title_ru": "Активный залог против пассивного залога",
+    "content": "<h2>Writing in the Active Voice</h2>\n<p>Writing in the active voice makes your documentation clearer, shorter, and more direct.</p>\n<h3>Active vs Passive</h3>\n<ul>\n    <li><strong>Active Voice:</strong> The subject of the sentence performs the action (e.g. \"Click the button to save changes.\").</li>\n    <li><strong>Passive Voice:</strong> The action is performed on the subject (e.g. \"The button should be clicked to save changes.\").</li>\n</ul>\n<p>Active sentences identify who or what performs the action, making instructions feel immediate and unambiguous.</p>",
+    "content_ru": "<h2>Пишем в активном залоге</h2>\n<p>Написание текстов в активном (действительном) залоге делает вашу документацию более четкой, краткой и прямой.</p>\n<h3>Активный залог против пассивного</h3>\n<ul>\n    <li><strong>Активный залог (Active Voice):</strong> Подлежащее в предложении совершает действие (например, «Нажмите кнопку, чтобы сохранить изменения» / «Click the button to save changes» — в английском языке императив относится к активному залогу).</li>\n    <li><strong>Пассивный залог (Passive Voice):</strong> Действие совершается над подлежащим (например, «Кнопка должна быть нажата для сохранения изменений» / «The button should be clicked to save changes»).</li>\n</ul>\n<p>Активные предложения определяют, кто или что выполняет действие, благодаря чему инструкции воспринимаются немедленно и однозначно.</p>",
+    "questions": [
+      {
+        "question": "Which of the following is written in the ACTIVE voice?",
+        "question_ru": "Что из следующего написано в АКТИВНОМ залоге?",
+        "options": [
+          "The configuration file must be updated by the administrator.",
+          "The database was restarted by the system.",
+          "Update the configuration file.",
+          "A token will be returned by the server."
+        ],
+        "options_ru": [
+          "Файл конфигурации должен быть обновлен администратором.",
+          "База данных была перезапущена системой.",
+          "Обновите файл конфигурации.",
+          "Токен будет возвращен сервером."
+        ],
+        "explanation": "Update the configuration file is active, direct, and imperative.",
+        "explanation_ru": "«Обновите файл конфигурации» (Update the configuration file) — это активное, прямое повествование в повелительном наклонении."
+      },
+      {
+        "question": "Why is active voice preferred in instructions?",
+        "question_ru": "Почему активный залог предпочтителен в инструкциях?",
+        "options": [
+          "It sounds more scientific.",
+          "It is direct, uses fewer words, and clearly states who or what is performing the action.",
+          "It is easier to translate to latin.",
+          "It is required by compiler styles."
+        ],
+        "options_ru": [
+          "Это звучит более научно.",
+          "Он прямой, использует меньше слов и четко указывает, кто или что выполняет действие.",
+          "Его легче перевести на латынь.",
+          "Это требуется стилями компилятора."
+        ],
+        "explanation": "Active voice makes actions immediate, reducing ambiguities about who performs the task.",
+        "explanation_ru": "Активный залог делает действия прямыми, уменьшая двусмысленность в отношении того, кто выполняет задачу."
+      },
+      {
+        "question": "Identify the passive sentence:",
+        "question_ru": "Определите пассивное предложение:",
+        "options": [
+          "Run the script.",
+          "The server logs the error.",
+          "An error is logged by the server.",
+          "We recommend indexing."
+        ],
+        "options_ru": [
+          "Запустите скрипт.",
+          "Сервер записывает ошибку в лог.",
+          "Ошибка записывается в лог сервером.",
+          "Мы рекомендуем индексирование."
+        ],
+        "explanation": "An error (object) is logged (action) by the server (agent) is passive.",
+        "explanation_ru": "«Ошибка (объект) записывается в лог (действие) сервером (субъект)» является пассивным залогом."
+      },
+      {
+        "question": "Which grammatical voice makes sentences shorter on average?",
+        "question_ru": "Какой грамматический залог делает предложения в среднем короче?",
+        "options": [
+          "Passive voice",
+          "Active voice",
+          "Conditional voice",
+          "Subjunctive voice"
+        ],
+        "options_ru": [
+          "Пассивный залог",
+          "Активный залог",
+          "Условное наклонение",
+          "Сослагательное наклонение"
+        ],
+        "explanation": "Active voice eliminates auxiliary helping verbs (e.g., 'should be done by'), tightening paragraphs.",
+        "explanation_ru": "Активный залог исключает вспомогательные глаголы (например, «должно быть сделано кем-то»), делая абзацы более лаконичными."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "moduleTitle_ru": "Модуль 3: Ясность изложения",
+    "title": "Eliminating Wordiness & Fluff",
+    "title_ru": "Устранение многословия и «воды»",
+    "content": "<h2>Writing Concisely</h2>\n<p>Conciseness is key in technical docs. Every word should earn its place on the page. Eliminating wordiness saves your reader time.</p>\n<h3>Common Wordy Phrases & Alternatives</h3>\n<ul>\n    <li>\"In order to\" -> <strong>\"To\"</strong></li>\n    <li>\"Due to the fact that\" -> <strong>\"Because\"</strong></li>\n    <li>\"With the exception of\" -> <strong>\"Except\"</strong></li>\n    <li>\"At this point in time\" -> <strong>\"Now\"</strong></li>\n</ul>\n<p>Review your drafts and remove words that don't add functional value.</p>",
+    "content_ru": "<h2>Пишем лаконично</h2>\n<p>Лаконичность (краткость) — ключевой фактор в технической документации. Каждое слово должно заслуживать свое место на странице. Устранение многословия экономит время вашего читателя.</p>\n<h3>Распространенные многословные фразы и альтернативы</h3>\n<ul>\n    <li>«In order to» (для того чтобы) -> <strong>«To»</strong> (чтобы)</li>\n    <li>«Due to the fact that» (в связи с тем фактом, что) -> <strong>«Because»</strong> (так как / потому что)</li>\n    <li>«With the exception of» (за исключением) -> <strong>«Except»</strong> (кроме)</li>\n    <li>«At this point in time» (в данный момент времени) -> <strong>«Now»</strong> (сейчас)</li>\n</ul>\n<p>Просматривайте свои черновики и удаляйте слова, которые не несут функциональной ценности.</p>",
+    "questions": [
+      {
+        "question": "What is a concise alternative to the phrase 'in order to'?",
+        "question_ru": "Какова лаконичная альтернатива фразе 'in order to'?",
+        "options": [
+          "for the purpose of",
+          "to",
+          "so that it could",
+          "in accordance with"
+        ],
+        "options_ru": [
+          "for the purpose of",
+          "to",
+          "so that it could",
+          "in accordance with"
+        ],
+        "explanation": "Replacing 'in order to' with 'to' tightens the sentence without changing meaning.",
+        "explanation_ru": "Замена 'in order to' на 'to' делает предложение более сжатым без изменения смысла."
+      },
+      {
+        "question": "Which sentence is most concise?",
+        "question_ru": "Какое предложение является наиболее лаконичным?",
+        "options": [
+          "Click the button now in order to save your work.",
+          "Due to the fact that changes are unsaved, click Save.",
+          "Click Save to store your changes.",
+          "At this point in time, it is recommended that you click the button."
+        ],
+        "options_ru": [
+          "Нажмите кнопку сейчас, для того чтобы сохранить свою работу.",
+          "В связи с тем фактом, что изменения не сохранены, нажмите Сохранить.",
+          "Нажмите Сохранить для записи изменений.",
+          "В данный момент времени рекомендуется, чтобы вы нажали эту кнопку."
+        ],
+        "explanation": "Click Save to store your changes is direct, concise, and lacks fluff.",
+        "explanation_ru": "«Нажмите Сохранить для записи изменений» — это прямое, лаконичное предложение без лишней «воды»."
+      },
+      {
+        "question": "What is 'fluff' in technical writing?",
+        "question_ru": "Что такое «вода» (fluff) в техническом тексте?",
+        "options": [
+          "CSS spacing styles",
+          "Unnecessary words or filler phrases that do not add value or information",
+          "Image files",
+          "Unused variables"
+        ],
+        "options_ru": [
+          "Стили отступов в CSS",
+          "Ненужные слова или фразы-заполнители, которые не несут ценности или информации",
+          "Графические файлы",
+          "Неиспользуемые переменные"
+        ],
+        "explanation": "Fluff refers to filler words that increase reading duration without providing utility.",
+        "explanation_ru": "«Вода» — это слова-заполнители, которые увеличивают время чтения, не принося практической пользы."
+      },
+      {
+        "question": "Why does conciseness matter in product guides?",
+        "question_ru": "Почему краткость важна в руководствах к продуктам?",
+        "options": [
+          "It makes pages look empty.",
+          "It allows users to read, understand, and complete tasks faster.",
+          "It is required by search engine indexes.",
+          "It reduces font size requirements."
+        ],
+        "options_ru": [
+          "Она заставляет страницы выглядеть пустыми.",
+          "Она позволяет пользователям быстрее читать, понимать и выполнять задачи.",
+          "Она требуется индексами поисковых систем.",
+          "Она снижает требования к размеру шрифта."
+        ],
+        "explanation": "Readers skim docs to solve issues; concise copy delivers answers in fewer seconds.",
+        "explanation_ru": "Читатели бегло просматривают документацию для решения проблем; лаконичный текст дает ответы за меньшее количество секунд."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "moduleTitle_ru": "Модуль 3: Ясность изложения",
+    "title": "Using Direct Action Verbs",
+    "title_ru": "Использование прямых глаголов действия",
+    "content": "<h2>Writing Action-Oriented Text</h2>\n<p>Technical instructions should start with clear, direct action verbs (imperatives). This guides users through tasks step-by-step.</p>\n<h3>Nominalization (Verbs turned into nouns)</h3>\n<p>Nominalizations weaken sentences. Instead of using nouns, convert them back to strong verbs:</p>\n<ul>\n    <li>\"Perform an update to the database\" -> <strong>\"Update the database\"</strong></li>\n    <li>\"Conduct a review of the logs\" -> <strong>\"Review the logs\"</strong></li>\n    <li>\"Make a selection of the file\" -> <strong>\"Select the file\"</strong></li>\n</ul>",
+    "content_ru": "<h2>Пишем текст, ориентированный на действие</h2>\n<p>Технические инструкции должны начинаться с четких, прямых глаголов действия (в повелительном наклонении). Это ведет пользователей по шагам выполнения задачи.</p>\n<h3>Номинализация (превращение глаголов в существительные)</h3>\n<p>Номинализации (отглагольные существительные) ослабляют предложения. Вместо существительных верните их к сильным глаголам:</p>\n<ul>\n    <li>«Perform an update to the database» (выполнить обновление базы данных) -> <strong>«Update the database»</strong> (обновить базу данных)</li>\n    <li>«Conduct a review of the logs» (провести проверку логов) -> <strong>«Review the logs»</strong> (проверить логи)</li>\n    <li>«Make a selection of the file» (сделать выбор файла) -> <strong>«Select the file»</strong> (выбрать файл)</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is nominalization?",
+        "question_ru": "Что такое номинализация?",
+        "options": [
+          "Naming variables correctly",
+          "The practice of turning verbs into nouns, which weakens sentences",
+          "Translating code strings",
+          "Listing categories"
+        ],
+        "options_ru": [
+          "Правильное именование переменных",
+          "Практика превращения глаголов в существительные, что ослабляет предложения",
+          "Перевод строк кода",
+          "Перечисление категорий"
+        ],
+        "explanation": "Nominalization replaces active verbs with weak verb+noun phrases (e.g. make a decision instead of decide).",
+        "explanation_ru": "Номинализация заменяет активные глаголы слабыми словосочетаниями вида «глагол + существительное» (например, «принять решение» вместо «решить»)."
+      },
+      {
+        "question": "Which of the following uses a strong direct action verb?",
+        "question_ru": "Что из следующего использует сильный прямой глагол действия?",
+        "options": [
+          "Conduct an evaluation of the output.",
+          "Evaluate the output.",
+          "Make a comparison of the outputs.",
+          "Do a check on the output."
+        ],
+        "options_ru": [
+          "Conduct an evaluation of the output. (Провести оценку вывода.)",
+          "Evaluate the output. (Оценить вывод.)",
+          "Make a comparison of the outputs. (Сделать сравнение выводов.)",
+          "Do a check on the output. (Выполнить проверку вывода.)"
+        ],
+        "explanation": "Evaluate the output uses a single active action verb.",
+        "explanation_ru": "«Evaluate the output» (Оценить вывод) использует один активный глагол действия."
+      },
+      {
+        "question": "Instructions should typically begin with which verb form?",
+        "question_ru": "С какой глагольной формы обычно должны начинаться инструкции?",
+        "options": [
+          "Imperative (direct command)",
+          "Gerund (-ing form)",
+          "Passive participle",
+          "Future conditional"
+        ],
+        "options_ru": [
+          "Повелительное наклонение / Императив (прямая команда)",
+          "Герундий (форма на -ing)",
+          "Страдательное причастие",
+          "Будущее условное время"
+        ],
+        "explanation": "Imperative form (e.g. Click, Open, Type) tells the reader exactly what action to take next.",
+        "explanation_ru": "Повелительная форма (например, Нажмите, Откройте, Введите) говорит читателю, какое именно действие нужно совершить дальше."
+      },
+      {
+        "question": "What is a benefit of replacing 'perform an installation' with 'install'?",
+        "question_ru": "В чем преимущество замены выражения 'perform an installation' на 'install'?",
+        "options": [
+          "It looks more formal.",
+          "It is direct, active, and cuts unnecessary words.",
+          "It increases vocabulary variety.",
+          "It is easier to style."
+        ],
+        "options_ru": [
+          "Это выглядит более официально.",
+          "Это прямо, активно и сокращает ненужные слова.",
+          "Это увеличивает разнообразие словарного запаса.",
+          "Это легче стилизовать."
+        ],
+        "explanation": "It simplifies grammar, making the instructions easier to follow.",
+        "explanation_ru": "Это упрощает грамматику, делая инструкции более понятными."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "moduleTitle_ru": "Модуль 3: Ясность изложения",
+    "title": "Proofreading & Style Guides",
+    "title_ru": "Корректура и руководства по стилю (Style Guides)",
+    "content": "<h2>Reviewing and Styling Content</h2>\n<p>Writing is only half the battle. Editing and styling ensure your documentation meets professional standards.</p>\n<h3>Proofreading Checklist</h3>\n<ul>\n    <li><strong>Check links:</strong> Ensure all hyperlinks are functional.</li>\n    <li><strong>Verify steps:</strong> Follow your own instructions on a clean setup to verify accuracy.</li>\n    <li><strong>Grammar & Spelling:</strong> Clear out typos.</li>\n</ul>\n<h3>Style Guides</h3>\n<p>Style guides (e.g. Microsoft Style Guide, Google Developer Style Guide) establish rules for capitalization, terminology, punctuation, and formatting, keeping large documentation bases consistent.</p>",
+    "content_ru": "<h2>Вычитка и стилистика контента</h2>\n<p>Написание текста — это лишь половина дела. Редактирование и стилистика гарантируют, что ваша документация соответствует профессиональным стандартам.</p>\n<h3>Контрольный список корректуры (Proofreading Checklist)</h3>\n<ul>\n    <li><strong>Проверьте ссылки:</strong> Убедитесь, что все гиперссылки работают.</li>\n    <li><strong>Проверьте шаги:</strong> Выполните собственные инструкции на чистой системе, чтобы подтвердить их точность.</li>\n    <li><strong>Грамматика и орфография:</strong> Исправьте опечатки.</li>\n</ul>\n<h3>Руководства по стилю (Style Guides)</h3>\n<p>Руководства по стилю (например, Microsoft Style Guide, Google Developer Style Guide) устанавливают правила капитализации, терминологии, пунктуации и форматирования, обеспечивая единообразие крупных баз документации.</p>",
+    "questions": [
+      {
+        "question": "What is a main purpose of a documentation Style Guide?",
+        "question_ru": "Какова основная цель руководства по стилю документации (Style Guide)?",
+        "options": [
+          "To recommend database schemas",
+          "To maintain consistency in formatting, tone, and terminology across writers",
+          "To design website logos",
+          "To host documentation servers"
+        ],
+        "options_ru": [
+          "Рекомендовать схемы баз данных",
+          "Поддерживать единообразие форматирования, тона и терминологии у разных авторов",
+          "Проектировать логотипы веб-сайтов",
+          "Хостить серверы документации"
+        ],
+        "explanation": "Style guides align multiple writers on standard terms, punctuation, and structural rules.",
+        "explanation_ru": "Руководства по стилю объединяют команду авторов вокруг стандартных терминов, пунктуации и структурных правил."
+      },
+      {
+        "question": "What is a critical task during proofreading technical instructions?",
+        "question_ru": "Какая задача является критически важной при вычитке технических инструкций?",
+        "options": [
+          "Writing next week's layout plans",
+          "Physically executing every step to ensure they work exactly as written",
+          "Checking database server status",
+          "Changing the design palette"
+        ],
+        "options_ru": [
+          "Написание планов разметки на следующую неделю",
+          "Физическое выполнение каждого шага для проверки, работают ли они в точности так, как написано",
+          "Проверка статуса сервера базы данных",
+          "Изменение палитры дизайна"
+        ],
+        "explanation": "Validating steps yourself catches missing assumptions and outdated codes before users encounter them.",
+        "explanation_ru": "Самостоятельная проверка шагов выявляет упущенные предположения и устаревший код до того, как с ними столкнутся пользователи."
+      },
+      {
+        "question": "Which style guide is widely used for tech/software documentation?",
+        "question_ru": "Какое руководство по стилю широко используется для технической/программной документации?",
+        "options": [
+          "AP Stylebook",
+          "Chicago Manual of Style",
+          "Microsoft Writing Style Guide / Google Developer Style Guide",
+          "MLA Style Manual"
+        ],
+        "options_ru": [
+          "AP Stylebook",
+          "Chicago Manual of Style",
+          "Microsoft Writing Style Guide / Google Developer Style Guide",
+          "MLA Style Manual"
+        ],
+        "explanation": "Microsoft and Google publish industry-standard writing guidelines for software and hardware docs.",
+        "explanation_ru": "Компании Microsoft и Google публикуют отраслевые стандарты руководств по написанию документации для программного и аппаратного обеспечения."
+      },
+      {
+        "question": "What should you do after finishing your first draft?",
+        "question_ru": "Что нужно сделать после завершения работы над первым черновиком?",
+        "options": [
+          "Publish it immediately.",
+          "Set it aside, then proofread and edit it for clarity and correctness.",
+          "Delete it and start over.",
+          "Ask developers to rewrite it."
+        ],
+        "options_ru": [
+          "Немедленно опубликовать его.",
+          "Отложить его в сторону, а затем вычитать и отредактировать для ясности и правильности.",
+          "Удалить его и начать заново.",
+          "Попросить разработчиков переписать его."
+        ],
+        "explanation": "Editing is essential; self-reviewing drafts reveals wordy sentences, confusing structures, and typos.",
+        "explanation_ru": "Редактирование имеет важное значение; самостоятельный обзор черновиков выявляет многословные предложения, запутанные структуры и опечатки."
+      }
+    ]
+  }
+]

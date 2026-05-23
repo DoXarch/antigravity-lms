@@ -1,0 +1,5 @@
+node_modules/
+db/lms.db
+.env
+.DS_Store
+*.log

@@ -1,0 +1,832 @@
+[
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "moduleTitle_ru": "Модуль 1: Переменные и типы",
+    "title": "Declaring Variables (let, const, var)",
+    "title_ru": "Объявление переменных (let, const, var)",
+    "content": "<h2>Understanding Variable Declarations</h2>\n<p>JavaScript offers three keywords to declare variables: <code>var</code>, <code>let</code>, and <code>const</code>. Understanding their scope and hoisting behaviors is essential for writing clean, bug-free code.</p>\n<h3>var</h3>\n<p>Historically, <code>var</code> was the only way to declare variables. It is function-scoped (or globally scoped if declared outside a function) and is hoisted to the top of its scope. Hoisting means the declaration is processed before code execution, initialized with <code>undefined</code>.</p>\n<h3>let and const</h3>\n<p>Introduced in ES6, <code>let</code> and <code>const</code> are block-scoped, meaning they only exist within the curly braces <code>{}</code> in which they are defined. They are also hoisted, but they are placed in a \"Temporal Dead Zone\" (TDZ) and cannot be accessed before their declaration line is executed.</p>\n<ul>\n    <li><strong>let:</strong> Allows re-assignment of values. Use this when the value of the variable will change over time.</li>\n    <li><strong>const:</strong> Prevents re-assignment. It represents a constant reference. Note that object properties or array elements of a <code>const</code> variable can still be modified.</li>\n</ul>",
+    "content_ru": "<h2>Понимание объявления переменных</h2>\n<p>В JavaScript есть три ключевых слова для объявления переменных: <code>var</code>, <code>let</code> и <code>const</code>. Понимание их области видимости и хоистинга (поднятия) имеет решающее значение для написания чистого кода без ошибок.</p>\n<h3>var</h3>\n<p>Исторически сложилось так, что ключевое слово <code>var</code> было единственным способом объявления переменных. Оно имеет функциональную область видимости (или глобальную, если объявлено вне функции) и подвергается хоистингу (поднятию) в начало своей области видимости. Хоистинг означает, что объявление обрабатывается до выполнения кода с инициализацией значением <code>undefined</code>.</p>\n<h3>let и const</h3>\n<p>Введенные в ES6 ключевые слова <code>let</code> и <code>const</code> имеют блочную область видимости, что означает, что они существуют только внутри фигурных скобок <code>{}</code>, в которых они определены. Они также подвергаются хоистингу, но помещаются во «временную мертвую зону» (TDZ) и доступ к ним не может быть получен до выполнения строки с их объявлением.</p>\n<ul>\n    <li><strong>let:</strong> Разрешает повторное присвоение значений. Используйте его, когда значение переменной будет меняться со временем.</li>\n    <li><strong>const:</strong> Предотвращает повторное присвоение. Представляет собой константную ссылку. Обратите внимание, что свойства объекта или элементы массива переменной, объявленной с помощью <code>const</code>, все еще могут быть изменены.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which keyword introduces block scope and allows reassignment?",
+        "question_ru": "Какое ключевое слово вводит блочную область видимости и позволяет повторное присвоение?",
+        "options": [
+          "var",
+          "let",
+          "const",
+          "def"
+        ],
+        "options_ru": [
+          "var",
+          "let",
+          "const",
+          "def"
+        ],
+        "explanation": "let is block-scoped and allows its value to be re-assigned later.",
+        "explanation_ru": "let имеет блочную область видимости и позволяет повторно присваивать значение позже."
+      },
+      {
+        "question": "What happens if you try to reassign a variable declared with const?",
+        "question_ru": "Что произойдет, если попытаться повторно присвоить значение переменной, объявленной с помощью const?",
+        "options": [
+          "It silently fails.",
+          "It creates a global variable.",
+          "It throws a TypeError.",
+          "It re-declares the variable as let."
+        ],
+        "options_ru": [
+          "Это приведет к автоматическому сбою без вывода ошибки.",
+          "Это создаст глобальную переменную.",
+          "Это вызовет TypeError.",
+          "Это повторно объявит переменную как let."
+        ],
+        "explanation": "Assigning to a const variable throws a TypeError: Assignment to constant variable.",
+        "explanation_ru": "Присвоение значения переменной const вызывает ошибку TypeError: Assignment to constant variable."
+      },
+      {
+        "question": "What is the scope of a variable declared with var?",
+        "question_ru": "Какова область видимости переменной, объявленной с помощью var?",
+        "options": [
+          "Block scope",
+          "Global scope only",
+          "Function scope (or global if declared outside)",
+          "Lexical scope only"
+        ],
+        "options_ru": [
+          "Блочная область видимости",
+          "Только глобальная область видимости",
+          "Функциональная область видимости (или глобальная, если объявлена вне функции)",
+          "Только лексическая область видимости"
+        ],
+        "explanation": "var variables are function-scoped, ignoring block boundaries like if statements or loops.",
+        "explanation_ru": "var переменные имеют функциональную область видимости, игнорируя границы блоков, такие как операторы if или циклы."
+      },
+      {
+        "question": "What is the Temporal Dead Zone (TDZ) in JavaScript?",
+        "question_ru": "Что такое временная мертвая зона (TDZ) в JavaScript?",
+        "options": [
+          "The period between entering scope and the variable declaration being evaluated",
+          "The time a server takes to process requests",
+          "A state where variables are garbage-collected",
+          "The zone inside asynchronous functions where variables expire"
+        ],
+        "options_ru": [
+          "Период между входом в область видимости и вычислением объявления переменной",
+          "Время, необходимое серверу для обработки запросов",
+          "Состояние, при котором переменные собираются сборщиком мусора",
+          "Зона внутри асинхронных функций, где истекает срок действия переменных"
+        ],
+        "explanation": "The TDZ is the period of execution where let or const variables are in scope but cannot be accessed before their declaration line is reached.",
+        "explanation_ru": "TDZ — это период выполнения, когда переменные let или const находятся в области видимости, но к ним нельзя получить доступ до того, как будет достигнута строка с их объявлением."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "moduleTitle_ru": "Модуль 1: Переменные и типы",
+    "title": "Primitive & Object Types",
+    "title_ru": "Примитивные типы и объекты",
+    "content": "<h2>JavaScript Data Types</h2>\n<p>JavaScript data types are divided into two main categories: Primitives and Objects.</p>\n<h3>Primitives</h3>\n<p>Primitives are immutable (their values cannot be changed) and are passed by value. There are 7 primitive types in JavaScript:</p>\n<ol>\n    <li><strong>Number:</strong> Double-precision float values.</li>\n    <li><strong>String:</strong> Textual data.</li>\n    <li><strong>Boolean:</strong> <code>true</code> or <code>false</code>.</li>\n    <li><strong>Undefined:</strong> A variable that has been declared but not assigned a value.</li>\n    <li><strong>Null:</strong> Represents the intentional absence of any object value.</li>\n    <li><strong>Symbol:</strong> Unique and immutable identifiers.</li>\n    <li><strong>BigInt:</strong> Integers of arbitrary precision.</li>\n</ol>\n<h3>Objects</h3>\n<p>Objects are mutable collections of properties and are passed by reference. Arrays, functions, and standard key-value maps are all structural object types in JavaScript.</p>",
+    "content_ru": "<h2>Типы данных в JavaScript</h2>\n<p>Типы данных в JavaScript делятся на две основные категории: Примитивные типы и Объекты (ссылочные типы).</p>\n<h3>Примитивные типы</h3>\n<p>Примитивные типы неизменяемы (их значения не могут быть изменены) и передаются по значению. В JavaScript существует 7 примитивных типов:</p>\n<ol>\n    <li><strong>Number:</strong> Числа с плавающей точкой двойной точности.</li>\n    <li><strong>String:</strong> Текстовые данные.</li>\n    <li><strong>Boolean:</strong> <code>true</code> или <code>false</code>.</li>\n    <li><strong>Undefined:</strong> Переменная, которая была объявлена, но ей не было присвоено значение.</li>\n    <li><strong>Null:</strong> Представляет собой намеренное отсутствие какого-либо значения объекта.</li>\n    <li><strong>Symbol:</strong> Уникальные и неизменяемые идентификаторы.</li>\n    <li><strong>BigInt:</strong> Целые числа произвольной точности.</li>\n</ol>\n<h3>Объекты (ссылочные типы)</h3>\n<p>Объекты — это изменяемые коллекции свойств, которые передаются по ссылке. Массивы, функции и стандартные словари «ключ-значение» являются структурными объектными типами в JavaScript.</p>",
+    "questions": [
+      {
+        "question": "Which of the following is NOT a primitive data type in JavaScript?",
+        "question_ru": "Что из следующего НЕ является примитивным типом данных в JavaScript?",
+        "options": [
+          "String",
+          "Array",
+          "Boolean",
+          "Symbol"
+        ],
+        "options_ru": [
+          "String",
+          "Array",
+          "Boolean",
+          "Symbol"
+        ],
+        "explanation": "Arrays are structural object types, whereas String, Boolean, and Symbol are primitives.",
+        "explanation_ru": "Массивы (Array) представляют собой объекты (ссылочные типы), в то время как String, Boolean и Symbol являются примитивными типами."
+      },
+      {
+        "question": "What does typeof null return in JavaScript?",
+        "question_ru": "Что возвращает typeof null в JavaScript?",
+        "options": [
+          "'null'",
+          "'undefined'",
+          "'object'",
+          "'string'"
+        ],
+        "options_ru": [
+          "'null'",
+          "'undefined'",
+          "'object'",
+          "'string'"
+        ],
+        "explanation": "typeof null returns 'object'. This is a historical bug in JavaScript that was never fixed to maintain backward compatibility.",
+        "explanation_ru": "typeof null возвращает 'object'. Это историческая ошибка в JavaScript, которая не была исправлена ради сохранения обратной совместимости."
+      },
+      {
+        "question": "Which type is used to represent integers of arbitrary precision?",
+        "question_ru": "Какой тип используется для представления целых чисел произвольной точности?",
+        "options": [
+          "Number",
+          "Float",
+          "Decimal",
+          "BigInt"
+        ],
+        "options_ru": [
+          "Number",
+          "Float",
+          "Decimal",
+          "BigInt"
+        ],
+        "explanation": "BigInt was introduced to represent whole numbers larger than 2^53 - 1 safely.",
+        "explanation_ru": "BigInt был введен для безопасного представления целых чисел, превышающих 2^53 - 1."
+      },
+      {
+        "question": "How are primitive values compared in JavaScript?",
+        "question_ru": "Как сравниваются примитивные значения в JavaScript?",
+        "options": [
+          "By reference",
+          "By value",
+          "By type only",
+          "By identity in memory"
+        ],
+        "options_ru": [
+          "По ссылке",
+          "По значению",
+          "Только по типу",
+          "По идентичности в памяти"
+        ],
+        "explanation": "Primitives are compared by value. Two strings are equal if they contain the exact same characters.",
+        "explanation_ru": "Примитивные типы сравниваются по значению. Две строки равны, если они содержат абсолютно одинаковые символы."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "moduleTitle_ru": "Модуль 1: Переменные и типы",
+    "title": "Type Coercion & Comparison (== vs ===)",
+    "title_ru": "Приведение типов и сравнение (== против ===)",
+    "content": "<h2>Understanding Comparison Operators</h2>\n<p>JavaScript supports both loose comparison (<code>==</code>) and strict comparison (<code>===</code>). The difference lies in how they handle operands of different types.</p>\n<h3>Type Coercion</h3>\n<p>Type coercion is the automatic or implicit conversion of values from one data type to another. For example, when adding a number and a string (<code>5 + '5'</code>), JavaScript coerces the number to a string and returns <code>'55'</code>.</p>\n<h3>Loose Equality (==)</h3>\n<p>The loose equality operator compares two values for equality after performing type conversion if the types are different. This can lead to unexpected behaviors:</p>\n<pre><code>0 == false // true\n'' == 0    // true\nnull == undefined // true\n</code></pre>\n<h3>Strict Equality (===)</h3>\n<p>The strict equality operator compares both the values and the types. No type coercion occurs. If the types are different, it returns <code>false</code>. It is highly recommended to use <code>===</code> to avoid bugs.</p>",
+    "content_ru": "<h2>Понимание операторов сравнения</h2>\n<p>JavaScript поддерживает как нестрогое сравнение (<code>==</code>), так и строгое сравнение (<code>===</code>). Разница заключается в том, как они обрабатывают операнды разных типов.</p>\n<h3>Приведение типов</h3>\n<p>Приведение типов — это автоматическое или неявное преобразование значений из одного типа данных в другой. Например, при сложении числа и строки (<code>5 + '5'</code>) JavaScript приводит число к строке и возвращает <code>'55'</code>.</p>\n<h3>Нестрогое равенство (==)</h3>\n<p>Оператор нестрогого равенства сравнивает два значения на равенство после выполнения приведения типов, если типы различаются. Это может привести к неожиданному поведению:</p>\n<pre><code>0 == false // true\n'' == 0    // true\nnull == undefined // true\n</code></pre>\n<h3>Строгое равенство (===)</h3>\n<p>Оператор строгого равенства сравнивает как значения, так и типы. Приведение типов не происходит. Если типы различаются, он возвращает <code>false</code>. Настоятельно рекомендуется использовать <code>===</code> во избежание багов.</p>",
+    "questions": [
+      {
+        "question": "What is the main difference between == and ===?",
+        "question_ru": "В чем основное отличие между == и ===?",
+        "options": [
+          "== performs type coercion before comparing; === does not.",
+          "=== performs type coercion; == does not.",
+          "== is faster than ===.",
+          "=== compares references; == compares values."
+        ],
+        "options_ru": [
+          "== выполняет приведение типов перед сравнением; === этого не делает.",
+          "=== выполняет приведение типов; == этого не делает.",
+          "== работает быстрее, чем ===.",
+          "=== сравнивает ссылки; == сравнивает значения."
+        ],
+        "explanation": "== attempts to convert different types to a common type before comparison, while === checks both type and value equality without coercion.",
+        "explanation_ru": "== пытается преобразовать разные типы к общему типу перед сравнением, тогда как === проверяет равенство как типов, так и значений без приведения типов."
+      },
+      {
+        "question": "What is the result of '5' == 5 and '5' === 5?",
+        "question_ru": "Каков результат выражений '5' == 5 и '5' === 5?",
+        "options": [
+          "false and false",
+          "true and true",
+          "true and false",
+          "false and true"
+        ],
+        "options_ru": [
+          "false и false",
+          "true и true",
+          "true и false",
+          "false и true"
+        ],
+        "explanation": "'5' == 5 evaluates to true because the string '5' is coerced to the number 5. '5' === 5 evaluates to false because they are of different types (string vs number).",
+        "explanation_ru": "'5' == 5 возвращает true, так как строка '5' приводится к числу 5. '5' === 5 возвращает false, поскольку они имеют разные типы (строка против числа)."
+      },
+      {
+        "question": "What does null == undefined evaluate to?",
+        "question_ru": "Чему равно выражение null == undefined?",
+        "options": [
+          "true",
+          "false",
+          "TypeError",
+          "undefined"
+        ],
+        "options_ru": [
+          "true",
+          "false",
+          "TypeError",
+          "undefined"
+        ],
+        "explanation": "Using loose equality (==), null and undefined are equal to each other.",
+        "explanation_ru": "При использовании нестрогого равенства (==) null и undefined равны друг другу."
+      },
+      {
+        "question": "What is the result of [] == false?",
+        "question_ru": "Каков результат выражения [] == false?",
+        "options": [
+          "true",
+          "false",
+          "TypeError",
+          "undefined"
+        ],
+        "options_ru": [
+          "true",
+          "false",
+          "TypeError",
+          "undefined"
+        ],
+        "explanation": "An empty array is coerced to an empty string, which is then coerced to 0, matching the coercion of false to 0. Hence, it evaluates to true.",
+        "explanation_ru": "Пустой массив приводится к пустой строке, которая затем приводится к 0, что совпадает с приведением false к 0. Следовательно, выражение вычисляется в true."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 1: Variables & Types",
+    "moduleTitle_ru": "Модуль 1: Переменные и типы",
+    "title": "Template Literals & Methods",
+    "title_ru": "Шаблонные литералы и методы",
+    "content": "<h2>String Manipulation & Templates</h2>\n<p>Strings are a core primitive type. ES6 introduced template literals to make string formatting, concatenation, and multi-line strings much cleaner.</p>\n<h3>Template Literals</h3>\n<p>Template literals are enclosed in backticks (<code>`</code>) instead of single or double quotes. They allow you to embed expressions directly using the syntax <code>${expression}</code>.</p>\n<pre><code>const name = \"Alice\";\nconsole.log(`Hello, ${name}!`); // \"Hello, Alice!\"\n</code></pre>\n<h3>Essential String Methods</h3>\n<p>JavaScript provides many built-in methods to manipulate strings:</p>\n<ul>\n    <li><code>indexOf(substring)</code>: Returns the index of the first occurrence of the substring.</li>\n    <li><code>slice(start, end)</code>: Extracts a section of a string and returns it as a new string.</li>\n    <li><code>replace(target, replacement)</code>: Replaces occurrences of a substring.</li>\n    <li><code>trim()</code>: Removes whitespace from both ends of the string.</li>\n</ul>",
+    "content_ru": "<h2>Строковые манипуляции и шаблоны</h2>\n<p>Строки являются ключевым примитивным типом. В ES6 были введены шаблонные литералы, чтобы сделать форматирование строк, конкатенацию и многострочные строки гораздо более лаконичными.</p>\n<h3>Шаблонные литералы</h3>\n<p>Шаблонные литералы заключаются в обратные кавычки (<code>`</code>) вместо одинарных или двойных. Они позволяют внедрять выражения напрямую с использованием синтаксиса <code>${выражение}</code>.</p>\n<pre><code>const name = \"Alice\";\nconsole.log(`Hello, ${name}!`); // \"Hello, Alice!\"\n</code></pre>\n<h3>Основные методы работы со строками</h3>\n<p>JavaScript предоставляет множество встроенных методов для работы со строками:</p>\n<ul>\n    <li><code>indexOf(substring)</code>: Возвращает индекс первого вхождения подстроки.</li>\n    <li><code>slice(start, end)</code>: Вырезает часть строки и возвращает её в виде новой строки.</li>\n    <li><code>replace(target, replacement)</code>: Заменяет вхождения подстроки.</li>\n    <li><code>trim()</code>: Удаляет пробельные символы с обоих концов строки.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which characters are used to define a template literal?",
+        "question_ru": "Какие символы используются для определения шаблонного литерала?",
+        "options": [
+          "Single quotes ('')",
+          "Double quotes (\"\")",
+          "Backticks (``)",
+          "Parentheses (())"
+        ],
+        "options_ru": [
+          "Одинарные кавычки ('')",
+          "Двойные кавычки (\"\")",
+          "Обратные кавычки (``)",
+          "Круглые скобки (())"
+        ],
+        "explanation": "Backticks (``) are used to define template literals in JavaScript.",
+        "explanation_ru": "Обратные кавычки (``) используются для определения шаблонных литералов в JavaScript."
+      },
+      {
+        "question": "How do you embed an expression inside a template literal?",
+        "question_ru": "Как внедрить выражение внутрь шаблонного литерала?",
+        "options": [
+          "#(expression)",
+          "${expression}",
+          "{{expression}}",
+          "[expression]"
+        ],
+        "options_ru": [
+          "#(expression)",
+          "${expression}",
+          "{{expression}}",
+          "[expression]"
+        ],
+        "explanation": "The syntax ${expression} is used to inject dynamic variables and expressions into a template literal.",
+        "explanation_ru": "Синтаксис ${expression} используется для внедрения динамических переменных и выражений в шаблонный литерал."
+      },
+      {
+        "question": "What does the String method slice(1, 4) do?",
+        "question_ru": "Что делает метод строк slice(1, 4)?",
+        "options": [
+          "Extracts characters from index 1 up to (but not including) index 4",
+          "Extracts characters from index 1 to 4 inclusive",
+          "Removes characters from index 1 to 4",
+          "Splits the string into 4 parts starting from index 1"
+        ],
+        "options_ru": [
+          "Извлекает символы с индекса 1 до индекса 4, не включая его",
+          "Извлекает символы с индекса 1 до 4 включительно",
+          "Удаляет символы с индекса 1 до 4",
+          "Разделяет строку на 4 части, начиная с индекса 1"
+        ],
+        "explanation": "slice(start, end) extracts text starting at 'start' up to, but not including, the 'end' index.",
+        "explanation_ru": "slice(start, end) извлекает текст начиная с индекса 'start' до (но не включая) индекса 'end'."
+      },
+      {
+        "question": "Which method removes whitespace from both ends of a string?",
+        "question_ru": "Какой метод удаляет пробельные символы с обоих концов строки?",
+        "options": [
+          "strip()",
+          "clean()",
+          "trim()",
+          "truncate()"
+        ],
+        "options_ru": [
+          "strip()",
+          "clean()",
+          "trim()",
+          "truncate()"
+        ],
+        "explanation": "The trim() method removes whitespace characters from the beginning and the end of a string.",
+        "explanation_ru": "Метод trim() удаляет пробельные символы в начале и в конце строки."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "moduleTitle_ru": "Модуль 2: Функции и область видимости",
+    "title": "Function Declarations vs Expressions",
+    "title_ru": "Объявления функций против функциональных выражений",
+    "content": "<h2>Defining Functions</h2>\n<p>In JavaScript, functions can be defined in multiple ways, primarily as Function Declarations or Function Expressions. The key difference lies in hoisting behavior.</p>\n<h3>Function Declarations</h3>\n<p>A function declaration defines a named function using the <code>function</code> keyword. Because of hoisting, you can invoke a function declaration before it is defined in the source code.</p>\n<pre><code>greet(); // \"Hello!\"\nfunction greet() {\n  console.log(\"Hello!\");\n}\n</code></pre>\n<h3>Function Expressions</h3>\n<p>A function expression defines a function inside an expression (often assigned to a variable). Function expressions are not hoisted in the same way; if assigned to a <code>let</code> or <code>const</code> variable, they cannot be called before they are declared.</p>\n<pre><code>// This will throw a ReferenceError:\nsayHi(); \nconst sayHi = function() {\n  console.log(\"Hi!\");\n};\n</code></pre>",
+    "content_ru": "<h2>Определение функций</h2>\n<p>В JavaScript функции можно определять несколькими способами, в первую очередь как Объявления функций (Function Declarations) или Функциональные выражения (Function Expressions). Основное отличие заключается в поведении хоистинга (поднятия).</p>\n<h3>Объявления функций</h3>\n<p>Объявление функции определяет именованную функцию с помощью ключевого слова <code>function</code>. Благодаря хоистингу (поднятию), вы можете вызывать объявленную функцию до её определения в исходном коде.</p>\n<pre><code>greet(); // \"Hello!\"\nfunction greet() {\n  console.log(\"Hello!\");\n}\n</code></pre>\n<h3>Функциональные выражения</h3>\n<p>Функциональное выражение определяет функцию внутри выражения (часто присваивая её переменной). Функциональные выражения не поднимаются таким же образом; если функция присвоена переменной <code>let</code> или <code>const</code>, её нельзя вызвать до её объявления в коде.</p>\n<pre><code>// Это вызовет ошибку ReferenceError:\nsayHi(); \nconst sayHi = function() {\n  console.log(\"Hi!\");\n};\n</code></pre>",
+    "questions": [
+      {
+        "question": "Which function type can be called before its definition in the code?",
+        "question_ru": "Какой тип функций можно вызывать до их объявления в коде?",
+        "options": [
+          "Function Expression",
+          "Function Declaration",
+          "Arrow Function",
+          "Anonymous Function"
+        ],
+        "options_ru": [
+          "Функциональное выражение",
+          "Объявление функции",
+          "Стрелочная функция",
+          "Анонимная функция"
+        ],
+        "explanation": "Function Declarations are fully hoisted, allowing them to be invoked anywhere in their containing scope.",
+        "explanation_ru": "Объявления функций полностью поднимаются (hoisted), что позволяет вызывать их в любом месте содержащей их области видимости."
+      },
+      {
+        "question": "What type of error is thrown when calling a const-assigned function expression before its declaration?",
+        "question_ru": "Какая ошибка возникнет при вызове функционального выражения, присвоенного переменной const, до его объявления?",
+        "options": [
+          "TypeError",
+          "ReferenceError",
+          "SyntaxError",
+          "RangeError"
+        ],
+        "options_ru": [
+          "TypeError",
+          "ReferenceError",
+          "SyntaxError",
+          "RangeError"
+        ],
+        "explanation": "It throws a ReferenceError because the variable is in the Temporal Dead Zone (TDZ) and hasn't been initialized.",
+        "explanation_ru": "Будет вызвана ошибка ReferenceError, поскольку переменная находится во временной мертвой зоне (TDZ) и еще не была инициализирована."
+      },
+      {
+        "question": "What is an anonymous function?",
+        "question_ru": "Что такое анонимная функция?",
+        "options": [
+          "A function with no name",
+          "A function that cannot be called",
+          "A function declared without the function keyword",
+          "A function that has no parameters"
+        ],
+        "options_ru": [
+          "Функция без имени",
+          "Функция, которую невозможно вызвать",
+          "Функция, объявленная без ключевого слова function",
+          "Функция без параметров"
+        ],
+        "explanation": "An anonymous function is a function defined without an explicit identifier/name.",
+        "explanation_ru": "Анонимная функция — это функция, определенная без явного идентификатора (имени)."
+      },
+      {
+        "question": "Which keyword can be used inside a function to return a value to the caller?",
+        "question_ru": "Какое ключевое слово используется внутри функции для возврата значения вызывающему коду?",
+        "options": [
+          "give",
+          "send",
+          "return",
+          "output"
+        ],
+        "options_ru": [
+          "give",
+          "send",
+          "return",
+          "output"
+        ],
+        "explanation": "The return statement ends function execution and specifies a value to be returned to the function caller.",
+        "explanation_ru": "Инструкция return завершает выполнение функции и указывает значение, возвращаемое вызывающему коду."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "moduleTitle_ru": "Модуль 2: Функции и область видимости",
+    "title": "Arrow Functions & Lexical this",
+    "title_ru": "Стрелочные функции и лексический this",
+    "content": "<h2>Modern JavaScript Arrow Functions</h2>\n<p>ES6 introduced arrow functions (<code>() => {}</code>), which provide a shorter syntax and change how the <code>this</code> keyword behaves.</p>\n<h3>Syntax Shortcuts</h3>\n<p>If an arrow function has only one parameter, parenthese are optional. If it contains only a single expression, the curly braces and the <code>return</code> keyword can be omitted:</p>\n<pre><code>const double = x => x * 2;\n</code></pre>\n<h3>Lexical this</h3>\n<p>Standard functions define their own <code>this</code> context based on how they are called (e.g. as a method, globally, or with call/apply). Arrow functions do not have their own <code>this</code> binding. Instead, they inherit <code>this</code> from their surrounding lexical scope. This is extremely useful for callbacks, especially inside classes or event handlers.</p>",
+    "content_ru": "<h2>Современные стрелочные функции в JavaScript</h2>\n<p>В ES6 были введены стрелочные функции (<code>() => {}</code>), которые обеспечивают более короткий синтаксис и изменяют поведение ключевого слова <code>this</code>.</p>\n<h3>Сокращения синтаксиса</h3>\n<p>Если у стрелочной функции только один параметр, круглые скобки необязательны. Если она содержит только одно выражение, фигурные скобки и ключевое слово <code>return</code> можно опустить:</p>\n<pre><code>const double = x => x * 2;\n</code></pre>\n<h3>Лексический this</h3>\n<p>Обычные функции определяют свой собственный контекст <code>this</code> в зависимости от того, как они вызваны (например, как метод, глобально или с помощью call/apply). Стрелочные функции не имеют своей привязки <code>this</code>. Вместо этого они наследуют <code>this</code> из окружающей лексической области видимости. Это чрезвычайно полезно для обратных вызовов, особенно внутри классов или обработчиков событий.</p>",
+    "questions": [
+      {
+        "question": "How do arrow functions determine the value of 'this'?",
+        "question_ru": "Как стрелочные функции определяют значение 'this'?",
+        "options": [
+          "Based on the object that calls them",
+          "They inherit it from their enclosing lexical context.",
+          "It is always undefined.",
+          "It is always the global window object."
+        ],
+        "options_ru": [
+          "На основе объекта, который их вызывает",
+          "Они наследуют его из окружающего лексического контекста.",
+          "Оно всегда равно undefined.",
+          "Оно всегда ссылается на глобальный объект window."
+        ],
+        "explanation": "Arrow functions do not have their own 'this'. They capture the 'this' value of the enclosing execution context.",
+        "explanation_ru": "Стрелочные функции не имеют собственного значения 'this'. Они захватывают значение 'this' из окружающего контекста выполнения."
+      },
+      {
+        "question": "Which of the following is a valid arrow function shorthand for: (x) => { return x + 1; }?",
+        "question_ru": "Какое из следующих выражений является допустимым сокращением стрелочной функции для: (x) => { return x + 1; }?",
+        "options": [
+          "x => x + 1",
+          "x => { x + 1 }",
+          "() => x + 1",
+          "x -> x + 1"
+        ],
+        "options_ru": [
+          "x => x + 1",
+          "x => { x + 1 }",
+          "() => x + 1",
+          "x -> x + 1"
+        ],
+        "explanation": "If there is only one argument, parentheses can be omitted, and with a single expression, the braces and return keyword are implied.",
+        "explanation_ru": "Если аргумент один, круглые скобки можно опустить, а при наличии одного выражения фигурные скобки и ключевое слово return подразумеваются автоматически."
+      },
+      {
+        "question": "Can arrow functions be used as constructors with the 'new' keyword?",
+        "question_ru": "Можно ли использовать стрелочные функции в качестве конструкторов с ключевым словом 'new'?",
+        "options": [
+          "Yes, always.",
+          "Yes, if they have a name.",
+          "No, they throw a TypeError.",
+          "No, they return null instead of an object."
+        ],
+        "options_ru": [
+          "Да, всегда.",
+          "Да, если у них есть имя.",
+          "Нет, они вызывают ошибку TypeError.",
+          "Нет, они возвращают null вместо объекта."
+        ],
+        "explanation": "Arrow functions lack a prototype property and a constructor construct, meaning they cannot be invoked with 'new'.",
+        "explanation_ru": "У стрелочных функций отсутствует свойство prototype и конструктор, поэтому их нельзя вызывать с помощью ключевого слова 'new'."
+      },
+      {
+        "question": "Do arrow functions have their own 'arguments' object?",
+        "question_ru": "Есть ли у стрелочных функций собственный объект 'arguments'?",
+        "options": [
+          "Yes, just like normal functions.",
+          "No, they inherit it from the parent scope.",
+          "Yes, but only in strict mode.",
+          "No, they use parameters instead."
+        ],
+        "options_ru": [
+          "Да, как и у обычных функций.",
+          "Нет, они наследуют его из родительской области видимости.",
+          "Да, но только в строгом режиме.",
+          "Нет, вместо этого они используют параметры."
+        ],
+        "explanation": "Arrow functions do not have their own 'arguments' object. They inherit 'arguments' lexically from their enclosing scope.",
+        "explanation_ru": "Стрелочные функции не имеют своего объекта 'arguments'. Они наследуют его лексически от окружающей области видимости."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "moduleTitle_ru": "Модуль 2: Функции и область видимости",
+    "title": "Understanding Scope & Scope Chain",
+    "title_ru": "Понимание области видимости и цепочки областей видимости",
+    "content": "<h2>Understanding Scope</h2>\n<p>Scope determines the visibility and accessibility of variables and functions in different parts of your code.</p>\n<h3>Types of Scope</h3>\n<ul>\n    <li><strong>Global Scope:</strong> Variables declared outside of any function or block are globally accessible.</li>\n    <li><strong>Function Scope:</strong> Variables declared within a function using <code>var</code>, <code>let</code>, or <code>const</code> are local to that function.</li>\n    <li><strong>Block Scope:</strong> Variables declared with <code>let</code> or <code>const</code> inside curly braces <code>{}</code> are only accessible inside that block.</li>\n</ul>\n<h3>The Scope Chain</h3>\n<p>When resolving a variable, JavaScript starts at the current inner-most scope and searches outwards through nested scopes until it finds the variable or reaches the global scope. If the variable is not found anywhere, a <code>ReferenceError</code> is thrown.</p>",
+    "content_ru": "<h2>Понимание области видимости</h2>\n<p>Область видимости определяет видимость и доступность переменных и функций в различных частях вашего кода.</p>\n<h3>Типы областей видимости</h3>\n<ul>\n    <li><strong>Глобальная область видимости:</strong> Переменные, объявленные вне любой функции или блока, доступны глобально.</li>\n    <li><strong>Функциональная область видимости:</strong> Переменные, объявленные внутри функции с помощью <code>var</code>, <code>let</code> или <code>const</code>, являются локальными для этой функции.</li>\n    <li><strong>Блочная область видимости:</strong> Переменные, объявленные с помощью <code>let</code> или <code>const</code> внутри фигурных скобок <code>{}</code>, доступны только внутри этого блока.</li>\n</ul>\n<h3>Цепочка областей видимости (Scope Chain)</h3>\n<p>При разрешении переменной JavaScript начинает с самой внутренней текущей области видимости и ищет ее во внешних вложенных областях видимости, пока не найдет переменную или не достигнет глобальной области видимости. Если переменная не найдена нигде, генерируется ошибка <code>ReferenceError</code>.</p>",
+    "questions": [
+      {
+        "question": "What is block scope in JavaScript?",
+        "question_ru": "Что такое блочная область видимости в JavaScript?",
+        "options": [
+          "Variables only accessible inside functions",
+          "Variables only accessible inside curly braces ({})",
+          "Variables accessible anywhere in the script",
+          "Variables stored in the browser storage"
+        ],
+        "options_ru": [
+          "Переменные доступны только внутри функций",
+          "Переменные доступны только внутри фигурных скобок ({})",
+          "Переменные доступны в любом месте скрипта",
+          "Переменные хранятся в памяти браузера"
+        ],
+        "explanation": "Block scope restricts variable accessibility to the specific block (e.g. inside an if, for, or raw curly braces) where it was defined using let or const.",
+        "explanation_ru": "Блочная область видимости ограничивает доступ к переменной конкретным блоком (например, внутри if, for или просто фигурных скобок), в котором она была определена с помощью let или const."
+      },
+      {
+        "question": "What happens if a variable is not found in the local scope?",
+        "question_ru": "Что происходит, если переменная не найдена в локальной области видимости?",
+        "options": [
+          "The engine looks in the parent/outer scopes.",
+          "It immediately throws an error.",
+          "It creates a variable with a value of null.",
+          "It restarts the function execution."
+        ],
+        "options_ru": [
+          "Движок ищет ее в родительских/внешних областях видимости.",
+          "Сразу же генерируется ошибка.",
+          "Создается переменная со значением null.",
+          "Перезапускается выполнение функции."
+        ],
+        "explanation": "JavaScript traverses the scope chain outwards, looking at parent scopes until it finds the variable or reaches the global scope.",
+        "explanation_ru": "JavaScript проходит по цепочке областей видимости наружу, проверяя родительские области видимости, пока не найдет переменную или не достигнет глобальной области видимости."
+      },
+      {
+        "question": "Which declaration keyword does NOT respect block scope?",
+        "question_ru": "Какое ключевое слово для объявления переменных НЕ учитывает блочную область видимости?",
+        "options": [
+          "let",
+          "const",
+          "var",
+          "class"
+        ],
+        "options_ru": [
+          "let",
+          "const",
+          "var",
+          "class"
+        ],
+        "explanation": "var is function-scoped and does not recognize block bounds.",
+        "explanation_ru": "var имеет функциональную область видимости и не распознает границы блоков."
+      },
+      {
+        "question": "What is lexical scope?",
+        "question_ru": "Что такое лексическая область видимости?",
+        "options": [
+          "Scope determined at runtime during execution",
+          "Scope determined at compile time by the placement of variables in source code",
+          "Scope that changes dynamically based on function callers",
+          "Scope limited to class definitions only"
+        ],
+        "options_ru": [
+          "Область видимости, определяемая во время выполнения кода",
+          "Область видимости, определяемая на этапе компиляции по расположению переменных в исходном коде",
+          "Область видимости, которая динамически меняется в зависимости от вызывающих функций",
+          "Область видимости, ограниченная только определениями классов"
+        ],
+        "explanation": "Lexical scope means that nested functions have access to variables declared in their outer scope based on where they are written in the code.",
+        "explanation_ru": "Лексическая область видимости означает, что вложенные функции имеют доступ к переменным, объявленным во внешней области видимости, на основе того, где эти функции написаны в коде."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 2: Functions & Scope",
+    "moduleTitle_ru": "Модуль 2: Функции и область видимости",
+    "title": "Closures & Lexical Environments",
+    "title_ru": "Замыкания и лексическое окружение",
+    "content": "<h2>Understanding Closures</h2>\n<p>A closure is a fundamental concept in JavaScript. It is the combination of a function bundled together with references to its surrounding state (the lexical environment).</p>\n<h3>How Closures Work</h3>\n<p>In JavaScript, functions retain access to their lexical scope even when they are executed outside that scope. This happens because the inner function keeps a reference to its outer lexical environment.</p>\n<pre><code>function makeCounter() {\n  let count = 0;\n  return function() {\n    return ++count;\n  };\n}\nconst counter = makeCounter();\nconsole.log(counter()); // 1\nconsole.log(counter()); // 2\n</code></pre>\n<h3>Practical Applications</h3>\n<p>Closures are commonly used for:\n<ul>\n    <li>Data encapsulation/private variables.</li>\n    <li>State preservation in callbacks and event handlers.</li>\n    <li>Function currying and partial application.</li>\n</ul></p>",
+    "content_ru": "<h2>Освоение замыканий</h2>\n<p>Замыкание — это фундаментальная концепция в JavaScript. Она представляет собой комбинацию функции, связанной со ссылками на ее окружение (лексическое окружение).</p>\n<h3>Как работают замыкания</h3>\n<p>В JavaScript функции сохраняют доступ к своей лексической области видимости даже тогда, когда они выполняются за пределами этой области видимости. Это происходит потому, что внутренняя функция сохраняет ссылку на свое внешнее лексическое окружение.</p>\n<pre><code>function makeCounter() {\n  let count = 0;\n  return function() {\n    return ++count;\n  };\n}\nconst counter = makeCounter();\nconsole.log(counter()); // 1\nconsole.log(counter()); // 2\n</code></pre>\n<h3>Практическое применение</h3>\n<p>Замыкания обычно используются для:\n<ul>\n    <li>Инкапсуляции данных / создания приватных переменных.</li>\n    <li>Сохранения состояния в обратных вызовах (callbacks) и обработчиках событий.</li>\n    <li>Каррирования функций и частичного применения.</li>\n</ul></p>",
+    "questions": [
+      {
+        "question": "What is a closure in JavaScript?",
+        "question_ru": "Что такое замыкание в JavaScript?",
+        "options": [
+          "A function that returns another function",
+          "The combination of a function and its lexical environment",
+          "A method to close database connections",
+          "A strict mode restriction"
+        ],
+        "options_ru": [
+          "Функция, которая возвращает другую функцию",
+          "Комбинация функции и ее лексического окружения",
+          "Метод для закрытия соединений с базой данных",
+          "Ограничение строгого режима (strict mode)"
+        ],
+        "explanation": "A closure allows an inner function to remember and access variables from its outer scope even after the outer function has completed execution.",
+        "explanation_ru": "Замыкание позволяет внутренней функции запоминать переменные из внешней области видимости и обращаться к ним даже после того, как внешняя функция завершила свое выполнение."
+      },
+      {
+        "question": "In the counter example, why does 'count' persist after 'makeCounter' finishes?",
+        "question_ru": "Почему в примере с counter переменная 'count' сохраняется после завершения работы 'makeCounter'?",
+        "options": [
+          "Because 'count' is a global variable",
+          "Because the returned function maintains a closure over the lexical environment of 'makeCounter'",
+          "Because JavaScript does not delete unused variables",
+          "Because it is stored in the session cookie"
+        ],
+        "options_ru": [
+          "Потому что 'count' является глобальной переменной",
+          "Потому что возвращаемая функция сохраняет замыкание над лексическим окружением 'makeCounter'",
+          "Потому что JavaScript не удаляет неиспользуемые переменные",
+          "Потому что она сохраняется в сессионной cookie"
+        ],
+        "explanation": "The returned function holds a reference to the environment where 'count' was created, preventing garbage collection of 'count'.",
+        "explanation_ru": "Возвращаемая функция сохраняет ссылку на окружение, в котором была создана переменная 'count', что предотвращает ее удаление сборщиком мусора."
+      },
+      {
+        "question": "What is a primary benefit of using closures?",
+        "question_ru": "В чем основное преимущество использования замыканий?",
+        "options": [
+          "Faster loop executions",
+          "Reducing memory footprint of scripts",
+          "Data encapsulation and private variables",
+          "Auto-formatting code styles"
+        ],
+        "options_ru": [
+          "Более быстрое выполнение циклов",
+          "Снижение объема потребляемой скриптами памяти",
+          "Инкапсуляция данных и приватные переменные",
+          "Автоматическое форматирование стиля кода"
+        ],
+        "explanation": "Closures allow developers to simulate private variables, exposing only authorized methods to modify internal state.",
+        "explanation_ru": "Замыкания позволяют разработчикам симулировать приватные переменные, предоставляя доступ к изменению внутреннего состояния только через авторизованные методы."
+      },
+      {
+        "question": "Can a closure access variables from an outer function that has already returned?",
+        "question_ru": "Может ли замыкание получить доступ к переменным внешней функции, которая уже завершила выполнение?",
+        "options": [
+          "Yes, this is the core characteristic of closures.",
+          "No, it throws a ReferenceError.",
+          "Only if they were declared with var.",
+          "Only in asynchronous functions."
+        ],
+        "options_ru": [
+          "Да, это ключевая особенность замыканий.",
+          "Нет, возникнет ошибка ReferenceError.",
+          "Только если они были объявлены с помощью var.",
+          "Только в асинхронных функциях."
+        ],
+        "explanation": "Yes, closures capture and preserve variable references from their containing scope after the outer function executes.",
+        "explanation_ru": "Да, замыкания захватывают и сохраняют ссылки на переменные из содержащей их области видимости после того, как внешняя функция выполнилась."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 3: Arrays & Objects",
+    "moduleTitle_ru": "Модуль 3: Массивы и объекты",
+    "title": "Array Methods (map, filter, reduce)",
+    "title_ru": "Методы массивов (map, filter, reduce)",
+    "content": "<h2>Functional Array Operations</h2>\n<p>JavaScript provides powerful array methods for mapping, filtering, and reducing arrays in a clean, declarative style.</p>\n<h3>map</h3>\n<p>The <code>map()</code> method creates a new array populated with the results of calling a provided function on every element in the calling array. It is non-mutating.</p>\n<pre><code>const doubles = [1, 2, 3].map(x => x * 2); // [2, 4, 6]\n</code></pre>\n<h3>filter</h3>\n<p>The <code>filter()</code> method creates a shallow copy of a portion of a given array, filtered down to just the elements that pass the test implemented by the provided function.</p>\n<pre><code>const evens = [1, 2, 3, 4].filter(x => x % 2 === 0); // [2, 4]\n</code></pre>\n<h3>reduce</h3>\n<p>The <code>reduce()</code> method executes a user-supplied \"reducer\" callback function on each element of the array, passing in the return value from the calculation on the preceding element. The final result of running the reducer across all elements is a single value.</p>",
+    "content_ru": "<h2>Функциональные операции с массивами</h2>\n<p>JavaScript предоставляет мощные методы массивов для отображения, фильтрации и свертки массивов в чистом декларативном стиле.</p>\n<h3>map</h3>\n<p>Метод <code>map()</code> создает новый массив, заполненный результатами вызова переданной функции для каждого элемента вызывающего массива. Он не изменяет исходный массив.</p>\n<pre><code>const doubles = [1, 2, 3].map(x => x * 2); // [2, 4, 6]\n</code></pre>\n<h3>filter</h3>\n<p>Метод <code>filter()</code> создает поверхностную копию части исходного массива, отфильтрованную только по тем элементам, которые проходят проверку, реализованную переданной функцией.</p>\n<pre><code>const evens = [1, 2, 3, 4].filter(x => x % 2 === 0); // [2, 4]\n</code></pre>\n<h3>reduce</h3>\n<p>Метод <code>reduce()</code> выполняет переданную функцию обратного вызова («редьюсер») для каждого элемента массива, передавая в нее возвращаемое значение вычисления на предыдущем шаге. Конечным результатом работы редьюсера по всем элементам является одно результирующее значение.</p>",
+    "questions": [
+      {
+        "question": "Which array method returns a new array of the same length containing modified values?",
+        "question_ru": "Какой метод массива возвращает новый массив той же длины, содержащий измененные значения?",
+        "options": [
+          "filter",
+          "forEach",
+          "map",
+          "reduce"
+        ],
+        "options_ru": [
+          "filter",
+          "forEach",
+          "map",
+          "reduce"
+        ],
+        "explanation": "map() transforms each element in an array and returns a new array of identical length.",
+        "explanation_ru": "map() преобразует каждый элемент массива и возвращает новый массив точно такой же длины."
+      },
+      {
+        "question": "What does the filter() method do?",
+        "question_ru": "Что делает метод filter()?",
+        "options": [
+          "Modifies every element in place",
+          "Returns a new array containing elements that pass a test condition",
+          "Combines all elements into a single value",
+          "Finds the index of the first matching element"
+        ],
+        "options_ru": [
+          "Изменяет каждый элемент на месте",
+          "Возвращает новый массив, содержащий элементы, прошедшие проверку",
+          "Объединяет все элементы в одно значение",
+          "Находит индекс первого подходящего элемента"
+        ],
+        "explanation": "filter() returns a subset of elements that return true for the callback predicate.",
+        "explanation_ru": "filter() возвращает подмножество элементов, для которых функция обратного вызова возвращает true."
+      },
+      {
+        "question": "What is the purpose of the second argument of reduce()?",
+        "question_ru": "Для чего нужен второй аргумент метода reduce()?",
+        "options": [
+          "The callback function",
+          "The index to start at",
+          "The initial value of the accumulator",
+          "The length constraint"
+        ],
+        "options_ru": [
+          "Функция обратного вызова",
+          "Индекс, с которого следует начать",
+          "Начальное значение аккумулятора",
+          "Ограничение по длине"
+        ],
+        "explanation": "The second parameter of reduce specifies the initial value of the accumulator on the first call.",
+        "explanation_ru": "Второй параметр метода reduce задает начальное значение аккумулятора при первом вызове."
+      },
+      {
+        "question": "Does map() mutate the original array?",
+        "question_ru": "Изменяет ли метод map() исходный массив?",
+        "options": [
+          "No, it returns a new array.",
+          "Yes, it modifies the elements in place.",
+          "Only if declared with let.",
+          "Yes, if the array contains objects."
+        ],
+        "options_ru": [
+          "Нет, он возвращает новый массив.",
+          "Да, он изменяет элементы на месте.",
+          "Только если объявлен с помощью let.",
+          "Да, если массив содержит объекты."
+        ],
+        "explanation": "map() is pure and does not mutate the array it is called on; it returns a fresh array.",
+        "explanation_ru": "map() является чистой функцией и не изменяет исходный массив, для которого он был вызван; он возвращает новый массив."
+      }
+    ]
+  },
+  {
+    "courseId": 1,
+    "moduleTitle": "Module 3: Arrays & Objects",
+    "moduleTitle_ru": "Модуль 3: Массивы и объекты",
+    "title": "Working with Objects",
+    "title_ru": "Работа с объектами",
+    "content": "<h2>Understanding JavaScript Objects</h2>\n<p>Objects are key-value collections that form the backbone of JavaScript. They can be created using the literal syntax <code>{}</code>.</p>\n<h3>Accessing Properties</h3>\n<p>Properties can be accessed using either dot notation (<code>obj.property</code>) or bracket notation (<code>obj['property']</code>).</p>\n<ul>\n    <li><strong>Dot Notation:</strong> Cleaner and easier to read. However, keys must be valid JavaScript identifiers.</li>\n    <li><strong>Bracket Notation:</strong> Necessary when property keys contain spaces, special characters, or are determined dynamically via variables.</li>\n</ul>\n<pre><code>const user = { name: \"Bob\", \"user-role\": \"admin\" };\nconsole.log(user.name); // Bob\nconsole.log(user[\"user-role\"]); // admin\n</code></pre>\n<h3>Object Methods</h3>\n<p>The global <code>Object</code> constructor provides useful utilities:</p>\n<ul>\n    <li><code>Object.keys(obj)</code>: Returns an array of keys.</li>\n    <li><code>Object.values(obj)</code>: Returns an array of values.</li>\n    <li><code>Object.entries(obj)</code>: Returns an array of key-value pairs.</li>\n</ul>",
+    "content_ru": "<h2>Понимание объектов в JavaScript</h2>\n<p>Объекты — это коллекции пар «ключ-значение», которые составляют основу JavaScript. Их можно создавать с помощью литерального синтаксиса <code>{}</code>.</p>\n<h3>Доступ к свойствам</h3>\n<p>Доступ к свойствам можно получить с помощью точечной нотации (<code>obj.property</code>) или квадратных скобок (<code>obj['property']</code>).</p>\n<ul>\n    <li><strong>Точечная нотация:</strong> Более чистый и простой для чтения способ. Однако ключи должны быть допустимыми идентификаторами JavaScript.</li>\n    <li><strong>Квадратные скобки:</strong> Необходимы, когда ключи свойств содержат пробелы, специальные символы или определяются динамически с помощью переменных.</li>\n</ul>\n<pre><code>const user = { name: \"Bob\", \"user-role\": \"admin\" };\nconsole.log(user.name); // Bob\nconsole.log(user[\"user-role\"]); // admin\n</code></pre>\n<h3>Методы объектов</h3>\n<p>Глобальный конструктор <code>Object</code> предоставляет полезные служебные методы:</p>\n<ul>\n    <li><code>Object.keys(obj)</code>: Возвращает массив ключей.</li>\n    <li><code>Object.values(obj)</code>: Возвращает массив значений.</li>\n    <li><code>Object.entries(obj)</code>: Возвращает массив пар [ключ, значение].</li>\n</ul>",
+    "questions": [
+      {
+        "question": "Which notation MUST be used if the property name is stored in a variable?",
+        "question_ru": "Какую нотацию ОБЯЗАТЕЛЬНО нужно использовать, если имя свойства хранится в переменной?",
+        "options": [
+          "Dot notation",
+          "Bracket notation",
+          "Arrow notation",
+          "String notation"
+        ],
+        "options_ru": [
+          "Точечная нотация",
+          "Квадратные скобки",
+          "Стрелочная нотация",
+          "Строковая нотация"
+        ],
+        "explanation": "Bracket notation resolves the expression inside the brackets to determine the property key dynamically.",
+        "explanation_ru": "Квадратные скобки вычисляют выражение внутри них, позволяя динамически определять ключ свойства."
+      },
+      {
+        "question": "What is returned by Object.keys(obj)?",
+        "question_ru": "Что возвращает Object.keys(obj)?",
+        "options": [
+          "An array of keys",
+          "An array of values",
+          "An array of arrays of keys and values",
+          "A JSON string"
+        ],
+        "options_ru": [
+          "Массив ключей",
+          "Массив значений",
+          "Массив массивов ключей и значений",
+          "Строку JSON"
+        ],
+        "explanation": "Object.keys() returns an array containing the enumerable string-keyed property names of the object.",
+        "explanation_ru": "Object.keys() возвращает массив, содержащий имена собственных перечисляемых строковых свойств объекта."
+      },
+      {
+        "question": "What is the output of Object.values({ a: 1, b: 2 })?",
+        "question_ru": "Что возвращает Object.values({ a: 1, b: 2 })?",
+        "options": [
+          "['a', 'b']",
+          "[1, 2]",
+          "[['a', 1], ['b', 2]]",
+          "{ a: 1, b: 2 }"
+        ],
+        "options_ru": [
+          "['a', 'b']",
+          "[1, 2]",
+          "[['a', 1], ['b', 2]]",
+          "{ a: 1, b: 2 }"
+        ],
+        "explanation": "Object.values() returns the values of the object's properties, which are [1, 2].",
+        "explanation_ru": "Object.values() возвращает значения свойств объекта, то есть [1, 2]."
+      },
+      {
+        "question": "How do you check if a property exists directly on an object?",
+        "question_ru": "Как проверить существование свойства непосредственно в объекте?",
+        "options": [
+          "obj.hasProperty('key')",
+          "'key' in obj",
+          "obj.exists('key')",
+          "obj.find('key')"
+        ],
+        "options_ru": [
+          "obj.hasProperty('key')",
+          "'key' in obj",
+          "obj.exists('key')",
+          "obj.find('key')"
+        ],
+        "explanation": "The 'in' operator checks if the specified property is in the object or its prototype chain.",
+        "explanation_ru": "Оператор 'in' проверяет наличие указанного свойства в объекте или в его цепочке прототипов."
+      }
+    ]
+  }
+]

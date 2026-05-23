@@ -1,0 +1,666 @@
+[
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "moduleTitle_ru": "Модуль 1: Дизайн-мышление",
+    "title": "Introduction to Design Thinking",
+    "title_ru": "Введение в дизайн-мышление",
+    "content": "<h2>Understanding Design Thinking</h2>\n<p>Design Thinking is a human-centered approach to innovation that integrates the needs of people, the possibilities of technology, and the requirements for business success.</p>\n<h3>Five Stages of Design Thinking</h3>\n<p>The process is iterative and non-linear, consisting of five core stages:</p>\n<ol>\n    <li><strong>Empathize:</strong> Research your users' needs to gain a deep understanding of their behaviors and challenges.</li>\n    <li><strong>Define:</strong> State your users' needs and problems as a clear problem statement.</li>\n    <li><strong>Ideate:</strong> Challenge assumptions and create ideas for innovative solutions.</li>\n    <li><strong>Prototype:</strong> Start creating representations of your solutions.</li>\n    <li><strong>Test:</strong> Try your solutions out with real users to get feedback.</li>\n</ol>",
+    "content_ru": "<h2>Понимание дизайн-мышления</h2>\n<p>Дизайн-мышление — это ориентированный на человека подход к инновациям, который объединяет потребности людей, возможности технологий и требования к успеху бизнеса.</p>\n<h3>Пять этапов дизайн-мышления</h3>\n<p>Этот процесс является итеративным и нелинейным, и состоит из пяти основных этапов:</p>\n<ol>\n    <li><strong>Эмпатия (Empathize):</strong> Исследуйте потребности ваших пользователей, чтобы получить глубокое понимание их поведения и проблем.</li>\n    <li><strong>Определение (Define):</strong> Сформулируйте потребности и проблемы ваших пользователей в виде четкой постановки задачи.</li>\n    <li><strong>Генерация идей (Ideate):</strong> Ставьте под сомнение предположения и создавайте идеи для инновационных решений.</li>\n    <li><strong>Прототипирование (Prototype):</strong> Начните создавать представления ваших решений.</li>\n    <li><strong>Тестирование (Test):</strong> Протестируйте свои решения на реальных пользователях, чтобы получить обратную связь.</li>\n</ol>",
+    "questions": [
+      {
+        "question": "Which stage of design thinking focuses on understanding the users' frustrations and goals?",
+        "question_ru": "Какой этап дизайн-мышления сфокусирован на понимании болей и целей пользователей?",
+        "options": [
+          "Define",
+          "Empathize",
+          "Ideate",
+          "Prototype"
+        ],
+        "options_ru": [
+          "Определение (Define)",
+          "Эмпатия (Empathize)",
+          "Генерация идей (Ideate)",
+          "Прототипирование (Prototype)"
+        ],
+        "explanation": "Empathize is all about user research, interviews, and observations to build empathy for who you are designing for.",
+        "explanation_ru": "Эмпатия полностью посвящена исследованию пользователей, интервью и наблюдениям для формирования понимания тех, для кого вы проектируете."
+      },
+      {
+        "question": "Is Design Thinking a linear process?",
+        "question_ru": "Является ли дизайн-мышление линейным процессом?",
+        "options": [
+          "Yes, you must finish each step before moving to the next.",
+          "No, it is iterative and you frequently loop back to earlier steps based on new insights.",
+          "Only in small companies.",
+          "No, it is done entirely in a single workshop."
+        ],
+        "options_ru": [
+          "Да, вы должны завершить каждый шаг перед переходом к следующему.",
+          "Нет, он итеративен, и вы часто возвращаетесь к более ранним шагам на основе новых инсайтов.",
+          "Только в небольших компаниях.",
+          "Нет, оно полностью проводится в рамках одного воркшопа."
+        ],
+        "explanation": "Design thinking is fluid. Test results often lead you back to redefining the problem or generating new ideas.",
+        "explanation_ru": "Дизайн-мышление гибко. Результаты тестирования часто возвращают вас к переопределению проблемы или генерации новых идей."
+      },
+      {
+        "question": "What is the primary goal of the 'Define' stage?",
+        "question_ru": "Какова основная цель этапа определения (Define)?",
+        "options": [
+          "To sketch user interfaces",
+          "To create a clear problem statement based on user needs",
+          "To write frontend code",
+          "To interview target customers"
+        ],
+        "options_ru": [
+          "Набросать пользовательские интерфейсы",
+          "Создать четкую формулировку проблемы на основе потребностей пользователей",
+          "Написать фронтенд-код",
+          "Провести интервью с целевыми клиентами"
+        ],
+        "explanation": "The Define stage aggregates research insights into a concise user-centric problem statement.",
+        "explanation_ru": "Этап определения объединяет результаты исследований в лаконичную, ориентированную на пользователя формулировку проблемы."
+      },
+      {
+        "question": "Who is at the center of the Design Thinking methodology?",
+        "question_ru": "Кто находится в центре методологии дизайн-мышления?",
+        "options": [
+          "The developers",
+          "The corporate executives",
+          "The users",
+          "The designers"
+        ],
+        "options_ru": [
+          "Разработчики",
+          "Руководители корпораций",
+          "Пользователи",
+          "Дизайнеры"
+        ],
+        "explanation": "It is a human-centered design approach, placing the end-users' goals and experiences at the heart of the design loop.",
+        "explanation_ru": "Это ориентированный на человека подход к проектированию, ставящий цели и опыт конечных пользователей во главу угла цикла проектирования."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "moduleTitle_ru": "Модуль 1: Дизайн-мышление",
+    "title": "Empathizing with Users",
+    "title_ru": "Эмпатия к пользователям",
+    "content": "<h2>Building User Empathy</h2>\n<p>Empathy is the foundational element of user-centered design. To create solutions that work, you must set aside your own assumptions and see the world through the users' eyes.</p>\n<h3>Empathy Maps</h3>\n<p>An empathy map is a collaborative tool used to articulate what a user says, thinks, does, and feels. It helps teams align on user perspectives and spot hidden gaps in research.</p>\n<h3>User Personas</h3>\n<p>Personas are semi-fictional representations of your ideal users based on real data and research. They include demographics, motivations, frustrations, and goals, keeping the team focused on real human needs throughout development.</p>",
+    "content_ru": "<h2>Формирование эмпатии к пользователям</h2>\n<p>Эмпатия — это основополагающий элемент человеко-ориентированного проектирования. Чтобы создавать рабочие решения, вы должны отбросить собственные предположения и взглянуть на мир глазами пользователей.</p>\n<h3>Карты эмпатии</h3>\n<p>Карта эмпатии — это инструмент для совместной работы, используемый для формулирования того, что пользователь говорит, думает, делает и чувствует. Она помогает командам согласовать взгляды на пользователя и обнаружить скрытые пробелы в исследованиях.</p>\n<h3>Персоны пользователей</h3>\n<p>Персоны (User Personas) — это полувымышленные репрезентации ваших идеальных пользователей, основанные на реальных данных и исследованиях. Они включают демографические данные, мотивацию, разочарования и цели, удерживая внимание команды на реальных потребностях людей на протяжении всей разработки.</p>",
+    "questions": [
+      {
+        "question": "What are the four quadrants of a standard Empathy Map?",
+        "question_ru": "Каковы четыре квадранта стандартной карты эмпатии?",
+        "options": [
+          "Says, Thinks, Does, Feels",
+          "Likes, Dislikes, Buys, Sells",
+          "Looks, Acts, Speaks, Writes",
+          "Wants, Needs, Fears, Hopes"
+        ],
+        "options_ru": [
+          "Говорит, Думает, Делает, Чувствует",
+          "Нравится, Не нравится, Покупает, Продает",
+          "Выглядит, Действует, Говорит, Пишет",
+          "Хочет, Нуждается, Боится, Надеется"
+        ],
+        "explanation": "Empathy maps capture what users Say, Think, Do, and Feel to organize qualitative research.",
+        "explanation_ru": "Карты эмпатии фиксируют то, что пользователи Говорят, Думают, Делают и Чувствуют, помогая упорядочить качественные исследования."
+      },
+      {
+        "question": "What is a user persona in UX Design?",
+        "question_ru": "Что такое персона пользователя (User Persona) в UX-дизайне?",
+        "options": [
+          "A direct profile of one real client",
+          "A semi-fictional archetype representing a key user segment based on research",
+          "A list of target companies",
+          "A system user account role"
+        ],
+        "options_ru": [
+          "Прямой профиль одного реального клиента",
+          "Полувымышленный архетип, представляющий ключевой сегмент пользователей на основе исследований",
+          "Список целевых компаний",
+          "Роль учетной записи пользователя системы"
+        ],
+        "explanation": "Personas represent aggregate characteristics of user groups synthesized from field research.",
+        "explanation_ru": "Персоны представляют собой совокупность характеристик групп пользователей, обобщенных на основе полевых исследований."
+      },
+      {
+        "question": "Why should designers avoid design assumptions?",
+        "question_ru": "Почему дизайнерам следует избегать проектных предположений?",
+        "options": [
+          "Because they make projects take longer.",
+          "Because designers are not the actual end-users.",
+          "Because assumptions are illegal in design systems.",
+          "Assumptions are fine; they speed up development."
+        ],
+        "options_ru": [
+          "Потому что из-за них проекты длятся дольше.",
+          "Потому что дизайнеры не являются реальными конечными пользователями.",
+          "Потому что предположения недопустимы в дизайн-системах.",
+          "Предположения — это нормально, они ускоряют разработку."
+        ],
+        "explanation": "Designing based on assumptions rather than real user behavior often results in products that are frustrating or useless to the target market.",
+        "explanation_ru": "Проектирование на основе предположений, а не реального поведения пользователей, часто приводит к созданию продуктов, которые вызывают раздражение или бесполезны для целевого рынка."
+      },
+      {
+        "question": "Which research method is best for building empathy directly?",
+        "question_ru": "Какой метод исследования лучше всего подходит для формирования эмпатии напрямую?",
+        "options": [
+          "Analyzing website log metrics",
+          "Direct user interviews and observations",
+          "Distributing generic survey links",
+          "Reading competitor product descriptions"
+        ],
+        "options_ru": [
+          "Анализ логов и метрик веб-сайта",
+          "Прямые интервью с пользователями и наблюдения",
+          "Рассылка общих ссылок на опросы",
+          "Чтение описаний продуктов конкурентов"
+        ],
+        "explanation": "One-on-one sessions and contextual inquiries yield deeper emotional insights than cold statistics.",
+        "explanation_ru": "Индивидуальные сессии и контекстные исследования дают более глубокие эмоциональные инсайты, чем сухая статистика."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "moduleTitle_ru": "Модуль 1: Дизайн-мышление",
+    "title": "Defining Problem Statements",
+    "title_ru": "Формулирование проблемы",
+    "content": "<h2>Crafting actionable problem statements</h2>\n<p>The defining phase is where you synthesize user insights to form a meaningful, human-centered statement of the problem to solve.</p>\n<h3>POV (Point of View) Statements</h3>\n<p>A good problem statement should be framed using the POV formula:\n<code>[User] needs [Need] because [Insight]</code>.</p>\n<p>Example: \"A busy working parent (User) needs to access healthy dinner recipes quickly (Need) because they want to spend more quality time with their kids instead of cooking all evening (Insight).\"</p>\n<h3>'How Might We' (HMW) Questions</h3>\n<p>Once you define the problem, reframe it into open-ended questions beginning with \"How Might We\". These act as launching pads for ideation brainstorms.</p>",
+    "content_ru": "<h2>Создание практических формулировок проблем</h2>\n<p>Этап определения — это момент, когда вы обобщаете пользовательские инсайты для формирования значимой, ориентированной на человека формулировки проблемы, которую предстоит решить.</p>\n<h3>Формулировки POV (Point of View — Точка зрения)</h3>\n<p>Хорошая формулировка проблемы должна быть оформлена с использованием формулы POV:\n<code>[Пользователь] нуждается в [Потребность], потому что [Инсайт]</code>.</p>\n<p>Пример: «Работающему родителю с высокой занятостью (Пользователь) необходимо быстро находить рецепты здоровых ужинов (Потребность), потому что он хочет проводить больше качественного времени со своими детьми вместо того, чтобы готовить весь вечер (Инсайт)».</p>\n<h3>Вопросы «Как мы можем» (HMW — How Might We)</h3>\n<p>После определения проблемы переформулируйте ее в открытые вопросы, начинающиеся со слов «Как мы можем...». Они послужат отправной точкой для брейнштормов на этапе генерации идей.</p>",
+    "questions": [
+      {
+        "question": "What is the primary formula for a Point of View (POV) statement?",
+        "question_ru": "Какова основная формула для формулировки Точки зрения (POV)?",
+        "options": [
+          "User needs [Need] because [Insight]",
+          "System allows [Action] with [Result]",
+          "Company sells [Product] to [Segment]",
+          "Designer creates [Mockup] using [Tool]"
+        ],
+        "options_ru": [
+          "Пользователь нуждается в [Потребность], потому что [Инсайт]",
+          "Система позволяет [Действие] с [Результат]",
+          "Компания продает [Продукт] для [Сегмент]",
+          "Дизайнер создает [Макет] с помощью [Инструмент]"
+        ],
+        "explanation": "POV statements connect a user group, their specific need, and a deep emotional insight.",
+        "explanation_ru": "Формулировки POV связывают группу пользователей, их конкретную потребность и глубокий эмоциональный инсайт."
+      },
+      {
+        "question": "What does 'HMW' stand for in Design Thinking?",
+        "question_ru": "Что означает аббревиатура 'HMW' в дизайн-мышлении?",
+        "options": [
+          "How Many Ways",
+          "How Might We",
+          "How Much Work",
+          "Help Me Write"
+        ],
+        "options_ru": [
+          "How Many Ways (Как много способов)",
+          "How Might We (Как мы можем)",
+          "How Much Work (Как много работы)",
+          "Help Me Write (Помогите мне написать)"
+        ],
+        "explanation": "How Might We is a creative query technique used to brainstorm solutions to defined problems.",
+        "explanation_ru": "«Как мы можем» (How Might We) — это креативная техника формулирования вопросов, используемая для генерации идей по решению определенных проблем."
+      },
+      {
+        "question": "A good problem statement should be focused on:",
+        "question_ru": "Хорошая формулировка проблемы должна быть сосредоточена на:",
+        "options": [
+          "The business profit targets",
+          "The technical stack details",
+          "The human users and their needs",
+          "The specific UI layout shapes"
+        ],
+        "options_ru": [
+          "Целевых показателях прибыли бизнеса",
+          "Деталях технического стека",
+          "Пользователях-людях и их потребностях",
+          "Конкретных формах макета интерфейса"
+        ],
+        "explanation": "Problem statements must remain user-centric, framing the issue through human experience rather than business metrics.",
+        "explanation_ru": "Формулировки проблем должны оставаться ориентированными на пользователя, представляя проблему через человеческий опыт, а не через бизнес-метрики."
+      },
+      {
+        "question": "Why should problem statements avoid mentioning specific solutions?",
+        "question_ru": "Почему в формулировках проблем следует избегать упоминания конкретных решений?",
+        "options": [
+          "To prevent narrowing the scope of brainstorming too early",
+          "To avoid developer confusion",
+          "Because solutions are defined in the code",
+          "To make the statement look shorter"
+        ],
+        "options_ru": [
+          "Чтобы предотвратить преждевременное сужение рамок мозгового штурма",
+          "Чтобы избежать путаницы среди разработчиков",
+          "Потому что решения определяются в коде",
+          "Чтобы формулировка выглядела короче"
+        ],
+        "explanation": "Focusing on solutions prematurely restricts ideation. Keep the statement focused on the core challenge.",
+        "explanation_ru": "Преждевременное сосредоточение на решениях ограничивает генерацию идей. Держите формулировку сфокусированной на основной проблеме."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 1: Design Thinking",
+    "moduleTitle_ru": "Модуль 1: Дизайн-мышление",
+    "title": "Ideation & Crazy Eights",
+    "title_ru": "Генерация идей и Crazy Eights",
+    "content": "<h2>Generating Ideas</h2>\n<p>Ideation is the stage where you generate as many ideas as possible. The rule of thumb here is: <strong>quantity over quality</strong>. Refinement happens later.</p>\n<h3>Crazy Eights</h3>\n<p>Crazy Eights is a fast-paced sketching exercise designed to challenge assumptions and push past the first, most obvious ideas.</p>\n<p>Each designer folds a piece of paper into eight panels. A timer is set for 8 minutes, and everyone must sketch one distinct layout/solution idea per panel (1 minute per sketch). This constraints forces quick thinking and unlocks creative patterns.</p>",
+    "content_ru": "<h2>Генерация идей</h2>\n<p>Генерация идей (Ideation) — это этап, на котором вы создаете как можно больше идей. Золотое правило здесь: <strong>количество важнее качества</strong>. Доработка происходит позже.</p>\n<h3>Метод Crazy Eights («Сумасшедшие восьмерки»)</h3>\n<p>Crazy Eights — это быстрое упражнение по рисованию скетчей, разработанное для борьбы с предвзятыми мнениями и выхода за рамки первых, самых очевидных идей.</p>\n<p>Каждый дизайнер складывает лист бумаги так, чтобы получилось восемь секций. Таймер устанавливается на 8 минут, и каждый должен нарисовать один отдельный макет/решение в каждой секции (1 минута на скетч). Это ограничение заставляет думать быстро и активизирует творческий процесс.</p>",
+    "questions": [
+      {
+        "question": "What is the core rule of the initial ideation phase?",
+        "question_ru": "Каково основное правило начальной фазы генерации идей?",
+        "options": [
+          "Focus strictly on feasible ideas",
+          "Write detailed code logic",
+          "Prioritize quantity of ideas over quality",
+          "Keep layouts pixel-perfect"
+        ],
+        "options_ru": [
+          "Сосредоточиться исключительно на реализуемых идеях",
+          "Писать детальную логику кода",
+          "Отдавать приоритет количеству идей, а не качеству",
+          "Соблюдать попиксельную точность (pixel-perfect) в макетах"
+        ],
+        "explanation": "Ideation is about casting a wide net. Sifting and critique are deferred to later reviews.",
+        "explanation_ru": "Генерация идей призвана охватить как можно более широкий спектр вариантов. Отбор и критика откладываются на последующие обзоры."
+      },
+      {
+        "question": "What is the time constraint for the Crazy Eights exercise?",
+        "question_ru": "Каково временное ограничение для упражнения Crazy Eights?",
+        "options": [
+          "Keep layouts pixel-perfect",
+          "8 minutes (1 minute per sketch)",
+          "8 days",
+          "8 seconds"
+        ],
+        "options_ru": [
+          "8 часов",
+          "8 минут (1 минута на скетч)",
+          "8 дней",
+          "8 секунд"
+        ],
+        "explanation": "Crazy Eights is a rapid-fire technique requiring 8 sketches in 8 minutes.",
+        "explanation_ru": "Crazy Eights — это скоростная техника, требующая создания 8 скетчей за 8 минут."
+      },
+      {
+        "question": "How is a Crazy Eights sheet physically prepared?",
+        "question_ru": "Как физически подготавливается лист для Crazy Eights?",
+        "options": [
+          "Cut into 8 individual cards",
+          "Folded into 8 panels",
+          "Colored with 8 pencils",
+          "Stapled to 8 boards"
+        ],
+        "options_ru": [
+          "Разрезается на 8 отдельных карточек",
+          "Складывается на 8 секций",
+          "Раскрашивается 8 карандашами",
+          "Прикрепляется степлером к 8 доскам"
+        ],
+        "explanation": "Folding a single sheet of paper into eight sections organizes the workspace for the fast sketches.",
+        "explanation_ru": "Складывание одного листа бумаги на восемь секций организует рабочее пространство для быстрого рисования набросков."
+      },
+      {
+        "question": "What is a major benefit of the Crazy Eights exercise?",
+        "question_ru": "В чем основное преимущество упражнения Crazy Eights?",
+        "options": [
+          "It produces final high-fidelity assets.",
+          "It forces designers to move past their first, obvious ideas.",
+          "It generates clean CSS stylesheets.",
+          "It serves as a developer contract."
+        ],
+        "options_ru": [
+          "Оно позволяет создавать готовые высокоточные макеты.",
+          "Оно заставляет дизайнеров выйти за рамки их первых, очевидных идей.",
+          "Оно генерирует чистые стили CSS.",
+          "Оно служит соглашением с разработчиками."
+        ],
+        "explanation": "The fast pace blocks self-censorship, forcing designers to think of novel variations of their ideas.",
+        "explanation_ru": "Быстрый темп блокирует внутреннюю самоцензуру, заставляя дизайнеров придумывать новые вариации своих идей."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "moduleTitle_ru": "Модуль 2: Исследование пользователей",
+    "title": "Qualitative vs Quantitative Methods",
+    "title_ru": "Качественные методы против количественных",
+    "content": "<h2>Understanding UX Research</h2>\n<p>User research helps designers make data-driven decisions instead of relying on opinions. Research methods are split into Qualitative and Quantitative.</p>\n<h3>Qualitative Research (The 'Why')</h3>\n<p>Deals with observing user behaviors, thoughts, and frustrations. It relies on direct feedback and observations. Examples: User interviews, focus groups, and usability studies. It explains <strong>why</strong> users behave the way they do.</p>\n<h3>Quantitative Research (The 'What')</h3>\n<p>Deals with numbers, metrics, and structured datasets. Examples: Analytics data, heatmaps, A/B tests, and surveys with rating scales. It answers <strong>what</strong> users are doing, at what volume, and where they drop off.</p>",
+    "content_ru": "<h2>Понимание UX-исследований</h2>\n<p>Исследование пользователей (User Research) помогает дизайнерам принимать решения на основе данных, а не полагаться на личные мнения. Методы исследований делятся на качественные и количественные.</p>\n<h3>Качественные исследования (Вопрос «Почему» / «Как» )</h3>\n<p>Имеют дело с наблюдением за поведением пользователей, их мыслями и разочарованиями. Они опираются на прямую обратную связь и наблюдения. Примеры: интервью с пользователями, фокус-группы и юзабилити-тестирования. Они объясняют, <strong>почему</strong> пользователи ведут себя именно так.</p>\n<h3>Количественные исследования (Вопрос «Что»)</h3>\n<p>Имеют дело с числами, метриками и структурированными наборами данных. Примеры: аналитические данные, тепловые карты (heatmaps), A/B-тесты и опросы со шкалами оценки. Они дают ответ на то, <strong>что</strong> делают пользователи, в каком объеме и на каком этапе они уходят.</p>",
+    "questions": [
+      {
+        "question": "Which research type answers the 'why' behind user behavior?",
+        "question_ru": "Какой тип исследований отвечает на вопрос «почему» стоит за поведением пользователей?",
+        "options": [
+          "Quantitative",
+          "Qualitative",
+          "A/B Testing",
+          "Analytics"
+        ],
+        "options_ru": [
+          "Количественные (Quantitative)",
+          "Качественные (Qualitative)",
+          "A/B-тестирование (A/B Testing)",
+          "Аналитика (Analytics)"
+        ],
+        "explanation": "Qualitative research studies subjective experiences, motivations, and pain points.",
+        "explanation_ru": "Качественные исследования изучают субъективный опыт, мотивацию и болевые точки пользователей."
+      },
+      {
+        "question": "Which of the following is a quantitative research method?",
+        "question_ru": "Что из перечисленного является количественным методом исследования?",
+        "options": [
+          "One-on-one user interview",
+          "Analyzing click heatmaps and page metrics",
+          "Affinity mapping session",
+          "Cognitive walkthrough"
+        ],
+        "options_ru": [
+          "Индивидуальное интервью с пользователем",
+          "Анализ тепловых карт кликов и метрик страниц",
+          "Сессия построения карты сродства (affinity mapping)",
+          "Когнитивный анализ сценариев (cognitive walkthrough)"
+        ],
+        "explanation": "Click heatmaps and page metrics provide numerical statistics, which is quantitative.",
+        "explanation_ru": "Тепловые карты кликов и метрики страниц предоставляют числовую статистику, что относится к количественным методам."
+      },
+      {
+        "question": "Why should a UX designer use BOTH research types?",
+        "question_ru": "Почему UX-дизайнеру следует использовать ОБА типа исследований?",
+        "options": [
+          "To look more professional",
+          "Quantitative shows what is happening; qualitative explains why it is happening.",
+          "It is required by WCAG guidelines.",
+          "One is done by designers, the other by programmers."
+        ],
+        "options_ru": [
+          "Чтобы выглядеть более профессионально",
+          "Количественные показывают, что происходит; качественные объясняют, почему это происходит.",
+          "Это требуется руководствами WCAG.",
+          "Одни проводятся дизайнерами, другие — программистами."
+        ],
+        "explanation": "Combining stats with human stories gives a complete view of the product's UX health.",
+        "explanation_ru": "Сочетание статистики с историями людей дает полное представление об успешности юзабилити продукта."
+      },
+      {
+        "question": "What does A/B testing compare?",
+        "question_ru": "Что сравнивает A/B-тестирование?",
+        "options": [
+          "Two designs to see which performs better based on metrics",
+          "A designer's work vs a programmer's code",
+          "The cost of building two different features",
+          "Two target user personas"
+        ],
+        "options_ru": [
+          "Два варианта дизайна, чтобы увидеть, какой из них работает лучше на основе метрик",
+          "Работу дизайнера и код программиста",
+          "Стоимость создания двух разных функций",
+          "Две целевые персоны пользователей"
+        ],
+        "explanation": "A/B testing serves version A to half the users and version B to the other half, measuring conversions.",
+        "explanation_ru": "A/B-тестирование показывает версию A одной половине пользователей, а версию B — другой половине, измеряя конверсии."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "moduleTitle_ru": "Модуль 2: Исследование пользователей",
+    "title": "Designing Effective Surveys & Interviews",
+    "title_ru": "Проектирование эффективных опросов и проведение интервью",
+    "content": "<h2>Designing Surveys & Conducting Interviews</h2>\n<p>Gathering high-quality user feedback requires careful preparation to prevent introducing bias.</p>\n<h3>Effective User Interviews</h3>\n<ul>\n    <li><strong>Ask open-ended questions:</strong> Avoid questions that can be answered with a simple 'yes' or 'no'. Use \"Tell me about...\" or \"How do you...\"</li>\n    <li><strong>Avoid leading questions:</strong> Instead of \"Why do you love this feature?\", ask \"What is your experience using this feature?\"</li>\n    <li><strong>Embrace silence:</strong> Give the interviewee space to speak and elaborate.</li>\n</ul>\n<h3>Survey Design</h3>\n<p>Keep surveys short, target specific user groups, and mix multiple-choice rating scales (quantitative) with a few text input fields (qualitative).</p>",
+    "content_ru": "<h2>Проектирование опросов и проведение интервью</h2>\n<p>Сбор высококачественной обратной связи от пользователей требует тщательной подготовки во избежание внесения искажений и предвзятости.</p>\n<h3>Эффективные интервью с пользователями</h3>\n<ul>\n    <li><strong>Задавайте открытые вопросы:</strong> Избегайте вопросов, на которые можно ответить простым «да» или «нет». Используйте формулировки вроде «Расскажите мне о...» или «Как вы обычно...»</li>\n    <li><strong>Избегайте наводящих вопросов:</strong> Вместо «Почему вам нравится эта функция?» спросите «Каков ваш опыт использования этой функции?»</li>\n    <li><strong>Используйте паузы:</strong> Дайте собеседнику возможность высказаться и подробнее изложить свои мысли.</li>\n</ul>\n<h3>Проектирование опросов</h3>\n<p>Делайте опросы короткими, ориентируйте их на конкретные группы пользователей и сочетайте оценочные шкалы с вариантами ответов (количественные данные) с небольшим количеством текстовых полей ввода (качественные данные).</p>",
+    "questions": [
+      {
+        "question": "Which of the following is an open-ended question?",
+        "question_ru": "Что из следующего является открытым вопросом?",
+        "options": [
+          "Do you like our app?",
+          "Is the menu easy to find?",
+          "Tell me about a time you struggled to complete a purchase online.",
+          "Would you recommend this to a friend?"
+        ],
+        "options_ru": [
+          "Вам нравится наше приложение?",
+          "Легко ли найти меню?",
+          "Расскажите о случае, когда вы не смогли завершить покупку в интернете.",
+          "Порекомендовали бы вы этот продукт другу?"
+        ],
+        "explanation": "Asking a user to describe a specific memory prompts detailed storytelling rather than a binary yes/no reply.",
+        "explanation_ru": "Предложение пользователю описать конкретное воспоминание стимулирует развернутый рассказ, а не бинарный ответ «да» / «нет»."
+      },
+      {
+        "question": "What is a leading question in research?",
+        "question_ru": "Что такое наводящий вопрос в исследованиях?",
+        "options": [
+          "A question that guides the interviewee toward a specific answer",
+          "The first question in a survey",
+          "A question asked by the lead designer",
+          "An open-ended prompt"
+        ],
+        "options_ru": [
+          "Вопрос, который подталкивает респондента к определенному ответу",
+          "Первый вопрос в опросе",
+          "Вопрос, заданный ведущим дизайнером",
+          "Вопрос с открытым ответом"
+        ],
+        "explanation": "Leading questions contaminate research by suggesting a preferred or expected answer.",
+        "explanation_ru": "Наводящие вопросы искажают результаты исследований, заранее предлагая предпочтительный или ожидаемый ответ."
+      },
+      {
+        "question": "Why is it important to test survey questions before sending them out?",
+        "question_ru": "Почему важно протестировать вопросы опроса перед их отправкой?",
+        "options": [
+          "To ensure the layout looks attractive",
+          "To check for confusing language or biased questions",
+          "To start gathering response data",
+          "Surveys don't need testing."
+        ],
+        "options_ru": [
+          "Чтобы убедиться, что макет выглядит привлекательно",
+          "Чтобы выявить запутанные формулировки или предвзятые вопросы",
+          "Чтобы начать сбор данных о ответах",
+          "Опросы не нуждаются в тестировании."
+        ],
+        "explanation": "Pre-testing prevents publishing confusing or double-barreled questions that could spoil your data.",
+        "explanation_ru": "Предварительное тестирование предотвращает публикацию запутанных или двойных вопросов, которые могут испортить ваши данные."
+      },
+      {
+        "question": "What is a best practice when an interviewee falls silent?",
+        "question_ru": "Что является лучшей практикой, когда респондент замолкает?",
+        "options": [
+          "Immediately ask the next question",
+          "Answer the question for them",
+          "Wait patiently and allow them to gather their thoughts",
+          "End the interview session"
+        ],
+        "options_ru": [
+          "Немедленно задать следующий вопрос",
+          "Ответить на вопрос за него",
+          "Терпеливо подождать и дать ему возможность собраться с мыслями",
+          "Завершить сессию интервью"
+        ],
+        "explanation": "Silences often precede the most insightful reflections; interrupting them can cost valuable feedback.",
+        "explanation_ru": "Молчание часто предшествует наиболее глубоким размышлениям; прерывание паузы может лишить вас ценной обратной связи."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "moduleTitle_ru": "Модуль 2: Исследование пользователей",
+    "title": "Conducting Usability Testing",
+    "title_ru": "Проведение юзабилити-тестирования",
+    "content": "<h2>Testing Layout Usability</h2>\n<p>Usability testing is the process of evaluating a product by testing it with representative users.</p>\n<h3>Key Principles</h3>\n<ul>\n    <li><strong>Test tasks, not features:</strong> Give users a realistic goal (e.g. \"Find a laptop under $800 and add it to your cart\") rather than telling them what buttons to click.</li>\n    <li><strong>Think-aloud protocol:</strong> Ask users to speak their thoughts, actions, and feelings out loud as they complete the tasks.</li>\n    <li><strong>Observe friction:</strong> Watch where users hesitate, click the wrong link, or express frustration. What they do is often more telling than what they say.</li>\n</ul>",
+    "content_ru": "<h2>Тестирование юзабилити макетов</h2>\n<p>Юзабилити-тестирование (удобство использования) — это процесс оценки продукта путем его тестирования на репрезентативных пользователях.</p>\n<h3>Ключевые принципы</h3>\n<ul>\n    <li><strong>Тестируйте задачи, а не функции:</strong> Дайте пользователям реалистичную цель (например, «Найдите ноутбук стоимостью менее $800 и добавьте его в корзину»), вместо того чтобы указывать им, какие кнопки нажимать.</li>\n    <li><strong>Протокол размышления вслух (Think-aloud):</strong> Просите пользователей проговаривать свои мысли, действия и чувства вслух по мере выполнения задач.</li>\n    <li><strong>Наблюдайте за трением (friction):</strong> Следите за тем, где пользователи колеблются, кликают не по тем ссылкам или выражают недовольство. То, что они делают, часто говорит о большем, чем то, что они говорят.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is the 'think-aloud' protocol in usability testing?",
+        "question_ru": "Что такое протокол размышления вслух (think-aloud) в юзабилити-тестировании?",
+        "options": [
+          "The designer explaining how the app works out loud",
+          "The user vocalizing their thought process as they perform tasks",
+          "The team reading test scripts together",
+          "A method for checking browser accessibility"
+        ],
+        "options_ru": [
+          "Объяснение дизайнером работы приложения вслух",
+          "Озвучивание пользователем хода своих мыслей во время выполнения задач",
+          "Совместное чтение сценариев тестирования командой",
+          "Метод проверки доступности интерфейса в браузере"
+        ],
+        "explanation": "Vocalizing thoughts helps the tester understand the user's mental model and frustrations.",
+        "explanation_ru": "Озвучивание мыслей помогает исследователю понять ментальную модель пользователя и его затруднения."
+      },
+      {
+        "question": "How should tasks be presented to usability test participants?",
+        "question_ru": "Как должны представляться задачи участникам юзабилити-тестирования?",
+        "options": [
+          "Step-by-step instructions of what buttons to click",
+          "Goal-oriented scenarios (e.g. 'Purchase a flight to Boston')",
+          "By showing them code examples",
+          "Letting them browse without any goal"
+        ],
+        "options_ru": [
+          "Пошаговые инструкции о том, какие кнопки нажимать",
+          "Сценарии, ориентированные на цель (например, «Купите билет на самолет до Бостона»)",
+          "Путем демонстрации примеров кода",
+          "Предоставлением возможности просматривать сайт без определенной цели"
+        ],
+        "explanation": "Scenario-based tasks mimic real-world usage, revealing whether the navigation is intuitive.",
+        "explanation_ru": "Задачи на основе сценариев имитируют реальное использование продукта, показывая, является ли навигация интуитивно понятной."
+      },
+      {
+        "question": "What is the role of the moderator in a usability test?",
+        "question_ru": "Какова роль модератора в юзабилити-тестировании?",
+        "options": [
+          "To defend the design decisions",
+          "To guide, observe, and avoid helping the user overcome friction",
+          "To write frontend code",
+          "To grade the user's performance"
+        ],
+        "options_ru": [
+          "Защищать проектные решения",
+          "Направлять, наблюдать и избегать помощи пользователю в преодолении затруднений",
+          "Писать фронтенд-код",
+          "Оценивать продуктивность пользователя"
+        ],
+        "explanation": "Helping the user bypass obstacles defeats the test; the moderator must observe raw difficulties.",
+        "explanation_ru": "Помощь пользователю в обходе препятствий делает тест бессмысленным; модератор должен наблюдать за реальными трудностями, с которыми сталкивается пользователь."
+      },
+      {
+        "question": "According to research, how many users are usually enough to find 85% of usability issues?",
+        "question_ru": "Согласно исследованиям, какого количества пользователей обычно достаточно для выявления 85% проблем юзабилити?",
+        "options": [
+          "50-100",
+          "5",
+          "500",
+          "1"
+        ],
+        "options_ru": [
+          "50-100",
+          "5",
+          "500",
+          "1"
+        ],
+        "explanation": "Jakob Nielsen's research shows that testing with just 5 users exposes the vast majority of usability flaws.",
+        "explanation_ru": "Исследования Якоба Нильсена показывают, что тестирование всего с 5 пользователями позволяет выявить подавляющее большинство недостатков юзабилити."
+      }
+    ]
+  },
+  {
+    "courseId": 2,
+    "moduleTitle": "Module 2: User Research",
+    "moduleTitle_ru": "Модуль 2: Исследование пользователей",
+    "title": "Affinity Mapping & Synthesis",
+    "title_ru": "Построение карт сродства (affinity mapping) и синтез данных",
+    "content": "<h2>Synthesizing Research Findings</h2>\n<p>After research, you are left with transcripts, survey results, and notes. The next step is synthesizing this data to uncover actionable insights.</p>\n<h3>Affinity Mapping</h3>\n<p>Affinity mapping is a collaborative process where the team writes down research observations on sticky notes and groups them based on natural relationships.\nThis categorizes feedback and helps identify major pain points and design opportunities.</p>\n<h3>From Findings to Insights</h3>\n<p>Grouping cards reveals trends. The team can translate these categories into core insights and feature recommendations.</p>",
+    "content_ru": "<h2>Синтез результатов исследований</h2>\n<p>После проведения исследований у вас остаются расшифровки интервью, результаты опросов и заметки. Следующим шагом является синтез этих данных для выявления практических инсайтов.</p>\n<h3>Карты сродства (Affinity Mapping)</h3>\n<p>Построение карты сродства — это совместный процесс, в ходе которого команда записывает результаты исследований на стикерах и группирует их на основе естественных взаимосвязей. Это позволяет категоризировать отзывы и помогает определить основные болевые точки и возможности для дизайна.</p>\n<h3>От результатов к инсайтам</h3>\n<p>Группировка карточек выявляет тенденции. Команда может транслировать эти категории в ключевые инсайты и рекомендации по функциям.</p>",
+    "questions": [
+      {
+        "question": "What is an Affinity Map used for?",
+        "question_ru": "Для чего используется Карта сродства (Affinity Map)?",
+        "options": [
+          "Designing color palettes",
+          "Grouping and categorizing qualitative research notes to identify patterns",
+          "Calculating project budgets",
+          "Creating database relational links"
+        ],
+        "options_ru": [
+          "Проектирования цветовых палитр",
+          "Группировки и категоризации заметок качественных исследований для выявления закономерностей",
+          "Расчета бюджетов проектов",
+          "Создания реляционных связей в базе данных"
+        ],
+        "explanation": "Affinity mapping organizes raw research observations into clustered groups of shared topics.",
+        "explanation_ru": "Метод карт сродства организует разрозненные результаты исследований в кластерные группы по общим темам."
+      },
+      {
+        "question": "What physical or digital medium is most associated with affinity mapping?",
+        "question_ru": "Какое физическое или цифровое средство больше всего ассоциируется с affinity mapping?",
+        "options": [
+          "Spreadsheet cells",
+          "Sticky notes",
+          "Markdown documents",
+          "Video clips"
+        ],
+        "options_ru": [
+          "Ячейки электронных таблиц",
+          "Стикеры (sticky notes)",
+          "Документы Markdown",
+          "Видеоклипы"
+        ],
+        "explanation": "Sticky notes (digital or physical) are easily rearranged, making them perfect for clustering.",
+        "explanation_ru": "Стикеры (цифровые или физические) легко перемещать, что делает их идеальными для кластеризации данных."
+      },
+      {
+        "question": "Why is synthesis important in the design loop?",
+        "question_ru": "Почему синтез важен в цикле проектирования?",
+        "options": [
+          "It generates raw data.",
+          "It translates raw observations into patterns and actionable design directions.",
+          "It formats code stylesheets.",
+          "It serves as user-facing documentation."
+        ],
+        "options_ru": [
+          "Он генерирует исходные данные.",
+          "Он превращает разрозненные наблюдения в закономерности и практические направления дизайна.",
+          "Он форматирует таблицы стилей кода.",
+          "Он служит документацией для пользователей."
+        ],
+        "explanation": "Without synthesis, you have raw data but no cohesive story about what needs changing.",
+        "explanation_ru": "Без синтеза у вас есть исходные данные, но нет связной истории о том, что именно требует изменений."
+      },
+      {
+        "question": "Who should participate in synthesis sessions?",
+        "question_ru": "Кто должен участвовать в сессиях синтеза?",
+        "options": [
+          "Only the user research lead",
+          "The cross-functional product team (designers, developers, PMs)",
+          "Only the database architect",
+          "The end-users themselves"
+        ],
+        "options_ru": [
+          "Только руководитель направления исследований пользователей",
+          "Кросс-функциональная продуктовая команда (дизайнеры, разработчики, менеджеры по продукту)",
+          "Только архитектор базы данных",
+          "Сами конечные пользователи"
+        ],
+        "explanation": "Involving developers and PMs early helps build a shared understanding of user issues.",
+        "explanation_ru": "Раннее вовлечение разработчиков и продукт-менеджеров помогает сформировать общее понимание проблем пользователей."
+      }
+    ]
+  }
+]

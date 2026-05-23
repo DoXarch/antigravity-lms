@@ -1,0 +1,666 @@
+[
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "moduleTitle_ru": "Модуль 3: Агрегатные функции",
+    "title": "Aggregate Functions (COUNT, SUM, AVG)",
+    "title_ru": "Агрегатные функции (COUNT, SUM, AVG)",
+    "content": "<h2>Summarizing Data</h2>\n<p>Aggregate functions perform a calculation on a set of values and return a single value representing the summary.</p>\n<h3>Essential Aggregates</h3>\n<ul>\n    <li><code>COUNT(column)</code>: Returns the number of rows matching the query.</li>\n    <li><code>SUM(column)</code>: Returns the total sum of a numeric column.</li>\n    <li><code>AVG(column)</code>: Returns the average value of a numeric column.</li>\n    <li><code>MIN(column)</code> / <code>MAX(column)</code>: Returns the lowest or highest value.</li>\n</ul>\n<pre><code>-- Calculate average XP of all users\nSELECT AVG(xp) FROM users;\n</code></pre>",
+    "content_ru": "<h2>Агрегирование данных</h2>\n<p>Агрегатные функции выполняют вычисления на наборе значений и возвращают одно результирующее значение.</p>\n<h3>Основные агрегатные функции</h3>\n<ul>\n    <li><code>COUNT(column)</code>: Возвращает количество строк, соответствующих запросу.</li>\n    <li><code>SUM(column)</code>: Возвращает общую сумму числового столбца.</li>\n    <li><code>AVG(column)</code>: Возвращает среднее значение числового столбца.</li>\n    <li><code>MIN(column)</code> / <code>MAX(column)</code>: Возвращает наименьшее или наибольшее значение.</li>\n</ul>\n<pre><code>-- Вычисление среднего уровня XP всех пользователей\nSELECT AVG(xp) FROM users;\n</code></pre>",
+    "questions": [
+      {
+        "question": "Which aggregate function calculates the total sum of a numeric column?",
+        "question_ru": "Какая агрегатная функция вычисляет общую сумму значений числового столбца?",
+        "options": [
+          "COUNT()",
+          "SUM()",
+          "ADD()",
+          "TOTAL()"
+        ],
+        "options_ru": [
+          "COUNT()",
+          "SUM()",
+          "ADD()",
+          "TOTAL()"
+        ],
+        "explanation": "SUM() adds up all non-NULL values within the queried records.",
+        "explanation_ru": "Функция SUM() складывает все значения, отличные от NULL, в запрошенных записях."
+      },
+      {
+        "question": "What does COUNT(*) count?",
+        "question_ru": "Что подсчитывает функция COUNT(*)?",
+        "options": [
+          "Only columns containing numbers",
+          "All rows matching the query criteria, including those with NULL values",
+          "Only unique values",
+          "The number of active users"
+        ],
+        "options_ru": [
+          "Только столбцы, содержащие числа",
+          "Все строки, соответствующие критериям запроса, включая строки со значениями NULL",
+          "Только уникальные значения",
+          "Количество активных пользователей"
+        ],
+        "explanation": "COUNT(*) counts total matched rows, disregarding whether individual columns contain NULL.",
+        "explanation_ru": "COUNT(*) подсчитывает общее число совпавших строк, не обращая внимания на то, содержат ли отдельные столбцы значение NULL."
+      },
+      {
+        "question": "How do you find the highest XP score in the users table?",
+        "question_ru": "Как найти наивысший балл XP в таблице пользователей users?",
+        "options": [
+          "SELECT MAX(xp) FROM users;",
+          "SELECT TOP(xp) FROM users;",
+          "SELECT HIGH(xp) FROM users;",
+          "SELECT SUM(xp) FROM users;"
+        ],
+        "options_ru": [
+          "SELECT MAX(xp) FROM users;",
+          "SELECT TOP(xp) FROM users;",
+          "SELECT HIGH(xp) FROM users;",
+          "SELECT SUM(xp) FROM users;"
+        ],
+        "explanation": "MAX() scans the column and extracts the highest value.",
+        "explanation_ru": "Функция MAX() сканирует столбец и извлекает наибольшее значение."
+      },
+      {
+        "question": "Do aggregate functions like AVG() include NULL values in their calculation?",
+        "question_ru": "Включают ли агрегатные функции, такие как AVG(), значения NULL в свои вычисления?",
+        "options": [
+          "Yes, they treat NULL as 0.",
+          "No, they ignore NULL values entirely, reducing the count divisor.",
+          "Yes, they return NULL if any row is NULL.",
+          "It depends on the table indexes."
+        ],
+        "options_ru": [
+          "Да, они обрабатывают NULL как 0.",
+          "Нет, они полностью игнорируют значения NULL, уменьшая делитель количества записей.",
+          "Да, они возвращают NULL, если хотя бы одна строка содержит NULL.",
+          "Это зависит от индексов таблицы."
+        ],
+        "explanation": "SQL aggregates discard NULL records, so AVG() divides the sum of non-NULLs by the count of non-NULLs.",
+        "explanation_ru": "Агрегаты SQL отбрасывают записи со значением NULL, поэтому AVG() делит сумму значений, отличных от NULL, на количество записей, отличных от NULL."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "moduleTitle_ru": "Модуль 3: Агрегатные функции",
+    "title": "Grouping Results with GROUP BY",
+    "title_ru": "Группировка результатов с помощью GROUP BY",
+    "content": "<h2>Grouping Data Rows</h2>\n<p>The <code>GROUP BY</code> statement groups rows that have the same values into summary rows, like \"find the number of courses in each category\".</p>\n<p>It is almost always used alongside aggregate functions (<code>COUNT</code>, <code>SUM</code>, <code>AVG</code>, etc.) to summarize subgroups.</p>\n<pre><code>-- Count courses in each category\nSELECT category, COUNT(*) \nFROM courses \nGROUP BY category;\n</code></pre>\n<p>Every column selected that is not wrapped in an aggregate function **must** be listed in the <code>GROUP BY</code> clause.</p>",
+    "content_ru": "<h2>Группировка строк данных</h2>\n<p>Инструкция <code>GROUP BY</code> группирует строки с одинаковыми значениями в итоговые строки, например «найти количество курсов в каждой категории».</p>\n<p>Она почти всегда используется вместе с агрегатными функциями (<code>COUNT</code>, <code>SUM</code>, <code>AVG</code> и т. д.) для суммирования подгрупп.</p>\n<pre><code>-- Подсчет количества курсов в каждой категории\nSELECT category, COUNT(*) \nFROM courses \nGROUP BY category;\n</code></pre>\n<p>Каждый выбранный столбец, который не обернут в агрегатную функцию, **должен** быть указан в предложении <code>GROUP BY</code>.</p>",
+    "questions": [
+      {
+        "question": "What is the primary purpose of the GROUP BY clause?",
+        "question_ru": "Какова основная цель предложения GROUP BY?",
+        "options": [
+          "Sorting rows alphabetically",
+          "Grouping rows sharing the same column value to perform aggregates on them",
+          "Filtering rows based on strings",
+          "Joining multiple tables"
+        ],
+        "options_ru": [
+          "Сортировка строк по алфавиту",
+          "Группировка строк с одинаковым значением столбца для выполнения на них агрегации",
+          "Фильтрация строк по текстовым значениям",
+          "Объединение нескольких таблиц"
+        ],
+        "explanation": "GROUP BY partitions rows into sub-collections, allowing aggregates to calculate values per group.",
+        "explanation_ru": "GROUP BY разделяет строки на подколлекции, позволяя агрегатным функциям вычислять значения для каждой группы."
+      },
+      {
+        "question": "If a column is selected but NOT aggregated, where must it appear?",
+        "question_ru": "Если столбец выбран, но НЕ агрегирован, где он должен быть указан?",
+        "options": [
+          "In the WHERE clause",
+          "In the GROUP BY clause",
+          "In the ORDER BY clause",
+          "It cannot be selected."
+        ],
+        "options_ru": [
+          "В предложении WHERE",
+          "В предложении GROUP BY",
+          "В предложении ORDER BY",
+          "Он не может быть выбран."
+        ],
+        "explanation": "Standard SQL requires any unaggregated select column to be declared in the GROUP BY clause.",
+        "explanation_ru": "Стандартный SQL требует, чтобы любой неагрегированный столбец выборки был объявлен в предложении GROUP BY."
+      },
+      {
+        "question": "What is the output of grouping by a column that contains NULL values?",
+        "question_ru": "Каков результат группировки по столбцу, содержащему значения NULL?",
+        "options": [
+          "The query fails.",
+          "NULL values are ignored completely.",
+          "All rows with NULL are grouped together into a single group.",
+          "NULL is treated as 0."
+        ],
+        "options_ru": [
+          "Запрос завершается ошибкой.",
+          "Значения NULL полностью игнорируются.",
+          "Все строки со значением NULL группируются в одну общую строку.",
+          "NULL обрабатывается как 0."
+        ],
+        "explanation": "NULL is treated as a valid grouping key, placing all NULL rows in one summary row.",
+        "explanation_ru": "NULL обрабатывается как допустимый ключ группировки, помещая все строки со значением NULL в одну итоговую строку."
+      },
+      {
+        "question": "Which query correctly counts users per level?",
+        "question_ru": "Какой запрос правильно подсчитывает количество пользователей для каждого уровня?",
+        "options": [
+          "SELECT level, COUNT(*) FROM users GROUP BY level;",
+          "SELECT level, SUM(*) FROM users;",
+          "SELECT COUNT(level) FROM users;",
+          "SELECT level FROM users GROUP BY xp;"
+        ],
+        "options_ru": [
+          "SELECT level, COUNT(*) FROM users GROUP BY level;",
+          "SELECT level, SUM(*) FROM users;",
+          "SELECT COUNT(level) FROM users;",
+          "SELECT level FROM users GROUP BY xp;"
+        ],
+        "explanation": "Querying level and COUNT(*) grouped by level yields the correct breakdown of users per level.",
+        "explanation_ru": "Выборка столбца level и COUNT(*) с группировкой по level дает правильное распределение количества пользователей по уровням."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "moduleTitle_ru": "Модуль 3: Агрегатные функции",
+    "title": "Filtering Groups with HAVING",
+    "title_ru": "Фильтрация групп с помощью HAVING",
+    "content": "<h2>Filtering Grouped Records</h2>\n<p>A common mistake is trying to filter grouped results using the <code>WHERE</code> clause. However, <code>WHERE</code> cannot be used with aggregate functions because it filters before grouping occurs.</p>\n<h3>The HAVING clause</h3>\n<p>To filter groups based on aggregate conditions (e.g. \"only show categories with more than 3 courses\"), use the <code>HAVING</code> clause. It executes after groups are formed.</p>\n<pre><code>SELECT category, COUNT(*) \nFROM courses \nGROUP BY category\nHAVING COUNT(*) &gt; 3;\n</code></pre>",
+    "content_ru": "<h2>Фильтрация сгруппированных записей</h2>\n<p>Распространенной ошибкой является попытка фильтрации сгруппированных результатов с помощью предложения <code>WHERE</code>. Однако <code>WHERE</code> нельзя использовать с агрегатными функциями, поскольку фильтрация происходит до группировки строк.</p>\n<h3>Предложение HAVING</h3>\n<p>Для фильтрации групп на основе агрегатных условий (например, «показать только категории, содержащие более 3 курсов») используйте предложение <code>HAVING</code>. Оно выполняется после формирования групп.</p>\n<pre><code>SELECT category, COUNT(*) \nFROM courses \nGROUP BY category\nHAVING COUNT(*) &gt; 3;\n</code></pre>",
+    "questions": [
+      {
+        "question": "What is the key difference between WHERE and HAVING?",
+        "question_ru": "В чем ключевое различие между WHERE и HAVING?",
+        "options": [
+          "WHERE is faster than HAVING.",
+          "WHERE filters rows before grouping; HAVING filters groups after GROUP BY is processed.",
+          "HAVING only works on strings.",
+          "WHERE only works in SELECT queries."
+        ],
+        "options_ru": [
+          "WHERE выполняется быстрее, чем HAVING.",
+          "WHERE фильтрует строки до группировки; HAVING фильтрует группы после выполнения GROUP BY.",
+          "HAVING работает только со строками.",
+          "WHERE работает только в запросах SELECT."
+        ],
+        "explanation": "WHERE filters raw inputs; HAVING filters aggregated groups.",
+        "explanation_ru": "WHERE фильтрует исходные входные строки; HAVING фильтрует агрегированные группы."
+      },
+      {
+        "question": "Can you use aggregate functions like COUNT() in a WHERE clause?",
+        "question_ru": "Можно ли использовать агрегатные функции, такие как COUNT(), в предложении WHERE?",
+        "options": [
+          "Yes, always.",
+          "No, it throws a syntax error because WHERE runs before aggregates are calculated.",
+          "Only in subqueries.",
+          "Only if using GROUP BY."
+        ],
+        "options_ru": [
+          "Да, всегда.",
+          "Нет, это вызывает синтаксическую ошибку, так как WHERE выполняется до вычисления агрегатов.",
+          "Только в подзапросах.",
+          "Только при использовании GROUP BY."
+        ],
+        "explanation": "WHERE cannot filter on aggregates. You must use HAVING for that.",
+        "explanation_ru": "WHERE не может осуществлять фильтрацию по агрегатным значениям. Для этого необходимо использовать HAVING."
+      },
+      {
+        "question": "Which clause ordering is correct in a SQL query?",
+        "question_ru": "Какой порядок предложений является правильным в SQL-запросе?",
+        "options": [
+          "SELECT -> GROUP BY -> WHERE -> HAVING",
+          "SELECT -> WHERE -> GROUP BY -> HAVING",
+          "SELECT -> HAVING -> WHERE -> GROUP BY",
+          "SELECT -> GROUP BY -> HAVING -> WHERE"
+        ],
+        "options_ru": [
+          "SELECT -> GROUP BY -> WHERE -> HAVING",
+          "SELECT -> WHERE -> GROUP BY -> HAVING",
+          "SELECT -> HAVING -> WHERE -> GROUP BY",
+          "SELECT -> GROUP BY -> HAVING -> WHERE"
+        ],
+        "explanation": "The standard clause execution order is SELECT FROM, followed by WHERE filters, then GROUP BY groups, and finally HAVING group filters.",
+        "explanation_ru": "Стандартный порядок выполнения предложений: SELECT FROM, за которым следуют фильтры WHERE, затем группировка GROUP BY и, наконец, групповые фильтры HAVING."
+      },
+      {
+        "question": "What does the query: ... GROUP BY level HAVING AVG(xp) > 500 do?",
+        "question_ru": "Что делает запрос: ... GROUP BY level HAVING AVG(xp) > 500?",
+        "options": [
+          "Finds users with level > 500",
+          "Filters out levels where the average XP of users is 500 or less",
+          "Deletes users with low XP",
+          "Updates user XP scores"
+        ],
+        "options_ru": [
+          "Находит пользователей с уровнем level > 500",
+          "Отфильтровывает уровни, в которых средний XP пользователей составляет 500 или меньше",
+          "Удаляет пользователей с низким XP",
+          "Обновляет оценки XP пользователей"
+        ],
+        "explanation": "It groups users by level, calculates the average XP per level, and displays only groups exceeding 500 average XP.",
+        "explanation_ru": "Он группирует пользователей по уровню level, вычисляет средний XP на уровень и отображает только те группы, у которых средний XP превышает 500."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 3: Aggregations",
+    "moduleTitle_ru": "Модуль 3: Агрегатные функции",
+    "title": "Aggregation with Joins",
+    "title_ru": "Агрегация с объединениями (Joins)",
+    "content": "<h2>Combining Joins and Summaries</h2>\n<p>Combining joins with aggregate functions lets you compile statistics from multiple related tables. For example, calculating total XP earned by users enrolled in specific courses, or counting completed lessons per course.</p>\n<p>To find the number of lessons inside each course:</p>\n<pre><code>SELECT courses.title, COUNT(lessons.id) AS total_lessons\nFROM courses\nLEFT JOIN modules ON courses.id = modules.course_id\nLEFT JOIN lessons ON modules.id = lessons.module_id\nGROUP BY courses.id;\n</code></pre>\n<p>Using <code>LEFT JOIN</code> ensures that courses with 0 lessons are still listed with a count of 0, rather than being omitted entirely.</p>",
+    "content_ru": "<h2>Сочетание объединений и итогов</h2>\n<p>Объединение JOIN с агрегатными функциями позволяет собирать статистику из нескольких связанных таблиц. Например, вычислять общий XP, заработанный пользователями, записанными на определенные курсы, или подсчитывать количество завершенных уроков по курсу.</p>\n<p>Чтобы найти количество уроков в каждом курсе:</p>\n<pre><code>SELECT courses.title, COUNT(lessons.id) AS total_lessons\nFROM courses\nLEFT JOIN modules ON courses.id = modules.course_id\nLEFT JOIN lessons ON modules.id = lessons.module_id\nGROUP BY courses.id;\n</code></pre>\n<p>Использование <code>LEFT JOIN</code> гарантирует, что курсы с 0 уроков все равно будут выведены с количеством 0, а не исключены из списка полностью.</p>",
+    "questions": [
+      {
+        "question": "Why use LEFT JOIN instead of INNER JOIN when counting course lessons?",
+        "question_ru": "Почему при подсчете уроков курса используется LEFT JOIN вместо INNER JOIN?",
+        "options": [
+          "It runs faster on databases.",
+          "To ensure courses with 0 lessons are still displayed in the list with a count of 0.",
+          "To hide courses with no lessons.",
+          "It is required for aggregates."
+        ],
+        "options_ru": [
+          "Оно выполняется быстрее на базах данных.",
+          "Чтобы гарантировать, что курсы с 0 уроков по-прежнему отображаются в списке с количеством 0.",
+          "Чтобы скрыть курсы без уроков.",
+          "Это обязательно для агрегатов."
+        ],
+        "explanation": "Inner joining would omit courses with no lessons. Left join preserves the courses, yielding 0 in the count.",
+        "explanation_ru": "Внутреннее объединение исключило бы курсы без уроков. Левое объединение сохраняет курсы, возвращая 0 в подсчете."
+      },
+      {
+        "question": "What does the 'AS' keyword do in: COUNT(lessons.id) AS total_lessons?",
+        "question_ru": "Что делает ключевое слово 'AS' в выражении: COUNT(lessons.id) AS total_lessons?",
+        "options": [
+          "It performs a type coercion.",
+          "It aliases/renames the result column in the output table.",
+          "It creates a database index.",
+          "It declares a variable."
+        ],
+        "options_ru": [
+          "Выполняет приведение типов.",
+          "Задает псевдоним/переименовывает результирующий столбец в выходной таблице.",
+          "Создает индекс базы данных.",
+          "Объявляет переменную."
+        ],
+        "explanation": "AS provides a clean alias name for columns in the returned query result table.",
+        "explanation_ru": "Ключевое слово AS предоставляет понятный псевдоним (alias) для столбцов в возвращаемой таблице результатов запроса."
+      },
+      {
+        "question": "How do you calculate the total count of completed lessons per user?",
+        "question_ru": "Как рассчитать общее количество выполненных уроков на одного пользователя?",
+        "options": [
+          "SELECT user_id, COUNT(lesson_id) FROM progress GROUP BY user_id;",
+          "SELECT user_id, SUM(lesson_id) FROM progress;",
+          "SELECT COUNT(*) FROM progress;",
+          "SELECT user_id FROM progress GROUP BY completed_at;"
+        ],
+        "options_ru": [
+          "SELECT user_id, COUNT(lesson_id) FROM progress GROUP BY user_id;",
+          "SELECT user_id, SUM(lesson_id) FROM progress;",
+          "SELECT COUNT(*) FROM progress;",
+          "SELECT user_id FROM progress GROUP BY completed_at;"
+        ],
+        "explanation": "Grouping progress rows by user_id and counting the entries returns the totals per user.",
+        "explanation_ru": "Группировка строк progress по user_id и подсчет записей возвращает итоговые значения по каждому пользователю."
+      },
+      {
+        "question": "What happens if you run an aggregate join query without a GROUP BY clause?",
+        "question_ru": "Что произойдет, если запустить агрегатный запрос с объединением без предложения GROUP BY?",
+        "options": [
+          "The query returns all rows normally.",
+          "It collapses the entire dataset into a single row, often returning incorrect data for non-aggregated fields.",
+          "The database crashes.",
+          "It is automatically corrected."
+        ],
+        "options_ru": [
+          "Запрос вернет все строки в обычном режиме.",
+          "Он свернет весь набор данных в одну строку, часто возвращая неверные данные для неагрегированных полей.",
+          "База данных аварийно завершит работу.",
+          "Это автоматически исправляется."
+        ],
+        "explanation": "Without GROUP BY, the engine aggregates everything into one single row, throwing off non-aggregated column associations.",
+        "explanation_ru": "Без GROUP BY движок сворачивает все данные в одну строку, нарушая ассоциации для неагрегированных столбцов."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "moduleTitle_ru": "Модуль 4: Проектирование баз данных",
+    "title": "Database Normalization (1NF, 2NF, 3NF)",
+    "title_ru": "Нормализация баз данных (1NF, 2NF, 3NF)",
+    "content": "<h2>Understanding Database Normalization</h2>\n<p>Database Normalization is the process of structuring a relational database to reduce data redundancy and improve data integrity.</p>\n<h3>Normal Forms</h3>\n<ul>\n    <li><strong>1st Normal Form (1NF):</strong> Data is tabular, and each column contains atomic (indivisible) values. No repeating groups or arrays stored in cells.</li>\n    <li><strong>2nd Normal Form (2NF):</strong> Must be in 1NF, and all non-key columns must depend entirely on the primary key (no partial dependencies).</li>\n    <li><strong>3rd Normal Form (3NF):</strong> Must be in 2NF, and all columns must depend **only** on the primary key, and not on other non-key columns (no transitive dependencies).</li>\n</ul>",
+    "content_ru": "<h2>Понимание нормализации баз данных</h2>\n<p>Нормализация базы данных — это процесс структурирования реляционной базы данных с целью уменьшения избыточности данных и повышения целостности данных.</p>\n<h3>Нормальные формы</h3>\n<ul>\n    <li><strong>1-я нормальная форма (1NF):</strong> Данные представлены в табличном виде, и каждый столбец содержит атомарные (неделимые) значения. В ячейках не хранятся повторяющиеся группы или массивы.</li>\n    <li><strong>2-я нормальная форма (2NF):</strong> Должна находиться в 1NF, и все неключевые столбцы должны полностью зависеть от первичного ключа (отсутствие частичных зависимостей).</li>\n    <li><strong>3-я нормальная форма (3NF):</strong> Должна находиться в 2NF, и все столбцы должны зависеть **только** от первичного ключа, а не от других неключевых столбцов (отсутствие транзитивных зависимостей).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is 1st Normal Form (1NF) primarily concerned with?",
+        "question_ru": "Чем в первую очередь занимается 1-я нормальная форма (1NF)?",
+        "options": [
+          "Removing duplicate database tables",
+          "Ensuring cells contain atomic values (no lists/arrays in cells)",
+          "Enabling index performance keys",
+          "Setting up foreign key links"
+        ],
+        "options_ru": [
+          "Удалением дубликатов таблиц базы данных",
+          "Обеспечением того, чтобы ячейки содержали атомарные значения (без списков/массивов в ячейках)",
+          "Включением ключей производительности индексов",
+          "Настройкой связей по внешним ключам"
+        ],
+        "explanation": "1NF requires that table attributes contain only single, indivisible values.",
+        "explanation_ru": "1NF требует, чтобы атрибуты таблицы содержали только единичные, неделимые значения."
+      },
+      {
+        "question": "What is a transitive dependency in database design?",
+        "question_ru": "Что такое транзитивная зависимость в проектировании баз данных?",
+        "options": [
+          "A relationship between two host databases",
+          "A non-key column depending on another non-key column instead of the primary key",
+          "A foreign key pointing to itself",
+          "A temporary table lock"
+        ],
+        "options_ru": [
+          "Связь между двумя хост-базами данных",
+          "Зависимость неключевого столбца от другого неключевого столбца вместо первичного ключа",
+          "Внешний ключ, указывающий на самого себя",
+          "Временная блокировка таблицы"
+        ],
+        "explanation": "Transitive dependency means Column C depends on Column B, which depends on Primary Key A. 3NF resolves this by splitting them into separate tables.",
+        "explanation_ru": "Транзитивная зависимость означает, что столбец C зависит от столбца B, который зависит от первичного ключа A. 3NF устраняет это путем разделения их на отдельные таблицы."
+      },
+      {
+        "question": "What is a main benefit of normalising a database?",
+        "question_ru": "В чем основное преимущество нормализации базы данных?",
+        "options": [
+          "Faster read queries on unindexed columns",
+          "Reduced data redundancy and prevention of update anomalies",
+          "Fewer tables to write queries for",
+          "Lower storage space requirements for index arrays"
+        ],
+        "options_ru": [
+          "Более быстрое чтение запросов по неиндексированным столбцам",
+          "Снижение избыточности данных и предотвращение аномалий при обновлении",
+          "Меньше таблиц для написания запросов",
+          "Меньшие требования к объему хранилища для массивов индексов"
+        ],
+        "explanation": "Normalization removes duplicate entries, ensuring that changes only need updating in one location.",
+        "explanation_ru": "Нормализация устраняет дубликаты записей, гарантируя, что изменения нужно будет вносить только в одном месте."
+      },
+      {
+        "question": "If a student's address details are repeated on every enrollment record, which normal form is violated?",
+        "question_ru": "Если адресные данные студента повторяются в каждой записи о зачислении, какая нормальная форма нарушается?",
+        "options": [
+          "1NF",
+          "2NF",
+          "3NF",
+          "None, this is correct design."
+        ],
+        "options_ru": [
+          "1NF",
+          "2NF",
+          "3NF",
+          "Никакая, это правильная структура."
+        ],
+        "explanation": "Address details depend on the student, not the enrollment record key itself. This is a partial dependency, violating 2NF (and 3NF).",
+        "explanation_ru": "Адресные данные зависят от студента, а не от ключа самой записи о зачислении. Это частичная зависимость, нарушающая 2NF (и 3NF)."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "moduleTitle_ru": "Модуль 4: Проектирование баз данных",
+    "title": "Foreign Keys & Integrity Constraints",
+    "title_ru": "Внешние ключи и ограничения целостности",
+    "content": "<h2>Enforcing Data Integrity</h2>\n<p>To keep database relationships accurate, databases use constraints. Constraints are rules enforced on data columns to prevent garbage data.</p>\n<h3>Foreign Keys</h3>\n<p>A foreign key is a column that points to the primary key of another table. It ensures **referential integrity**, meaning you cannot add a lesson with a <code>module_id</code> that doesn't exist.</p>\n<h3>Integrity Rules</h3>\n<ul>\n    <li><code>ON DELETE CASCADE</code>: If a module is deleted, all its associated lessons are deleted automatically.</li>\n    <li><code>ON DELETE SET NULL</code>: If a user is deleted, keep their notes but set the <code>user_id</code> to NULL.</li>\n    <li><code>NOT NULL</code>: Enforces that a column must have a value.</li>\n    <li><code>UNIQUE</code>: Ensures all values in a column are distinct (e.g. <code>email</code>).</li>\n</ul>",
+    "content_ru": "<h2>Обеспечение целостности данных</h2>\n<p>Чтобы поддерживать связи в базе данных в корректном состоянии, используются ограничения (constraints). Ограничения — это правила, применяемые к столбцам данных для предотвращения ввода некорректных значений.</p>\n<h3>Внешние ключи</h3>\n<p>Внешний ключ (foreign key) — это столбец, указывающий на первичный ключ другой таблицы. Он обеспечивает **ссылочную целостность** (referential integrity), гарантируя, что вы не сможете добавить урок с несуществующим <code>module_id</code>.</p>\n<h3>Правила целостности</h3>\n<ul>\n    <li><code>ON DELETE CASCADE</code>: При удалении модуля все связанные с ним уроки удаляются автоматически.</li>\n    <li><code>ON DELETE SET NULL</code>: При удалении пользователя его заметки сохраняются, но полю <code>user_id</code> присваивается значение NULL.</li>\n    <li><code>NOT NULL</code>: Требует обязательного наличия значения в столбце.</li>\n    <li><code>UNIQUE</code>: Гарантирует, что все значения в столбце уникальны (например, <code>email</code>).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What does referential integrity mean?",
+        "question_ru": "Что означает ссылочная целостность?",
+        "options": [
+          "Queries run faster.",
+          "Every foreign key value must match an existing primary key value in the referenced table.",
+          "Tables are encrypted.",
+          "Users are logged out on token expiration."
+        ],
+        "options_ru": [
+          "Запросы выполняются быстрее.",
+          "Каждое значение внешнего ключа должно соответствовать существующему значению первичного ключа в связанной таблице.",
+          "Таблицы зашифрованы.",
+          "Пользователи выходят из системы при истечении срока действия токена."
+        ],
+        "explanation": "Referential integrity prevents broken links by ensuring foreign keys point to actual records.",
+        "explanation_ru": "Ссылочная целостность предотвращает появление разорванных связей, гарантируя, что внешние ключи указывают на реально существующие записи."
+      },
+      {
+        "question": "What happens if a parent record is deleted when ON DELETE CASCADE is configured?",
+        "question_ru": "Что происходит при удалении родительской записи, если настроено правило ON DELETE CASCADE?",
+        "options": [
+          "The deletion is blocked.",
+          "All child records referencing the parent are deleted automatically.",
+          "The foreign key columns are set to NULL.",
+          "A warning is logged but nothing changes."
+        ],
+        "options_ru": [
+          "Удаление блокируется.",
+          "Все дочерние записи, ссылающиеся на родительскую, удаляются автоматически.",
+          "Столбцам внешнего ключа присваивается значение NULL.",
+          "Записывается предупреждение, но ничего не меняется."
+        ],
+        "explanation": "CASCADE propagates deletions down to child records automatically.",
+        "explanation_ru": "CASCADE автоматически распространяет операцию удаления вниз на все связанные дочерние записи."
+      },
+      {
+        "question": "Which constraint ensures that a column cannot store blank/empty rows?",
+        "question_ru": "Какое ограничение гарантирует, что столбец не может содержать пустые записи (NULL)?",
+        "options": [
+          "PRIMARY KEY",
+          "NOT NULL",
+          "UNIQUE",
+          "CHECK"
+        ],
+        "options_ru": [
+          "PRIMARY KEY",
+          "NOT NULL",
+          "UNIQUE",
+          "CHECK"
+        ],
+        "explanation": "NOT NULL prevents columns from accepting NULL records.",
+        "explanation_ru": "Ограничение NOT NULL не позволяет столбцам принимать значения NULL."
+      },
+      {
+        "question": "What is the purpose of a UNIQUE constraint?",
+        "question_ru": "Какова цель ограничения UNIQUE?",
+        "options": [
+          "It makes the column the primary key.",
+          "It ensures that no duplicate values are allowed in the column.",
+          "It limits the column data type to strings.",
+          "It creates a temporary index table."
+        ],
+        "options_ru": [
+          "Оно делает столбец первичным ключом.",
+          "Оно гарантирует, что в столбце не допускаются дублирующиеся значения.",
+          "Оно ограничивает тип данных столбца строками.",
+          "Оно создает временную таблицу индексов."
+        ],
+        "explanation": "UNIQUE ensures that all values in the column are distinct (e.g. no two users can register with the same email).",
+        "explanation_ru": "UNIQUE гарантирует уникальность всех значений в столбце (например, чтобы два пользователя не могли зарегистрироваться на одну и ту же электронную почту)."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "moduleTitle_ru": "Модуль 4: Проектирование баз данных",
+    "title": "Indexes & Query Optimization",
+    "title_ru": "Индексы и оптимизация запросов",
+    "content": "<h2>Query Optimization & Indexing</h2>\n<p>As databases grow to millions of rows, searching through tables sequentially (table scan) becomes extremely slow. To speed up reads, databases use Indexes.</p>\n<h3>Database Indexes</h3>\n<p>An index is a data structure (usually a B-Tree) that the database engine uses to locate rows quickly without scanning the whole table. Think of it like the index of a book.</p>\n<pre><code>CREATE INDEX idx_user_email ON users(email);</code></pre>\n<h3>Trade-offs</h3>\n<p>While indexes speed up **read queries** (<code>SELECT</code>), they slow down **write queries** (<code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>) because the database must update the index structure every time the data changes. Use them selectively.</p>",
+    "content_ru": "<h2>Оптимизация запросов и индексирование</h2>\n<p>По мере роста баз данных до миллионов строк последовательный поиск по таблицам (сканирование таблицы) становится крайне медленным. Для ускорения чтения базы данных используют индексы.</p>\n<h3>Индексы базы данных</h3>\n<p>Индекс — это структура данных (обычно B-дерево), которую СУБД использует для быстрого поиска строк без сканирования всей таблицы. Это похоже на алфавитный указатель в конце книги.</p>\n<pre><code>CREATE INDEX idx_user_email ON users(email);</code></pre>\n<h3>Компромиссы</h3>\n<p>В то время как индексы ускоряют **запросы чтения** (<code>SELECT</code>), они замедляют **запросы записи** (<code>INSERT</code>, <code>UPDATE</code>, <code>DELETE</code>), поскольку база данных должна обновлять структуру индекса при каждом изменении данных. Используйте их выборочно.</p>",
+    "questions": [
+      {
+        "question": "What is a primary benefit of creating an index on a column?",
+        "question_ru": "Каково основное преимущество создания индекса для столбца?",
+        "options": [
+          "Faster insert operations",
+          "Significantly faster read queries (SELECT) on that column",
+          "Smaller database file size",
+          "Automatic data normalization"
+        ],
+        "options_ru": [
+          "Более быстрые операции вставки",
+          "Значительно более быстрое выполнение запросов чтения (SELECT) по этому столбцу",
+          "Меньший размер файла базы данных",
+          "Автоматическая нормализация данных"
+        ],
+        "explanation": "Indexes provide lookup pointers, reducing table scan requirements and improving query speeds.",
+        "explanation_ru": "Индексы предоставляют указатели для быстрого поиска, уменьшая потребность в сканировании всей таблицы и увеличивая скорость выполнения запросов."
+      },
+      {
+        "question": "What is a trade-off of having too many indexes in a table?",
+        "question_ru": "Каковы издержки наличия слишком большого количества индексов в таблице?",
+        "options": [
+          "Reads become slower.",
+          "Writes (INSERT, UPDATE, DELETE) become slower because index tables must also be updated.",
+          "The schema gets corrupted.",
+          "It blocks database connections."
+        ],
+        "options_ru": [
+          "Чтение становится медленнее.",
+          "Запись (INSERT, UPDATE, DELETE) становится медленнее, так как таблицы индексов тоже должны обновляться.",
+          "Схема данных повреждается.",
+          "Это блокирует подключения к базе данных."
+        ],
+        "explanation": "Every write requires index rebuilding, which consumes processing time.",
+        "explanation_ru": "Каждая запись требует перестроения соответствующего индекса, что расходует процессорное время."
+      },
+      {
+        "question": "Which column type is indexed automatically by default in relational databases?",
+        "question_ru": "Какой тип столбца индексируется автоматически по умолчанию в реляционных базах данных?",
+        "options": [
+          "NOT NULL columns",
+          "Primary Keys",
+          "Foreign Keys",
+          "Text columns"
+        ],
+        "options_ru": [
+          "Столбцы NOT NULL",
+          "Первичные ключи (Primary Keys)",
+          "Внешние ключи (Foreign Keys)",
+          "Текстовые столбцы"
+        ],
+        "explanation": "Primary keys are auto-indexed to ensure uniqueness and fast lookup speeds.",
+        "explanation_ru": "Первичные ключи индексируются автоматически для обеспечения уникальности и высокой скорости поиска."
+      },
+      {
+        "question": "Which operation performs a sequential check of every row in a table?",
+        "question_ru": "Какая операция выполняет последовательную проверку каждой строки в таблице?",
+        "options": [
+          "Index scan",
+          "Table scan (Full Table Scan)",
+          "Join query",
+          "B-Tree traversal"
+        ],
+        "options_ru": [
+          "Индексное сканирование (Index scan)",
+          "Сканирование всей таблицы (Full Table Scan)",
+          "Соединительный запрос (Join)",
+          "Обход B-дерева"
+        ],
+        "explanation": "A full table scan searches every row, which is inefficient for large databases.",
+        "explanation_ru": "Полное сканирование таблицы осуществляет поиск по всем строкам подряд, что крайне неэффективно для больших баз данных."
+      }
+    ]
+  },
+  {
+    "courseId": 3,
+    "moduleTitle": "Module 4: Database Design",
+    "moduleTitle_ru": "Модуль 4: Проектирование баз данных",
+    "title": "Database Migrations & Schemas",
+    "title_ru": "Миграции и схемы баз данных",
+    "content": "<h2>Managing Database Evolution</h2>\n<p>As applications evolve, their database structure changes. Database Migrations are version-controlled files that track changes to the database schema over time.</p>\n<h3>Why Migrations?</h3>\n<p>Instead of manually running SQL scripts, migrations let the team apply schema updates (e.g. adding a new table or column) consistently across development, staging, and production environments.</p>\n<h3>Up and Down migrations</h3>\n<ul>\n    <li><strong>Up:</strong> Describes the changes to apply (e.g. <code>ALTER TABLE ADD COLUMN</code>).</li>\n    <li><strong>Down:</strong> Describes how to undo those changes (e.g. <code>ALTER TABLE DROP COLUMN</code>).</li>\n</ul>",
+    "content_ru": "<h2>Управление эволюцией баз данных</h2>\n<p>По мере развития приложений меняется и структура их баз данных. Миграции баз данных — это файлы под управлением системы контроля версий, которые фиксируют изменения схемы базы данных во времени.</p>\n<h3>Зачем нужны миграции?</h3>\n<p>Вместо ручного запуска SQL-скриптов миграции позволяют команде согласованно применять обновления схемы (например, добавление новой таблицы или столбца) в средах разработки, тестирования и промышленной эксплуатации.</p>\n<h3>Прямые (Up) и обратные (Down) миграции</h3>\n<ul>\n    <li><strong>Up (Вверх):</strong> Описывает применяемые изменения схемы (например, <code>ALTER TABLE ADD COLUMN</code>).</li>\n    <li><strong>Down (Вниз):</strong> Описывает, как отменить эти изменения (например, <code>ALTER TABLE DROP COLUMN</code>).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is a database migration?",
+        "question_ru": "Что такое миграция базы данных?",
+        "options": [
+          "Moving a database from one server to another physically",
+          "Version-controlled files that modify and track database schemas over time",
+          "Backing up table data",
+          "Compressing database logs"
+        ],
+        "options_ru": [
+          "Физический перенос базы данных с одного сервера на другой",
+          "Находящиеся под контролем версий файлы, которые изменяют и отслеживают схемы баз данных со временем",
+          "Резервное копирование данных таблиц",
+          "Сжатие логов базы данных"
+        ],
+        "explanation": "Migrations track alterations to the DB schema in source control, keeping teams aligned.",
+        "explanation_ru": "Миграции фиксируют изменения структуры БД в системе контроля версий, синхронизируя работу команды."
+      },
+      {
+        "question": "What is the purpose of a 'down' migration script?",
+        "question_ru": "Какова цель скрипта обратной миграции 'down'?",
+        "options": [
+          "To delete the production database",
+          "To revert/rollback the schema changes applied by the corresponding 'up' script",
+          "To optimize indices",
+          "To import test seed data"
+        ],
+        "options_ru": [
+          "Удалить рабочую базу данных",
+          "Откатить/отменить изменения схемы, примененные соответствующим скриптом 'up'",
+          "Оптимизировать индексы",
+          "Импортировать тестовые посевные данные (seed)"
+        ],
+        "explanation": "Down scripts undo schema modifications, returning the DB to its previous state.",
+        "explanation_ru": "Скрипты down отменяют структурные изменения схемы, возвращая базу данных в ее предыдущее состояние."
+      },
+      {
+        "question": "Which SQL command is used to add a new column to an existing table?",
+        "question_ru": "Какая команда SQL используется для добавления нового столбца в существующую таблицу?",
+        "options": [
+          "UPDATE TABLE",
+          "ALTER TABLE",
+          "CHANGE SCHEMA",
+          "ADD COLUMN TO"
+        ],
+        "options_ru": [
+          "UPDATE TABLE",
+          "ALTER TABLE",
+          "CHANGE SCHEMA",
+          "ADD COLUMN TO"
+        ],
+        "explanation": "ALTER TABLE modifies the structure of an existing table.",
+        "explanation_ru": "ALTER TABLE изменяет структуру существующей таблицы."
+      },
+      {
+        "question": "Why is seeding different from migrating?",
+        "question_ru": "Почему наполнение БД (seeding) отличается от миграции (migrating)?",
+        "options": [
+          "Migrating updates structure (schema); seeding imports sample/mock data.",
+          "Seeding is done by developers; migrating by administrators.",
+          "Migrating is only for SQLite; seeding is for SQL Server.",
+          "There is no difference."
+        ],
+        "options_ru": [
+          "Миграция обновляет структуру (схему); наполнение импортирует демонстрационные/тестовые данные.",
+          "Наполнение выполняется разработчиками; миграция — администраторами.",
+          "Миграция предназначена только для SQLite; наполнение — для SQL Server.",
+          "Разницы нет."
+        ],
+        "explanation": "Migrations build the architecture (tables/keys); seeding fills the database with initial records.",
+        "explanation_ru": "Миграции строят архитектуру (таблицы/ключи); наполнение (seeding) заполняет базу данных начальными записями."
+      }
+    ]
+  }
+]

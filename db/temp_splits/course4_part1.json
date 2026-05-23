@@ -1,0 +1,578 @@
+[
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "title": "Identifying Target Audiences",
+    "content": "<h2>Analyzing the Reader</h2>\n<p>Technical writing is writing with a purpose, targeted at a specific reader. The first step in any writing project is understanding your audience.</p>\n<h3>Audience Categories</h3>\n<ul>\n    <li><strong>End-Users:</strong> Require simple, task-oriented guides with minimal jargon (e.g. product manuals).</li>\n    <li><strong>Developers/Engineers:</strong> Require precise specs, code blocks, API references, and conceptual architectures.</li>\n    <li><strong>Managers/Executives:</strong> Require high-level summaries, value propositions, and operational impacts.</li>\n</ul>\n<p>Failing to identify the target audience results in documents that are either too simple to be useful or too complex to understand.</p>",
+    "questions": [
+      {
+        "question": "What is the first step in any technical writing project?",
+        "options": [
+          "Writing the code examples",
+          "Identifying and analyzing the target audience",
+          "Designing the layout theme",
+          "Choosing a publishing tool"
+        ],
+        "explanation": "You must know who you are writing for to select the appropriate tone, structure, and complexity."
+      },
+      {
+        "question": "Which group requires highly detailed API specs and code examples?",
+        "options": [
+          "Executive managers",
+          "End-users",
+          "Software Developers / Engineers",
+          "General public"
+        ],
+        "explanation": "Developers need code blocks, parameters, and precise types to implement integrations."
+      },
+      {
+        "question": "What happens if you write documentation for end-users using heavy technical jargon?",
+        "options": [
+          "They appreciate the professionalism.",
+          "They will struggle to understand and fail to complete tasks.",
+          "It improves SEO ranking.",
+          "It saves printing costs."
+        ],
+        "explanation": "Excessive jargon creates cognitive barriers for non-technical users trying to accomplish basic goals."
+      },
+      {
+        "question": "Which documentation is usually targeted at managers?",
+        "options": [
+          "API reference guides",
+          "High-level executive summaries and implementation case studies",
+          "Command-line cheat sheets",
+          "Troubleshooting source codes"
+        ],
+        "explanation": "Managers need to understand business value, integration effort, and outcomes, not code syntax."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "title": "Adjusting Tone & Vocabulary",
+    "content": "<h2>Choosing the Right Words</h2>\n<p>Once you know your audience, you must adjust your vocabulary, tone, and sentence complexity accordingly.</p>\n<h3>Tone Guidelines</h3>\n<p>Technical documentation should be:</p>\n<ul>\n    <li><strong>Objective:</strong> Focus on facts, avoid marketing hype or emotional language.</li>\n    <li><strong>Helpful:</strong> Maintain a constructive, guide-oriented tone.</li>\n    <li><strong>Direct:</strong> Use straightforward grammar structures.</li>\n</ul>\n<h3>Managing Jargon</h3>\n<p>Jargon represents specialized terminology. If you must use a technical term with a non-expert audience, define it on first use or link to a glossary.</p>",
+    "questions": [
+      {
+        "question": "Which tone is most appropriate for technical documentation?",
+        "options": [
+          "Enthusiastic and promotional",
+          "Objective, direct, and helpful",
+          "Casual and humorous",
+          "Formal and dense"
+        ],
+        "explanation": "Documentation should be clear and unbiased, helping the reader solve problems without distraction."
+      },
+      {
+        "question": "What is 'jargon'?",
+        "options": [
+          "Grammar errors",
+          "Specialized terms used by a specific group that others may not understand",
+          "File extensions",
+          "A type of code formatting"
+        ],
+        "explanation": "Jargon is domain-specific vocabulary. While helpful to experts, it confuses laypeople."
+      },
+      {
+        "question": "What should you do if you must introduce a complex term to beginners?",
+        "options": [
+          "Ignore it and use simpler words.",
+          "Define the term on first use, or link to a glossary.",
+          "Assume they will look it up themselves.",
+          "Put it in bold without explanations."
+        ],
+        "explanation": "Defining the term immediately keeps the reader engaged and builds their knowledge."
+      },
+      {
+        "question": "Why should documentation avoid emotional or marketing language?",
+        "options": [
+          "It takes up too much memory.",
+          "It degrades objectivity and wastes the reader's time.",
+          "It is blocked by compilers.",
+          "It slows down translation."
+        ],
+        "explanation": "Readers consult docs to find solutions quickly, not to read marketing copy."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "title": "User Documentation Personas",
+    "content": "<h2>Applying Personas in Technical Writing</h2>\n<p>Just like UX designers, technical writers use reader personas to guide content decisions.</p>\n<h3>Drafting a Writer's Persona</h3>\n<p>A documentation persona focuses on:\n<ul>\n    <li><strong>Technical literacy:</strong> How comfortable are they with technologies related to the topic?</li>\n    <li><strong>Context of use:</strong> Are they reading this in a rush during a server crash, or studying it slowly for onboarding?</li>\n    <li><strong>Goal:</strong> What specific task are they trying to complete?</li>\n</ul>\n<p>Designing documentation with these factors in mind ensures layout formats (e.g. quick-start references vs detailed manuals) fit the reader's situation.</p>",
+    "questions": [
+      {
+        "question": "What does a documentation reader persona focus on?",
+        "options": [
+          "The user's shopping habits",
+          "The reader's technical background, context, and immediate goals",
+          "The user's social media activity",
+          "The reader's company revenue"
+        ],
+        "explanation": "Personas help writers visualize the reader's environment, knowledge level, and needs."
+      },
+      {
+        "question": "If a developer reads docs during a server outage (context of use), what format do they need?",
+        "options": [
+          "A long historical introduction",
+          "A clear, scannable troubleshooting guide or quick-reference commands",
+          "A promotional video",
+          "An academic thesis paper"
+        ],
+        "explanation": "Urgent situations demand immediate answers, bullet lists, and copy-pasteable recovery codes."
+      },
+      {
+        "question": "How does 'technical literacy' affect writing?",
+        "options": [
+          "It determines the spelling rules.",
+          "It dictates the appropriate complexity of concepts and level of explanation needed.",
+          "It affects the page load times.",
+          "It changes the font styling."
+        ],
+        "explanation": "Low literacy requires step-by-step guidance, while high literacy users prefer concise parameters."
+      },
+      {
+        "question": "Should a reader persona represent a real individual?",
+        "options": [
+          "Yes, a specific client.",
+          "No, it is a synthesized archetype representing a broader audience profile.",
+          "Yes, the lead programmer.",
+          "No, it represents the brand mascot."
+        ],
+        "explanation": "Like design personas, writing personas aggregate characteristics of common audience types."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 1: Audience Analysis",
+    "title": "Assessing Pre-requisite Knowledge",
+    "content": "<h2>Mapping Pre-requisites</h2>\n<p>To avoid confusing or boring readers, you must define what knowledge is assumed. This is called assessing pre-requisite knowledge.</p>\n<h3>Prerequisites section</h3>\n<p>It is best practice to list assumptions at the very top of complex guides. For example:\n<pre><code><strong>Prerequisites:</strong> Before starting this guide, you should have basic familiarity with HTML and CSS.</code></pre>\nThis sets expectations, saving time for readers who are not ready, and directing them to introductory resources first.</p>",
+    "questions": [
+      {
+        "question": "Where should pre-requisite knowledge assumptions be documented?",
+        "options": [
+          "At the very end of the guide",
+          "At the top of the document or guide",
+          "In the database schema",
+          "Only in the project contract"
+        ],
+        "explanation": "Listing prerequisites first prevents readers from wasting time on concepts they aren't prepared to implement."
+      },
+      {
+        "question": "What is the purpose of listing pre-requisites?",
+        "options": [
+          "To discourage new readers from learning",
+          "To set clear expectations and link to introductory material if needed",
+          "To rank higher on search indexes",
+          "To increase the word count"
+        ],
+        "explanation": "Prerequisites prepare the reader, ensuring they possess the core concepts required to succeed."
+      },
+      {
+        "question": "If your guide covers 'React components', which of the following is a logical pre-requisite?",
+        "options": [
+          "Advanced database sharding",
+          "Basic JavaScript and DOM concepts",
+          "Server security certificates",
+          "Technical writing grammar rules"
+        ],
+        "explanation": "React is built on JavaScript, making a foundation in JS necessary before understanding React structures."
+      },
+      {
+        "question": "How should you handle readers who lack the prerequisites?",
+        "options": [
+          "Tell them they cannot read further.",
+          "Provide links to foundational guides or tutorials.",
+          "Ignore them entirely.",
+          "Write the guide in multiple levels of complexity at once."
+        ],
+        "explanation": "Linking to intro courses keeps documentation accessible, offering learning paths to beginners."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "title": "Creating Document Outlines",
+    "content": "<h2>Drafting Document Outlines</h2>\n<p>Outlining is the roadmap of your writing. It structures your thoughts and ensures logical flow before you write full paragraphs.</p>\n<h3>Outline Structure</h3>\n<p>A good outline organizes content hierarchically. Use a logical order:\n<ol>\n    <li>Introduction / Goal of the document.</li>\n    <li>Prerequisites / Setup steps.</li>\n    <li>Core instructions (step-by-step).</li>\n    <li>Troubleshooting common issues.</li>\n    <li>Summary / Next steps.</li>\n</ol></p>",
+    "questions": [
+      {
+        "question": "Why is creating an outline valuable before writing?",
+        "options": [
+          "It formats CSS styles.",
+          "It helps organize thoughts, ensures logical flow, and saves time during drafting.",
+          "It generates automated code tests.",
+          "It is required for PDF publication."
+        ],
+        "explanation": "Outlining builds the document skeleton, ensuring a logical flow before details are fleshed out."
+      },
+      {
+        "question": "Which section typically follows the introduction in technical guides?",
+        "options": [
+          "The index glossary",
+          "Setup / Prerequisites",
+          "Troubleshooting tips",
+          "The writer credits"
+        ],
+        "explanation": "Before executing tasks, readers must set up their environment or verify pre-requisites."
+      },
+      {
+        "question": "What does outline hierarchy represent?",
+        "options": [
+          "The cost of creating sections",
+          "The logical nesting of ideas from general topics to specific details",
+          "The file path layout",
+          "The font sizes in CSS"
+        ],
+        "explanation": "Hierarchy groups related subtopics under main headers, guiding the reading path."
+      },
+      {
+        "question": "If a guide contains 3 distinct tasks, how should the outline handle them?",
+        "options": [
+          "Combine all steps into one giant list",
+          "Create separate nested headers for each task",
+          "Put them in the introduction",
+          "Mention only the first task"
+        ],
+        "explanation": "Nesting tasks under distinct headings makes the document modular and searchable."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "title": "Design Layout & Scannability",
+    "content": "<h2>Writing for Scannability</h2>\n<p>Online readers rarely read every word. Instead, they scan pages to find the specific info they need. Your layout must support this scanning behavior.</p>\n<h3>Techniques for Scannability</h3>\n<ul>\n    <li><strong>Use clear headings:</strong> Headings act as visual landmarks.</li>\n    <li><strong>Keep paragraphs short:</strong> Limit paragraphs to 3-4 sentences. Huge blocks of text repel readers.</li>\n    <li><strong>Utilize lists:</strong> Bullet or numbered lists break down dense ideas.</li>\n    <li><strong>Use visual cues:</strong> Bold key terms, put code in inline blocks, and place critical warnings in callouts.</li>\n</ul>",
+    "questions": [
+      {
+        "question": "How do online readers interact with documentation?",
+        "options": [
+          "They read word-for-word from start to finish.",
+          "They scan the page looking for headings, lists, and bold text.",
+          "They only read the summaries.",
+          "They copy-paste the entire page into translation tools."
+        ],
+        "explanation": "Scanning is the dominant reading pattern on screens; layouts must assist fast searching."
+      },
+      {
+        "question": "Which formatting choice makes a list of steps easiest to follow?",
+        "options": [
+          "A long single paragraph",
+          "A bulleted list",
+          "A numbered list",
+          "A table matrix"
+        ],
+        "explanation": "Numbered lists imply sequence and order, which is ideal for step-by-step procedures."
+      },
+      {
+        "question": "What is a major risk of using massive, multi-sentence paragraphs in documentation?",
+        "options": [
+          "They load slower.",
+          "They create a 'wall of text' that readers ignore or struggle to digest.",
+          "They break code block styles.",
+          "They violate search terms."
+        ],
+        "explanation": "Large chunks of text increase cognitive load and obscure key details."
+      },
+      {
+        "question": "Why are headings useful for scannability?",
+        "options": [
+          "They are required by compilers.",
+          "They act as visual signposts outlining the content hierarchy.",
+          "They reduce spelling mistakes.",
+          "They replace sitemaps."
+        ],
+        "explanation": "Headings allow readers to jump directly to sections relevant to their immediate problem."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "title": "Headings, Paragraphs, & Lists",
+    "content": "<h2>Writing Structural Elements</h2>\n<p>Choosing the correct structural element organizes your writing and assists screen readers in navigating your content.</p>\n<h3>Headings (H1 to H6)</h3>\n<p>Use headings in sequence (H1 for page title, H2 for main sections, H3 for subsections). Never skip levels (e.g. going from H2 straight to H4) as it confuses document trees.</p>\n<h3>Lists</h3>\n<ul>\n    <li><strong>Numbered (Ordered) Lists:</strong> Use when sequence is important (e.g. installation steps).</li>\n    <li><strong>Bulleted (Unordered) Lists:</strong> Use when listing items without chronological order (e.g. feature lists).</li>\n</ul>",
+    "questions": [
+      {
+        "question": "When should you use a numbered list instead of a bulleted list?",
+        "options": [
+          "When the items are longer than one sentence",
+          "When the order/sequence of steps is critical",
+          "When listing features of a product",
+          "Numbered lists are always preferred."
+        ],
+        "explanation": "Numbered lists represent sequential progression, guiding users step-by-step."
+      },
+      {
+        "question": "What is a best practice for heading levels (H1, H2, H3)?",
+        "options": [
+          "Select them based on text size preferences only",
+          "Use them sequentially to define document hierarchy without skipping levels",
+          "Use only H1 elements throughout",
+          "Capitalize every word in H3 headings only"
+        ],
+        "explanation": "Sequential heading tags build a coherent tree structure for both SEO and accessibility tools."
+      },
+      {
+        "question": "Can an H3 element exist directly under an H1 without an intervening H2?",
+        "options": [
+          "Yes, it is common.",
+          "No, it skips a hierarchical level, which breaks document outlines.",
+          "Only in footnotes.",
+          "Only in code documentation."
+        ],
+        "explanation": "Skipping structural levels compromises document hierarchy and accessibility layouts."
+      },
+      {
+        "question": "What is a good guideline for list item lengths?",
+        "options": [
+          "Write full paragraphs inside bullets.",
+          "Keep them concise and focused on a single point.",
+          "Avoid formatting bullets.",
+          "Always make them exactly 10 words."
+        ],
+        "explanation": "Concise bullet points are easier to digest than paragraphs stuffed with details."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 2: Structuring Docs",
+    "title": "Code Examples & Callout Boxes",
+    "content": "<h2>Formatting Code & Callouts</h2>\n<p>Technical writing often requires presenting code or calling out critical warnings.</p>\n<h3>Code Formatting</h3>\n<p>Code should be marked clearly using monospace fonts. Use inline code blocks for variables or small commands (e.g. <code>npm install</code>). Use fenced code blocks with language indicators for multi-line snippets.</p>\n<h3>Callouts (Alerts)</h3>\n<p>Use callout panels to highlight warnings, tips, or notes. Avoid overusing them, as too many callouts create visual noise and lose their impact.</p>",
+    "questions": [
+      {
+        "question": "What font style is standard for code blocks?",
+        "options": [
+          "Serif (e.g. Times New Roman)",
+          "Sans-serif (e.g. Arial)",
+          "Monospace (e.g. Courier, Consolas)",
+          "Cursive"
+        ],
+        "explanation": "Monospace fonts ensure character widths align, preserving code indentation and readability."
+      },
+      {
+        "question": "What is an inline code block used for?",
+        "options": [
+          "A multi-line code script",
+          "Highlighting variables, commands, or parameters inside normal sentences",
+          "Writing CSS code layouts",
+          "Referencing external links"
+        ],
+        "explanation": "Inline formatting (like `code`) visually isolates parameters from standard grammar text."
+      },
+      {
+        "question": "Why should you avoid placing 5 callout boxes on a single page?",
+        "options": [
+          "It slows down rendering.",
+          "They create visual clutter and dilute the importance of critical warnings.",
+          "It violates CSS frameworks.",
+          "Callouts can only be used once per site."
+        ],
+        "explanation": "Overuse of alerts causes banner blindness, leading readers to ignore crucial notices."
+      },
+      {
+        "question": "Which character is typically used in Markdown to create a fenced code block?",
+        "options": [
+          "Asterisk (*)",
+          "Hashmark (#)",
+          "Backtick (`)",
+          "Hyphen (-)"
+        ],
+        "explanation": "Three consecutive backticks (```) define multi-line code blocks in markdown dialects."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "title": "Active Voice vs Passive Voice",
+    "content": "<h2>Writing in the Active Voice</h2>\n<p>Writing in the active voice makes your documentation clearer, shorter, and more direct.</p>\n<h3>Active vs Passive</h3>\n<ul>\n    <li><strong>Active Voice:</strong> The subject of the sentence performs the action (e.g. \"Click the button to save changes.\").</li>\n    <li><strong>Passive Voice:</strong> The action is performed on the subject (e.g. \"The button should be clicked to save changes.\").</li>\n</ul>\n<p>Active sentences identify who or what performs the action, making instructions feel immediate and unambiguous.</p>",
+    "questions": [
+      {
+        "question": "Which of the following is written in the ACTIVE voice?",
+        "options": [
+          "The configuration file must be updated by the administrator.",
+          "The database was restarted by the system.",
+          "Update the configuration file.",
+          "A token will be returned by the server."
+        ],
+        "explanation": "Update the configuration file is active, direct, and imperative."
+      },
+      {
+        "question": "Why is active voice preferred in instructions?",
+        "options": [
+          "It sounds more scientific.",
+          "It is direct, uses fewer words, and clearly states who or what is performing the action.",
+          "It is easier to translate to latin.",
+          "It is required by compiler styles."
+        ],
+        "explanation": "Active voice makes actions immediate, reducing ambiguities about who performs the task."
+      },
+      {
+        "question": "Identify the passive sentence:",
+        "options": [
+          "Run the script.",
+          "The server logs the error.",
+          "An error is logged by the server.",
+          "We recommend indexing."
+        ],
+        "explanation": "An error (object) is logged (action) by the server (agent) is passive."
+      },
+      {
+        "question": "Which grammatical voice makes sentences shorter on average?",
+        "options": [
+          "Passive voice",
+          "Active voice",
+          "Conditional voice",
+          "Subjunctive voice"
+        ],
+        "explanation": "Active voice eliminates auxiliary helping verbs (e.g., 'should be done by'), tightening paragraphs."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "title": "Eliminating Wordiness & Fluff",
+    "content": "<h2>Writing Concisely</h2>\n<p>Conciseness is key in technical docs. Every word should earn its place on the page. Eliminating wordiness saves your reader time.</p>\n<h3>Common Wordy Phrases & Alternatives</h3>\n<ul>\n    <li>\"In order to\" -> <strong>\"To\"</strong></li>\n    <li>\"Due to the fact that\" -> <strong>\"Because\"</strong></li>\n    <li>\"With the exception of\" -> <strong>\"Except\"</strong></li>\n    <li>\"At this point in time\" -> <strong>\"Now\"</strong></li>\n</ul>\n<p>Review your drafts and remove words that don't add functional value.</p>",
+    "questions": [
+      {
+        "question": "What is a concise alternative to the phrase 'in order to'?",
+        "options": [
+          "for the purpose of",
+          "to",
+          "so that it could",
+          "in accordance with"
+        ],
+        "explanation": "Replacing 'in order to' with 'to' tightens the sentence without changing meaning."
+      },
+      {
+        "question": "Which sentence is most concise?",
+        "options": [
+          "Click the button now in order to save your work.",
+          "Due to the fact that changes are unsaved, click Save.",
+          "Click Save to store your changes.",
+          "At this point in time, it is recommended that you click the button."
+        ],
+        "explanation": "Click Save to store your changes is direct, concise, and lacks fluff."
+      },
+      {
+        "question": "What is 'fluff' in technical writing?",
+        "options": [
+          "CSS spacing styles",
+          "Unnecessary words or filler phrases that do not add value or information",
+          "Image files",
+          "Unused variables"
+        ],
+        "explanation": "Fluff refers to filler words that increase reading duration without providing utility."
+      },
+      {
+        "question": "Why does conciseness matter in product guides?",
+        "options": [
+          "It makes pages look empty.",
+          "It allows users to read, understand, and complete tasks faster.",
+          "It is required by search engine indexes.",
+          "It reduces font size requirements."
+        ],
+        "explanation": "Readers skim docs to solve issues; concise copy delivers answers in fewer seconds."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "title": "Using Direct Action Verbs",
+    "content": "<h2>Writing Action-Oriented Text</h2>\n<p>Technical instructions should start with clear, direct action verbs (imperatives). This guides users through tasks step-by-step.</p>\n<h3>Nominalization (Verbs turned into nouns)</h3>\n<p>Nominalizations weaken sentences. Instead of using nouns, convert them back to strong verbs:</p>\n<ul>\n    <li>\"Perform an update to the database\" -> <strong>\"Update the database\"</strong></li>\n    <li>\"Conduct a review of the logs\" -> <strong>\"Review the logs\"</strong></li>\n    <li>\"Make a selection of the file\" -> <strong>\"Select the file\"</strong></li>\n</ul>",
+    "questions": [
+      {
+        "question": "What is nominalization?",
+        "options": [
+          "Naming variables correctly",
+          "The practice of turning verbs into nouns, which weakens sentences",
+          "Translating code strings",
+          "Listing categories"
+        ],
+        "explanation": "Nominalization replaces active verbs with weak verb+noun phrases (e.g. make a decision instead of decide)."
+      },
+      {
+        "question": "Which of the following uses a strong direct action verb?",
+        "options": [
+          "Conduct an evaluation of the output.",
+          "Evaluate the output.",
+          "Make a comparison of the outputs.",
+          "Do a check on the output."
+        ],
+        "explanation": "Evaluate the output uses a single active action verb."
+      },
+      {
+        "question": "Instructions should typically begin with which verb form?",
+        "options": [
+          "Imperative (direct command)",
+          "Gerund (-ing form)",
+          "Passive participle",
+          "Future conditional"
+        ],
+        "explanation": "Imperative form (e.g. Click, Open, Type) tells the reader exactly what action to take next."
+      },
+      {
+        "question": "What is a benefit of replacing 'perform an installation' with 'install'?",
+        "options": [
+          "It looks more formal.",
+          "It is direct, active, and cuts unnecessary words.",
+          "It increases vocabulary variety.",
+          "It is easier to style."
+        ],
+        "explanation": "It simplifies grammar, making the instructions easier to follow."
+      }
+    ]
+  },
+  {
+    "courseId": 4,
+    "moduleTitle": "Module 3: Writing Clearly",
+    "title": "Proofreading & Style Guides",
+    "content": "<h2>Reviewing and Styling Content</h2>\n<p>Writing is only half the battle. Editing and styling ensure your documentation meets professional standards.</p>\n<h3>Proofreading Checklist</h3>\n<ul>\n    <li><strong>Check links:</strong> Ensure all hyperlinks are functional.</li>\n    <li><strong>Verify steps:</strong> Follow your own instructions on a clean setup to verify accuracy.</li>\n    <li><strong>Grammar & Spelling:</strong> Clear out typos.</li>\n</ul>\n<h3>Style Guides</h3>\n<p>Style guides (e.g. Microsoft Style Guide, Google Developer Style Guide) establish rules for capitalization, terminology, punctuation, and formatting, keeping large documentation bases consistent.</p>",
+    "questions": [
+      {
+        "question": "What is a main purpose of a documentation Style Guide?",
+        "options": [
+          "To recommend database schemas",
+          "To maintain consistency in formatting, tone, and terminology across writers",
+          "To design website logos",
+          "To host documentation servers"
+        ],
+        "explanation": "Style guides align multiple writers on standard terms, punctuation, and structural rules."
+      },
+      {
+        "question": "What is a critical task during proofreading technical instructions?",
+        "options": [
+          "Writing next week's layout plans",
+          "Physically executing every step to ensure they work exactly as written",
+          "Checking database server status",
+          "Changing the design palette"
+        ],
+        "explanation": "Validating steps yourself catches missing assumptions and outdated codes before users encounter them."
+      },
+      {
+        "question": "Which style guide is widely used for tech/software documentation?",
+        "options": [
+          "AP Stylebook",
+          "Chicago Manual of Style",
+          "Microsoft Writing Style Guide / Google Developer Style Guide",
+          "MLA Style Manual"
+        ],
+        "explanation": "Microsoft and Google publish industry-standard writing guidelines for software and hardware docs."
+      },
+      {
+        "question": "What should you do after finishing your first draft?",
+        "options": [
+          "Publish it immediately.",
+          "Set it aside, then proofread and edit it for clarity and correctness.",
+          "Delete it and start over.",
+          "Ask developers to rewrite it."
+        ],
+        "explanation": "Editing is essential; self-reviewing drafts reveals wordy sentences, confusing structures, and typos."
+      }
+    ]
+  }
+]
